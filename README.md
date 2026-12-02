@@ -253,6 +253,32 @@ Run:
   no commit for 25 days, so GitHub does not disable the schedule.
 - `tests.yml`: `pytest` on pushes and pull requests that touch `pipeline/`.
 
+### External trigger (cron-job.org)
+
+GitHub's own `schedule` skips and delays runs (some days only 2 or 3 of the 6
+fire). A free external cron calling `workflow_dispatch` is punctual.
+
+1. **Token.** GitHub → Settings → Developer settings → Fine-grained tokens →
+   new token, *only* this repo, permission **Actions: Read and write**
+   (nothing else), expiry 1 year (put the renewal in your calendar).
+2. **Job.** On cron-job.org create a job:
+   - URL: `https://api.github.com/repos/JustAnotherDud/squadrats-club/actions/workflows/fetch-map-data.yml/dispatches`
+   - Method: `POST`
+   - Headers: `Authorization: Bearer <token>`,
+     `Accept: application/vnd.github+json`, `X-GitHub-Api-Version: 2022-11-28`,
+     `User-Agent: squadrats-club-cron`
+   - Body: `{"ref":"main"}`
+   - Schedule (UTC): minute 7, hours 1, 5, 9, 13, 17, 20 (same as the workflow;
+     do not go above 6 a day, see the usage rules above). Success is HTTP 204.
+   - Enable "notify on failure".
+3. **Test** with "Test run": a `workflow_dispatch` run must appear in the
+   Actions tab within seconds.
+4. **Native schedule.** While both are active, a day can get up to 12 runs
+   (twice the requests to Squadrats). After a few days of reliable external
+   runs, cut the `cron:` in `fetch-map-data.yml` to one fallback run a day
+   (e.g. `"37 3 * * *"`). Keep one: the heartbeat step only matters for the
+   native schedule.
+
 ## Debugging: "the map stopped updating"
 
 1. The run fails with a count mismatch: the scan was incomplete. The log names
@@ -262,3 +288,5 @@ Run:
 3. The endpoint changed or is blocked: there is no fallback;
    `tiles_fetch.py` has to be rewritten for the new source.
 4. GitHub disabled the schedule: run `fetch-map-data.yml` once by hand.
+5. Runs stopped but the schedule is fine: the external trigger's token may
+   have expired (cron-job.org shows 401); create a new one.
