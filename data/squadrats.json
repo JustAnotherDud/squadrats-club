@@ -1,13 +1,13 @@
 {
-  "atualizado": "2026-12-02T18:22:11Z",
+  "atualizado": "2026-12-02T22:39:34Z",
   "atletas": {
     "Zé": {
       "yard": 102,
       "yardinho": 483,
       "ubersquadrat": 8,
       "ubersquadratinho": 13,
-      "squadrats": 505,
-      "squadratinhos": 6199
+      "squadrats": 506,
+      "squadratinhos": 6205
     },
     "Xeira": {
       "yard": 122,
@@ -23,7 +23,7 @@
       "ubersquadrat": 2,
       "ubersquadratinho": 8,
       "squadrats": 140,
-      "squadratinhos": 1327
+      "squadratinhos": 1333
     },
     "Inês S.": {
       "yard": 1,
