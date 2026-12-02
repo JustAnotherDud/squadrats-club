@@ -23,7 +23,7 @@
   /* o basemap Esri tem pouco contraste: escurecer só as tiles raster */
   img.leaflet-tile { filter: brightness(.82) contrast(1.22) saturate(.9); }
 
-  #topbar { position:absolute; top:46px; left:0; right:0; z-index:1000; padding:9px 12px; display:flex; flex-direction:column; gap:7px; pointer-events:none; }
+  #topbar { position:absolute; top:calc(46px + var(--aviso-h, 0px)); left:0; right:0; z-index:1000; padding:9px 12px; display:flex; flex-direction:column; gap:7px; pointer-events:none; }
   #topbar h1 { font-size:15px; margin:0; font-weight:700; font-family:var(--f-tit); text-shadow:0 1px 4px rgba(0,0,0,.85); }
   .seg { display:flex; gap:5px; pointer-events:auto; flex-wrap:wrap; }
   .seg button { background:rgba(27,25,38,.92); color:var(--tinta-2); border:1px solid var(--rule); border-radius:3px; padding:6px 10px; font-size:11.5px; font-family:var(--f-mono); cursor:pointer; backdrop-filter: blur(4px); display:flex; align-items:center; gap:6px; }

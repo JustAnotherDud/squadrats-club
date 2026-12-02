@@ -271,8 +271,26 @@ function _barraTopo(el) {
   } else {
     el.classList.add('overlay');
     document.body.insertBefore(el, (antes && antes.nextSibling) || document.body.firstChild);
+    _empilharOverlay();
   }
 }
+
+// Barras em overlay (position:fixed) ficam por baixo da navbar, nunca por
+// cima: antes cobriam-na (top:0, z-index acima) e não dava para mudar de
+// separador enquanto o aviso estava visível. Empilham umas sob as outras e
+// publicam a altura total em --aviso-h, para a página empurrar o que está
+// no topo (club.html: #topbar).
+function _empilharOverlay() {
+  const nav = document.getElementById('site-nav');
+  let y = nav ? nav.offsetHeight : 0;
+  for (const b of document.querySelectorAll('#aviso-stale.overlay, #aviso-classificar.overlay')) {
+    b.style.top = y + 'px';
+    y += b.offsetHeight;
+  }
+  document.documentElement.style.setProperty('--aviso-h',
+    (y - (nav ? nav.offsetHeight : 0)) + 'px');
+}
+window.addEventListener('resize', _empilharOverlay);
 
 // Se o snapshot tem mais de DADOS_VELHOS_H horas, o cron pode ter falhado e
 // os números estão a mostrar o dia anterior com ar de frescos.
@@ -283,7 +301,7 @@ function _barraTopo(el) {
 const DADOS_VELHOS_H = 14;
 function avisoDadosVelhos(iso) {
   const antigo = document.getElementById('aviso-stale');
-  if (antigo) antigo.remove();
+  if (antigo) { antigo.remove(); _empilharOverlay(); }
   if (!iso) return false;
   const h = (Date.now() - Date.parse(iso)) / 3.6e6;
   if (!(h > DADOS_VELHOS_H)) return false;
@@ -303,7 +321,7 @@ function avisoDadosVelhos(iso) {
 // a quem abre o site. `avisos` vem de club_regioes.json.avisos (classify_club.py).
 function avisoPorClassificar(avisos) {
   const antigo = document.getElementById('aviso-classificar');
-  if (antigo) antigo.remove();
+  if (antigo) { antigo.remove(); _empilharOverlay(); }
   avisos = avisos || {};
   const partes = [];
   const total = o => Object.values(o || {}).reduce((s, n) => s + n, 0);
