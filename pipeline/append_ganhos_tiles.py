@@ -29,7 +29,7 @@ import subprocess
 from datetime import datetime
 
 import eventos
-from util import load_json
+from util import load_json, dia_do_clube
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
@@ -84,7 +84,7 @@ def main(out_dir):
     if not novo:
         print("append_ganhos_tiles: sem club.json novo, nada a fazer")
         return
-    hoje = datetime.fromisoformat(novo["atualizado"]).date().isoformat()
+    hoje = dia_do_clube(datetime.fromisoformat(novo["atualizado"]))
     zoom = novo.get("zoom", 17)
 
     pasta = os.path.join(out_dir, PASTA)

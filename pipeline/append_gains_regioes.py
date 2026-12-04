@@ -15,7 +15,7 @@ from datetime import datetime, timezone
 
 import eventos
 import gains_regioes
-from util import iso_utc, load_json
+from util import iso_utc, load_json, dia_do_clube
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
@@ -26,7 +26,7 @@ def main(out_dir):
     if not novo:
         print("append_gains_regioes: sem club_regioes.json novo, nada a fazer")
         return
-    hoje = datetime.fromisoformat(novo["atualizado"]).date().isoformat()
+    hoje = dia_do_clube(datetime.fromisoformat(novo["atualizado"]))
 
     existente = gains_regioes.carregar(out_dir)
     por_data = {x["data"]: x for x in existente["dias"]}
