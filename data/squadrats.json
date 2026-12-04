@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-02T22:39:34Z",
+  "atualizado": "2026-12-04T01:57:08Z",
   "atletas": {
     "Zé": {
       "yard": 102,
@@ -20,10 +20,10 @@
     "Carolina": {
       "yard": 2,
       "yardinho": 81,
-      "ubersquadrat": 2,
+      "ubersquadrat": 3,
       "ubersquadratinho": 8,
-      "squadrats": 140,
-      "squadratinhos": 1333
+      "squadrats": 142,
+      "squadratinhos": 1339
     },
     "Inês S.": {
       "yard": 1,
@@ -31,7 +31,7 @@
       "ubersquadrat": 2,
       "ubersquadratinho": 3,
       "squadrats": 74,
-      "squadratinhos": 754
+      "squadratinhos": 755
     },
     "Pedro": {
       "yard": 5,
