@@ -4,7 +4,7 @@ from datetime import timedelta, timezone
 # Um sync de madrugada apanha o que se fez ao fim do dia anterior (ninguém
 # corre às 2h; o GitHub é que salta corridas e a seguinte "descobre" tudo).
 # Por isso as corridas antes das CORTE_H UTC contam para o dia anterior.
-CORTE_H = 6
+CORTE_H = 4
 
 
 def load_json(path, default=None):

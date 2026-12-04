@@ -167,8 +167,10 @@ and übersquadrat.
 documented API. The athletes' maps are public and the UID is in the map URL.
 To avoid abuse:
 
-- At most 6 runs a day. Recompute the worst-case request count before raising
-  it.
+- At most 12 runs a day (every 2 h). Cost: an unchanged run is 1 probe per
+  athlete; the full scan only happens for athletes whose total changed, so
+  more runs do not multiply the heavy requests. Recompute the worst-case
+  count before raising it again.
 - Identifiable `User-Agent` and low concurrency (`DISCOVERY_CONCURRENCY=4`,
   `FETCH_CONCURRENCY=6` in `tiles_fetch.py`).
 - Publish only derived aggregates, never raw tiles.
@@ -268,14 +270,16 @@ fire). A free external cron calling `workflow_dispatch` is punctual.
      `Accept: application/vnd.github+json`, `X-GitHub-Api-Version: 2022-11-28`,
      `User-Agent: squadrats-club-cron`
    - Body: `{"ref":"main"}`
-   - Schedule (UTC): minute 7, hours 1, 5, 9, 13, 17, 20 (same as the workflow;
-     do not go above 6 a day, see the usage rules above). Success is HTTP 204.
+   - Schedule (UTC): minute 50, odd hours 1, 3, 5, …, 23 (12 a day, see the usage
+     rules above). The last run at 23:50 catches the day's late activities.
+     Success is HTTP 204.
    - Enable "notify on failure".
 3. **Test** with "Test run": a `workflow_dispatch` run must appear in the
    Actions tab within seconds.
 4. **Native schedule.** While both are active, a day can get up to 12 runs
-   (twice the requests to Squadrats). After a few days of reliable external
+   (more probes to Squadrats). After a few days of reliable external
    runs, cut the `cron:` in `fetch-map-data.yml` to one fallback run a day
+   and lower `DADOS_VELHOS_H` in `shared.js` from 14 to ~5 (two missed runs)
    (e.g. `"37 3 * * *"`). Keep one: the heartbeat step only matters for the
    native schedule.
 
