@@ -25,6 +25,8 @@ Tipos (partes):
 """
 import os
 
+from util import dia_do_clube
+
 # patamares por nível: concelho arranca em 25 (~1 km² coberto), distrito
 # mais alto porque acumula mais. Só cruzados para cima.
 MARCOS = {
@@ -213,7 +215,7 @@ def snapshots_por_dia(repo, branch="origin/data", desde=None,
     UTC (ver snapshots_commits). Um commit saltado no meio do histórico faz um
     dia colapsar no anterior; quem chama decide o que fazer com `saltados`."""
     snaps, saltados = snapshots_commits(repo, branch, path, desde, com_anterior)
-    return {ts.date().isoformat(): d for ts, d in snaps}, saltados
+    return {dia_do_clube(ts): d for ts, d in snaps}, saltados
 
 
 def _idx(nome):

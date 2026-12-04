@@ -20,7 +20,7 @@ inteiro apareceria como um pico só por ter sido acrescentado ao ATHLETES.
 import json
 import os
 from datetime import datetime, timezone
-from util import iso_utc
+from util import iso_utc, dia_do_clube
 
 CAMPOS = ["squadrats", "squadratinhos", "yard", "yardinho",
           "ubersquadrat", "ubersquadratinho"]
@@ -64,7 +64,7 @@ def _somar(destino, novo):
 def actualizar(data_dir, atletas_agora, hoje_iso=None):
     """Acumula na entrada do dia corrente o que mudou desde a última corrida.
     Devolve o delta desta corrida ({} se nada mudou)."""
-    hoje_iso = hoje_iso or datetime.now(timezone.utc).date().isoformat()
+    hoje_iso = hoje_iso or dia_do_clube(datetime.now(timezone.utc))
     path = os.path.join(data_dir, "daily_gains.json")
 
     if os.path.exists(path):

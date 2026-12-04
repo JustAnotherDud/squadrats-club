@@ -290,7 +290,7 @@ function _empilharOverlay() {
   document.documentElement.style.setProperty('--aviso-h',
     (y - (nav ? nav.offsetHeight : 0)) + 'px');
 }
-window.addEventListener('resize', _empilharOverlay);
+if (typeof window !== 'undefined') window.addEventListener('resize', _empilharOverlay);
 
 // Se o snapshot tem mais de DADOS_VELHOS_H horas, o cron pode ter falhado e
 // os números estão a mostrar o dia anterior com ar de frescos.

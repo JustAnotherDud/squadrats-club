@@ -14,7 +14,7 @@ import os
 import daily_gains
 from atletas import ATHLETES, known_squadratinhos
 from tiles_fetch import GEOMETRY_LAYERS, scan_athlete, squares_validados
-from util import iso_utc
+from util import iso_utc, dia_do_clube
 
 
 def fetch_totals(uid, known=None):
@@ -71,7 +71,7 @@ def main(out_dir):
     print(f"escrito: {out_path}")
 
     # base = ultimo_total guardado no próprio daily_gains.json (ver daily_gains.py)
-    delta = daily_gains.actualizar(out_dir, result["atletas"], hoje_iso=inicio.date().isoformat())
+    delta = daily_gains.actualizar(out_dir, result["atletas"], hoje_iso=dia_do_clube(inicio))
     if delta:
         print(f"ganhos desde a última corrida: {delta}")
     else:

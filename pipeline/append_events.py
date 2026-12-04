@@ -20,7 +20,7 @@ import subprocess
 from datetime import datetime, timezone
 
 import eventos
-from util import iso_utc
+from util import iso_utc, dia_do_clube
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
@@ -72,7 +72,7 @@ def main(out_dir):
         return
     with open(novo_path, encoding="utf-8") as f:
         novo = json.load(f)
-    hoje = datetime.fromisoformat(novo["atualizado"]).date().isoformat()
+    hoje = dia_do_clube(datetime.fromisoformat(novo["atualizado"]))
 
     events_path = os.path.join(out_dir, "events.json")
     try:
