@@ -257,8 +257,11 @@ def casos_site(copia):
     amostra = []
     for pref in ("c-", "d-", "pais-pt", "es-r-", "es-z-", "pais-es"):
         amostra += [n for n in lugares if n.startswith(pref)][:1]
-    paginas = ["index.html", "club.html", "analise.html", "historico.html", "diario.html", "ganhos.html",
-               "lugares/index.html", "atletas/index.html", "atletas/ana.html", "atletas/celia.html"]
+    # c-almada = concelho com actividade (era a amostra "c-" antes de haver
+    # stubs sem actividade); c-abrantes = concelho sem actividade
+    amostra += ["c-almada.html"]
+    paginas =["index.html", "club.html", "analise.html", "historico.html", "diario.html", "ganhos.html",
+               "lugares/index.html", "lugares/index.html#zona", "club.html#lugar=c-abrantes", "atletas/index.html", "atletas/ana.html", "atletas/celia.html"]
     paginas += [f"lugares/{n}" for n in amostra]
     # deep-link #ganhos=: o dia todo, só um atleta, um dia sem ganhos, um atleta sem ganhos nesse dia
     paginas += ["club.html#ganhos=2026-09-02", "club.html#ganhos=2026-09-02&atleta=bruno",
@@ -353,6 +356,35 @@ def casos_site(copia):
                 if page.is_visible("#ganhos-limpar"):
                     page.click("#ganhos-limpar")
                 r["ganhos limpo"] = page.evaluate(lido)
+            if pag == "lugares/index.html#zona":
+                # interruptor "Incluir lugares sem atividade": desligado a lista é a de
+                # sempre; ligado entram os sem actividade; desligado outra vez volta igual
+                antes = page.inner_html("#lista")
+                page.click("#idx-inativos")
+                page.wait_for_timeout(500)
+                r["interruptor ligado"] = {
+                    "linhas": page.locator("#lista tbody tr").count(),
+                    "inativas": page.locator("tr.inativo").count(),
+                    "primeira": resumo(page.locator("tr.inativo").first.inner_text()),
+                }
+                page.click("#idx-inativos")
+                page.wait_for_timeout(200)
+                r["interruptor desligado igual ao inicial"] = page.inner_html("#lista") == antes
+                # pesquisa com o interruptor desligado acha os sem actividade e avisa
+                page.fill("#idx-q", "abr")
+                page.wait_for_timeout(300)
+                r["pesquisa abr"] = {
+                    "aviso": page.inner_text("#idx-aviso") if page.is_visible("#idx-aviso") else None,
+                    "linhas": [t.inner_text().replace("\n", " ").replace("\t", " ")
+                               for t in page.locator("#lista tbody tr").all()],
+                }
+            if pag == "club.html#lugar=c-abrantes":
+                # concelho sem actividade: o limite entra a ouro e o mapa enquadra-o
+                r["limite"] = page.evaluate("""() => ({
+                    ouro: [...document.querySelectorAll('#map .leaflet-overlay-pane path')]
+                        .filter(p => p.getAttribute('stroke') === '#e6bd63').length,
+                    zoom: map.getZoom(),
+                })""")
             if pag == "analise.html":
                 page.click('#topbar .seg-visao button[data-val="distritos"]')
                 page.wait_for_timeout(200)

@@ -707,21 +707,1237 @@
       "sha": "1dc6331e94a89c77"
      }
     },
+    "lugares/c-abrantes.html": {
+     "n": 27,
+     "sha": "3493dc0d1c4168be"
+    },
+    "lugares/c-agueda.html": {
+     "n": 27,
+     "sha": "a867ffd841ba6b58"
+    },
+    "lugares/c-aguiar-da-beira.html": {
+     "n": 27,
+     "sha": "d38ec0dbe5518061"
+    },
+    "lugares/c-alandroal.html": {
+     "n": 27,
+     "sha": "4501ed1c70f77430"
+    },
+    "lugares/c-albergaria-a-velha.html": {
+     "n": 27,
+     "sha": "28d0ff03fcac9c87"
+    },
+    "lugares/c-albufeira.html": {
+     "n": 27,
+     "sha": "3911ea1b9c168660"
+    },
+    "lugares/c-alcacer-do-sal.html": {
+     "n": 27,
+     "sha": "c0cc93f30714158f"
+    },
+    "lugares/c-alcanena.html": {
+     "n": 27,
+     "sha": "f3fabb8f5a1507b7"
+    },
+    "lugares/c-alcobaca.html": {
+     "n": 27,
+     "sha": "d5f4a25f8138c13a"
+    },
+    "lugares/c-alcochete.html": {
+     "n": 27,
+     "sha": "c29386bb1bb659ba"
+    },
+    "lugares/c-alcoutim.html": {
+     "n": 27,
+     "sha": "687bcfd14848d5ca"
+    },
+    "lugares/c-alenquer.html": {
+     "n": 27,
+     "sha": "03a3dfcd1aa7f7c6"
+    },
+    "lugares/c-alfandega-da-fe.html": {
+     "n": 27,
+     "sha": "7e3b77862a470ee6"
+    },
+    "lugares/c-alijo.html": {
+     "n": 27,
+     "sha": "cd77b173df26cf50"
+    },
+    "lugares/c-aljezur.html": {
+     "n": 27,
+     "sha": "2e188e77efbd7d2e"
+    },
+    "lugares/c-aljustrel.html": {
+     "n": 27,
+     "sha": "3acbc7c696edb597"
+    },
     "lugares/c-almada.html": {
      "n": 27,
      "sha": "35fe730e5a9626ed"
+    },
+    "lugares/c-almeida.html": {
+     "n": 27,
+     "sha": "a712a6265879e604"
+    },
+    "lugares/c-almeirim.html": {
+     "n": 27,
+     "sha": "9bdc8ba0e2e2aaac"
+    },
+    "lugares/c-almodovar.html": {
+     "n": 27,
+     "sha": "33efc35f0bb4e3fb"
+    },
+    "lugares/c-alpiarca.html": {
+     "n": 27,
+     "sha": "627f50073c537ebd"
+    },
+    "lugares/c-alter-do-chao.html": {
+     "n": 27,
+     "sha": "9d29314b56faf77c"
+    },
+    "lugares/c-alvaiazere.html": {
+     "n": 27,
+     "sha": "434db2b5585da3c0"
+    },
+    "lugares/c-alvito.html": {
+     "n": 27,
+     "sha": "a5e7ae89e5f23a03"
     },
     "lugares/c-amadora.html": {
      "n": 27,
      "sha": "35e28a68a6421546"
     },
+    "lugares/c-amarante.html": {
+     "n": 27,
+     "sha": "4f9b5a2b17a6634c"
+    },
+    "lugares/c-amares.html": {
+     "n": 27,
+     "sha": "255d1a53c67613a7"
+    },
+    "lugares/c-anadia.html": {
+     "n": 27,
+     "sha": "a3fe8cbcd326ae97"
+    },
+    "lugares/c-angra-do-heroismo.html": {
+     "n": 27,
+     "sha": "a69e726ba7ae8004"
+    },
+    "lugares/c-ansiao.html": {
+     "n": 27,
+     "sha": "883c27faa7687a49"
+    },
+    "lugares/c-arcos-de-valdevez.html": {
+     "n": 27,
+     "sha": "5d7d401c7719a6a0"
+    },
+    "lugares/c-arganil.html": {
+     "n": 27,
+     "sha": "e0f2b539e97dc7de"
+    },
+    "lugares/c-armamar.html": {
+     "n": 27,
+     "sha": "6c71e5bc47bfc2d0"
+    },
+    "lugares/c-arouca.html": {
+     "n": 27,
+     "sha": "368d7192f0cda5f9"
+    },
+    "lugares/c-arraiolos.html": {
+     "n": 27,
+     "sha": "3ed0fb9f58537009"
+    },
+    "lugares/c-arronches.html": {
+     "n": 27,
+     "sha": "ea8fd2139bb4b3ff"
+    },
+    "lugares/c-arruda-dos-vinhos.html": {
+     "n": 27,
+     "sha": "1dbcb86e7f006fa4"
+    },
+    "lugares/c-aveiro.html": {
+     "n": 27,
+     "sha": "4e5b9eb2ac62094b"
+    },
+    "lugares/c-avis.html": {
+     "n": 27,
+     "sha": "3d35e264f34981d6"
+    },
+    "lugares/c-azambuja.html": {
+     "n": 27,
+     "sha": "53bb6695f132c681"
+    },
+    "lugares/c-baiao.html": {
+     "n": 27,
+     "sha": "068c27c87b131b3d"
+    },
+    "lugares/c-barcelos.html": {
+     "n": 27,
+     "sha": "9dadd0914f30b574"
+    },
+    "lugares/c-barrancos.html": {
+     "n": 27,
+     "sha": "8613096e362af523"
+    },
     "lugares/c-barreiro.html": {
      "n": 27,
      "sha": "534d7445c1c9de6b"
     },
+    "lugares/c-batalha.html": {
+     "n": 27,
+     "sha": "809fcb234c54b2ba"
+    },
+    "lugares/c-beja.html": {
+     "n": 27,
+     "sha": "029dd748a2693e68"
+    },
+    "lugares/c-belmonte.html": {
+     "n": 27,
+     "sha": "1acc5971b183c7da"
+    },
+    "lugares/c-benavente.html": {
+     "n": 27,
+     "sha": "57b87df33ecdfc12"
+    },
+    "lugares/c-bombarral.html": {
+     "n": 27,
+     "sha": "f26a2eb2e905a1a9"
+    },
+    "lugares/c-borba.html": {
+     "n": 27,
+     "sha": "eb5eb88a8b62f691"
+    },
+    "lugares/c-boticas.html": {
+     "n": 27,
+     "sha": "dadfc6c3cdee80be"
+    },
+    "lugares/c-braga.html": {
+     "n": 27,
+     "sha": "726e0b11968f5df2"
+    },
+    "lugares/c-braganca.html": {
+     "n": 27,
+     "sha": "9a55dfa7d680daee"
+    },
+    "lugares/c-cabeceiras-de-basto.html": {
+     "n": 27,
+     "sha": "50f1e515b92a8bf6"
+    },
+    "lugares/c-cadaval.html": {
+     "n": 27,
+     "sha": "f9ab5892bd239e33"
+    },
+    "lugares/c-caldas-da-rainha.html": {
+     "n": 27,
+     "sha": "4cd92d7b45c01bdf"
+    },
+    "lugares/c-calheta-acores.html": {
+     "n": 27,
+     "sha": "29162994c2060a25"
+    },
+    "lugares/c-calheta-madeira.html": {
+     "n": 27,
+     "sha": "b9cfc2401dc8b21d"
+    },
+    "lugares/c-camara-de-lobos.html": {
+     "n": 27,
+     "sha": "31b713004f76f2f7"
+    },
+    "lugares/c-caminha.html": {
+     "n": 27,
+     "sha": "5ca169c94e50abe9"
+    },
+    "lugares/c-campo-maior.html": {
+     "n": 27,
+     "sha": "dc2014cf2e717e18"
+    },
+    "lugares/c-cantanhede.html": {
+     "n": 27,
+     "sha": "71ee3c7ccdf5b77b"
+    },
+    "lugares/c-carrazeda-de-ansiaes.html": {
+     "n": 27,
+     "sha": "aaebe5a3210842d8"
+    },
+    "lugares/c-carregal-do-sal.html": {
+     "n": 27,
+     "sha": "5e1e313d66286ae0"
+    },
+    "lugares/c-cartaxo.html": {
+     "n": 27,
+     "sha": "c1fa0a2db4ca3e69"
+    },
+    "lugares/c-cascais.html": {
+     "n": 27,
+     "sha": "46834e8af9152898"
+    },
+    "lugares/c-castanheira-de-pera.html": {
+     "n": 27,
+     "sha": "5899462baf2f12b7"
+    },
+    "lugares/c-castelo-branco.html": {
+     "n": 27,
+     "sha": "016875e0625750bb"
+    },
+    "lugares/c-castelo-de-paiva.html": {
+     "n": 27,
+     "sha": "46a97184268a20c8"
+    },
+    "lugares/c-castelo-de-vide.html": {
+     "n": 27,
+     "sha": "c7492bcde07ef448"
+    },
+    "lugares/c-castro-daire.html": {
+     "n": 27,
+     "sha": "bdc51f521486cd68"
+    },
+    "lugares/c-castro-marim.html": {
+     "n": 27,
+     "sha": "87f0d645fffe17f2"
+    },
+    "lugares/c-castro-verde.html": {
+     "n": 27,
+     "sha": "b0e803cd5bc1ee37"
+    },
+    "lugares/c-celorico-da-beira.html": {
+     "n": 27,
+     "sha": "c04016c9d23af52a"
+    },
+    "lugares/c-celorico-de-basto.html": {
+     "n": 27,
+     "sha": "888de1d81e215e45"
+    },
+    "lugares/c-chamusca.html": {
+     "n": 27,
+     "sha": "65cc7b2b8db78722"
+    },
+    "lugares/c-chaves.html": {
+     "n": 27,
+     "sha": "a2a232f42676c355"
+    },
+    "lugares/c-cinfaes.html": {
+     "n": 27,
+     "sha": "741838a7a5f76146"
+    },
+    "lugares/c-coimbra.html": {
+     "n": 27,
+     "sha": "6ecb45d253f2c969"
+    },
+    "lugares/c-condeixa-a-nova.html": {
+     "n": 27,
+     "sha": "7127d635295526de"
+    },
+    "lugares/c-constancia.html": {
+     "n": 27,
+     "sha": "5ffff16d2335725f"
+    },
+    "lugares/c-coruche.html": {
+     "n": 27,
+     "sha": "e42b23ab35857e26"
+    },
+    "lugares/c-corvo.html": {
+     "n": 27,
+     "sha": "75e35f54c810c298"
+    },
+    "lugares/c-covilha.html": {
+     "n": 27,
+     "sha": "4b83ddfd93ac0c43"
+    },
+    "lugares/c-crato.html": {
+     "n": 27,
+     "sha": "c16e9095655acce2"
+    },
+    "lugares/c-cuba.html": {
+     "n": 27,
+     "sha": "bcfd6606370535d8"
+    },
+    "lugares/c-elvas.html": {
+     "n": 27,
+     "sha": "6010ef6dbe8a483d"
+    },
+    "lugares/c-entroncamento.html": {
+     "n": 27,
+     "sha": "0bfb50e0e9cfa3f5"
+    },
+    "lugares/c-espinho.html": {
+     "n": 27,
+     "sha": "c9b2af7d57823ae1"
+    },
+    "lugares/c-esposende.html": {
+     "n": 27,
+     "sha": "11bc600d8439a12f"
+    },
+    "lugares/c-estarreja.html": {
+     "n": 27,
+     "sha": "5068c1ef04ca9f15"
+    },
+    "lugares/c-estremoz.html": {
+     "n": 27,
+     "sha": "00e5802bb83dae8f"
+    },
+    "lugares/c-evora.html": {
+     "n": 27,
+     "sha": "0d2673ffec491f3d"
+    },
+    "lugares/c-fafe.html": {
+     "n": 27,
+     "sha": "9bda0f93f9a25377"
+    },
+    "lugares/c-faro.html": {
+     "n": 27,
+     "sha": "111cfc4337cc8015"
+    },
+    "lugares/c-felgueiras.html": {
+     "n": 27,
+     "sha": "0dff662c5dcbad98"
+    },
+    "lugares/c-ferreira-do-alentejo.html": {
+     "n": 27,
+     "sha": "a270813c1a2dfd54"
+    },
+    "lugares/c-ferreira-do-zezere.html": {
+     "n": 27,
+     "sha": "ec5a60fa2618d4f7"
+    },
+    "lugares/c-figueira-da-foz.html": {
+     "n": 27,
+     "sha": "420f8d3892f72d1d"
+    },
+    "lugares/c-figueira-de-castelo-rodrigo.html": {
+     "n": 27,
+     "sha": "d8231c05a462822b"
+    },
+    "lugares/c-figueiro-dos-vinhos.html": {
+     "n": 27,
+     "sha": "8d8f28a33a2eb038"
+    },
+    "lugares/c-fornos-de-algodres.html": {
+     "n": 27,
+     "sha": "058af6672e554af3"
+    },
+    "lugares/c-freixo-de-espada-a-cinta.html": {
+     "n": 27,
+     "sha": "5af44e535639e72b"
+    },
+    "lugares/c-fronteira.html": {
+     "n": 27,
+     "sha": "f431961b978f461f"
+    },
+    "lugares/c-funchal.html": {
+     "n": 27,
+     "sha": "3da17e673167cfa4"
+    },
+    "lugares/c-fundao.html": {
+     "n": 27,
+     "sha": "08a2a65c26196f95"
+    },
+    "lugares/c-gaviao.html": {
+     "n": 27,
+     "sha": "7bce4abbb3029e75"
+    },
+    "lugares/c-gois.html": {
+     "n": 27,
+     "sha": "09ed11887490a2cc"
+    },
+    "lugares/c-golega.html": {
+     "n": 27,
+     "sha": "f20d80c52e4dcd3a"
+    },
+    "lugares/c-gondomar.html": {
+     "n": 27,
+     "sha": "6668c837e0a92c95"
+    },
+    "lugares/c-gouveia.html": {
+     "n": 27,
+     "sha": "449352103fef1dcd"
+    },
+    "lugares/c-grandola.html": {
+     "n": 27,
+     "sha": "bf5d0fea896eaeac"
+    },
+    "lugares/c-guarda.html": {
+     "n": 27,
+     "sha": "03b961c6f165de9e"
+    },
+    "lugares/c-guimaraes.html": {
+     "n": 27,
+     "sha": "7d03491035499476"
+    },
+    "lugares/c-horta.html": {
+     "n": 27,
+     "sha": "f547d0a69284973f"
+    },
+    "lugares/c-idanha-a-nova.html": {
+     "n": 27,
+     "sha": "ce0e02e7d3b565ea"
+    },
+    "lugares/c-ilhavo.html": {
+     "n": 27,
+     "sha": "f55019200beacfdd"
+    },
+    "lugares/c-lagoa-acores.html": {
+     "n": 27,
+     "sha": "450310bbecee9059"
+    },
+    "lugares/c-lagoa-faro.html": {
+     "n": 27,
+     "sha": "d3dab78ceb7507a2"
+    },
+    "lugares/c-lagos.html": {
+     "n": 27,
+     "sha": "b36c64b5fb7f175e"
+    },
+    "lugares/c-lajes-das-flores.html": {
+     "n": 27,
+     "sha": "a96369295afdc316"
+    },
+    "lugares/c-lajes-do-pico.html": {
+     "n": 27,
+     "sha": "73bc4800ad9c6275"
+    },
+    "lugares/c-lamego.html": {
+     "n": 27,
+     "sha": "99a775a67aa7c9d7"
+    },
+    "lugares/c-leiria.html": {
+     "n": 27,
+     "sha": "1356e6ef553d472e"
+    },
     "lugares/c-lisboa.html": {
      "n": 27,
      "sha": "c2e26ea2158e7683"
+    },
+    "lugares/c-loule.html": {
+     "n": 27,
+     "sha": "210c0a640f569c5e"
+    },
+    "lugares/c-loures.html": {
+     "n": 27,
+     "sha": "272d64128f14ccc5"
+    },
+    "lugares/c-lourinha.html": {
+     "n": 27,
+     "sha": "68468c3998c3aca7"
+    },
+    "lugares/c-lousa.html": {
+     "n": 27,
+     "sha": "54ea49696602a2ca"
+    },
+    "lugares/c-lousada.html": {
+     "n": 27,
+     "sha": "9ae991dbc47f91f4"
+    },
+    "lugares/c-macao.html": {
+     "n": 27,
+     "sha": "36c0e3c53337c35a"
+    },
+    "lugares/c-macedo-de-cavaleiros.html": {
+     "n": 27,
+     "sha": "ef50923f3912915c"
+    },
+    "lugares/c-machico.html": {
+     "n": 27,
+     "sha": "7673180d5c8582fb"
+    },
+    "lugares/c-madalena.html": {
+     "n": 27,
+     "sha": "faef29207ec0daec"
+    },
+    "lugares/c-mafra.html": {
+     "n": 27,
+     "sha": "bb845d163bf36bf6"
+    },
+    "lugares/c-maia.html": {
+     "n": 27,
+     "sha": "bd691841605e4621"
+    },
+    "lugares/c-mangualde.html": {
+     "n": 27,
+     "sha": "4e12913d126bdeef"
+    },
+    "lugares/c-manteigas.html": {
+     "n": 27,
+     "sha": "34698090622d1b25"
+    },
+    "lugares/c-marco-de-canaveses.html": {
+     "n": 27,
+     "sha": "2c6321b6ced3002b"
+    },
+    "lugares/c-marinha-grande.html": {
+     "n": 27,
+     "sha": "d3e771623a3ce369"
+    },
+    "lugares/c-marvao.html": {
+     "n": 27,
+     "sha": "51898c9d486f96ff"
+    },
+    "lugares/c-matosinhos.html": {
+     "n": 27,
+     "sha": "3f0d13382df02ec2"
+    },
+    "lugares/c-mealhada.html": {
+     "n": 27,
+     "sha": "0d00765e67fd03a7"
+    },
+    "lugares/c-meda.html": {
+     "n": 27,
+     "sha": "319edbfe032a31fd"
+    },
+    "lugares/c-melgaco.html": {
+     "n": 27,
+     "sha": "be699630e257363e"
+    },
+    "lugares/c-mertola.html": {
+     "n": 27,
+     "sha": "ebdaadd5c1a72bb8"
+    },
+    "lugares/c-mesao-frio.html": {
+     "n": 27,
+     "sha": "88b3db5152001b7d"
+    },
+    "lugares/c-mira.html": {
+     "n": 27,
+     "sha": "d23ac15751ce4c34"
+    },
+    "lugares/c-miranda-do-corvo.html": {
+     "n": 27,
+     "sha": "dd956524c75112d6"
+    },
+    "lugares/c-miranda-do-douro.html": {
+     "n": 27,
+     "sha": "bbab5b0eda90ad61"
+    },
+    "lugares/c-mirandela.html": {
+     "n": 27,
+     "sha": "33f7900af41f8914"
+    },
+    "lugares/c-mogadouro.html": {
+     "n": 27,
+     "sha": "d2698d69af907bc8"
+    },
+    "lugares/c-moimenta-da-beira.html": {
+     "n": 27,
+     "sha": "978673553ae57814"
+    },
+    "lugares/c-moita.html": {
+     "n": 27,
+     "sha": "d9af866ccbc1c5ff"
+    },
+    "lugares/c-moncao.html": {
+     "n": 27,
+     "sha": "fde92bf8d5ea9e3b"
+    },
+    "lugares/c-monchique.html": {
+     "n": 27,
+     "sha": "047daa5c73b3ba0e"
+    },
+    "lugares/c-mondim-de-basto.html": {
+     "n": 27,
+     "sha": "67b2086c2adce4d7"
+    },
+    "lugares/c-monforte.html": {
+     "n": 27,
+     "sha": "7c35800ade3e1ade"
+    },
+    "lugares/c-montalegre.html": {
+     "n": 27,
+     "sha": "2141f45875625213"
+    },
+    "lugares/c-montemor-o-novo.html": {
+     "n": 27,
+     "sha": "b8ad8fe55df2d263"
+    },
+    "lugares/c-montemor-o-velho.html": {
+     "n": 27,
+     "sha": "46652a4ca6e56137"
+    },
+    "lugares/c-montijo.html": {
+     "n": 27,
+     "sha": "018eda26dd44558f"
+    },
+    "lugares/c-mora.html": {
+     "n": 27,
+     "sha": "3b17a4411f9a0217"
+    },
+    "lugares/c-mortagua.html": {
+     "n": 27,
+     "sha": "3bb20d358789fe3b"
+    },
+    "lugares/c-moura.html": {
+     "n": 27,
+     "sha": "db4139956ee0724d"
+    },
+    "lugares/c-mourao.html": {
+     "n": 27,
+     "sha": "5ce2249e08882a65"
+    },
+    "lugares/c-murca.html": {
+     "n": 27,
+     "sha": "e0950da06a34fe8a"
+    },
+    "lugares/c-murtosa.html": {
+     "n": 27,
+     "sha": "f18ce249d2bfab31"
+    },
+    "lugares/c-nazare.html": {
+     "n": 27,
+     "sha": "65446b8487cf72a6"
+    },
+    "lugares/c-nelas.html": {
+     "n": 27,
+     "sha": "f25e9a785d3d2ce9"
+    },
+    "lugares/c-nisa.html": {
+     "n": 27,
+     "sha": "18d7ed0b1fe6d7b9"
+    },
+    "lugares/c-nordeste.html": {
+     "n": 27,
+     "sha": "62be58681105ea4e"
+    },
+    "lugares/c-obidos.html": {
+     "n": 27,
+     "sha": "768f7446ebdc33f6"
+    },
+    "lugares/c-odemira.html": {
+     "n": 27,
+     "sha": "2bdc4e42edf12e86"
+    },
+    "lugares/c-odivelas.html": {
+     "n": 27,
+     "sha": "99f43ffadb67aefd"
+    },
+    "lugares/c-oeiras.html": {
+     "n": 27,
+     "sha": "d2bf54fa477365b0"
+    },
+    "lugares/c-oleiros.html": {
+     "n": 27,
+     "sha": "30f581b139a28098"
+    },
+    "lugares/c-olhao.html": {
+     "n": 27,
+     "sha": "d882ba6d6f0ecd9f"
+    },
+    "lugares/c-oliveira-de-azemeis.html": {
+     "n": 27,
+     "sha": "308839ea3a9e08e7"
+    },
+    "lugares/c-oliveira-de-frades.html": {
+     "n": 27,
+     "sha": "196ebeffdce69dbc"
+    },
+    "lugares/c-oliveira-do-bairro.html": {
+     "n": 27,
+     "sha": "a9f6b3e4d23fd505"
+    },
+    "lugares/c-oliveira-do-hospital.html": {
+     "n": 27,
+     "sha": "f4e8061f47669f2e"
+    },
+    "lugares/c-ourem.html": {
+     "n": 27,
+     "sha": "2d8c497916ffd772"
+    },
+    "lugares/c-ourique.html": {
+     "n": 27,
+     "sha": "15ac9d038cadfe77"
+    },
+    "lugares/c-ovar.html": {
+     "n": 27,
+     "sha": "d3a840373ef02712"
+    },
+    "lugares/c-pacos-de-ferreira.html": {
+     "n": 27,
+     "sha": "8b2632b60d347a93"
+    },
+    "lugares/c-palmela.html": {
+     "n": 27,
+     "sha": "18573527490ba8ff"
+    },
+    "lugares/c-pampilhosa-da-serra.html": {
+     "n": 27,
+     "sha": "6f352e51097d812a"
+    },
+    "lugares/c-paredes-de-coura.html": {
+     "n": 27,
+     "sha": "dd314ca73a5160e0"
+    },
+    "lugares/c-paredes.html": {
+     "n": 27,
+     "sha": "c612d73b6d8d84ad"
+    },
+    "lugares/c-pedrogao-grande.html": {
+     "n": 27,
+     "sha": "d9a55ee29f1e8201"
+    },
+    "lugares/c-penacova.html": {
+     "n": 27,
+     "sha": "fe0e90710f13a717"
+    },
+    "lugares/c-penafiel.html": {
+     "n": 27,
+     "sha": "35fcb1bf1faf37c1"
+    },
+    "lugares/c-penalva-do-castelo.html": {
+     "n": 27,
+     "sha": "0210c4e46abca32a"
+    },
+    "lugares/c-penamacor.html": {
+     "n": 27,
+     "sha": "46ecadcfdbd65439"
+    },
+    "lugares/c-penedono.html": {
+     "n": 27,
+     "sha": "8e2152a9a0b1ec7e"
+    },
+    "lugares/c-penela.html": {
+     "n": 27,
+     "sha": "a803d1caf698a51c"
+    },
+    "lugares/c-peniche.html": {
+     "n": 27,
+     "sha": "b3c73c72f0c832cb"
+    },
+    "lugares/c-peso-da-regua.html": {
+     "n": 27,
+     "sha": "e170df982c5e1139"
+    },
+    "lugares/c-pinhel.html": {
+     "n": 27,
+     "sha": "da851c6aefc3b972"
+    },
+    "lugares/c-pombal.html": {
+     "n": 27,
+     "sha": "9203ed4ff6e3c0c0"
+    },
+    "lugares/c-ponta-delgada.html": {
+     "n": 27,
+     "sha": "0377e8d976cef191"
+    },
+    "lugares/c-ponta-do-sol.html": {
+     "n": 27,
+     "sha": "89d458e45a91cf69"
+    },
+    "lugares/c-ponte-da-barca.html": {
+     "n": 27,
+     "sha": "0fc3c9219e8f1779"
+    },
+    "lugares/c-ponte-de-lima.html": {
+     "n": 27,
+     "sha": "933de7d42dd5c0d2"
+    },
+    "lugares/c-ponte-de-sor.html": {
+     "n": 27,
+     "sha": "822e460e51c55d55"
+    },
+    "lugares/c-portalegre.html": {
+     "n": 27,
+     "sha": "da5d150899c14f54"
+    },
+    "lugares/c-portel.html": {
+     "n": 27,
+     "sha": "7060a726fcf37d6c"
+    },
+    "lugares/c-portimao.html": {
+     "n": 27,
+     "sha": "5d107f214ddfaaa2"
+    },
+    "lugares/c-porto-de-mos.html": {
+     "n": 27,
+     "sha": "285a72d51e7c0a53"
+    },
+    "lugares/c-porto-moniz.html": {
+     "n": 27,
+     "sha": "7b089840a3a43c75"
+    },
+    "lugares/c-porto-santo.html": {
+     "n": 27,
+     "sha": "925fb283c236293f"
+    },
+    "lugares/c-porto.html": {
+     "n": 27,
+     "sha": "6545c15bd592a0db"
+    },
+    "lugares/c-povoa-de-lanhoso.html": {
+     "n": 27,
+     "sha": "9b4e4b132d9a4be9"
+    },
+    "lugares/c-povoa-de-varzim.html": {
+     "n": 27,
+     "sha": "7004e5d953cc5a4c"
+    },
+    "lugares/c-povoacao.html": {
+     "n": 27,
+     "sha": "9cb7ca90594afa4f"
+    },
+    "lugares/c-praia-da-vitoria.html": {
+     "n": 27,
+     "sha": "6e222c7f2c539eb8"
+    },
+    "lugares/c-proenca-a-nova.html": {
+     "n": 27,
+     "sha": "7309e2895b664c30"
+    },
+    "lugares/c-redondo.html": {
+     "n": 27,
+     "sha": "c96f4c58f1990a0b"
+    },
+    "lugares/c-reguengos-de-monsaraz.html": {
+     "n": 27,
+     "sha": "4a7fa6f65cbbbcfe"
+    },
+    "lugares/c-resende.html": {
+     "n": 27,
+     "sha": "e3b8a4aad6bb9a38"
+    },
+    "lugares/c-ribeira-brava.html": {
+     "n": 27,
+     "sha": "c3aa4926d7bcbee6"
+    },
+    "lugares/c-ribeira-de-pena.html": {
+     "n": 27,
+     "sha": "63dc40c350e26195"
+    },
+    "lugares/c-ribeira-grande.html": {
+     "n": 27,
+     "sha": "181f7d3d92dd1aff"
+    },
+    "lugares/c-rio-maior.html": {
+     "n": 27,
+     "sha": "287b1e305d21cd1b"
+    },
+    "lugares/c-sabrosa.html": {
+     "n": 27,
+     "sha": "0b096fc622313344"
+    },
+    "lugares/c-sabugal.html": {
+     "n": 27,
+     "sha": "3d35874a161091ab"
+    },
+    "lugares/c-salvaterra-de-magos.html": {
+     "n": 27,
+     "sha": "8b74d7b4b47e5325"
+    },
+    "lugares/c-santa-comba-dao.html": {
+     "n": 27,
+     "sha": "3f457c9cb6222531"
+    },
+    "lugares/c-santa-cruz-da-graciosa.html": {
+     "n": 27,
+     "sha": "c2e416797ed96cb9"
+    },
+    "lugares/c-santa-cruz-das-flores.html": {
+     "n": 27,
+     "sha": "ab5f563876ceb32e"
+    },
+    "lugares/c-santa-cruz.html": {
+     "n": 27,
+     "sha": "0f0336938da3b73b"
+    },
+    "lugares/c-santa-maria-da-feira.html": {
+     "n": 27,
+     "sha": "f647fd040a536a07"
+    },
+    "lugares/c-santa-marta-de-penaguiao.html": {
+     "n": 27,
+     "sha": "3b6a431aff520a1f"
+    },
+    "lugares/c-santana.html": {
+     "n": 27,
+     "sha": "d15ee41486566704"
+    },
+    "lugares/c-santarem.html": {
+     "n": 27,
+     "sha": "d142669f45e69cc1"
+    },
+    "lugares/c-santiago-do-cacem.html": {
+     "n": 27,
+     "sha": "bec77a010a22e0b7"
+    },
+    "lugares/c-santo-tirso.html": {
+     "n": 27,
+     "sha": "feaa73c9feb0daeb"
+    },
+    "lugares/c-sao-bras-de-alportel.html": {
+     "n": 27,
+     "sha": "300e647e187ee6fe"
+    },
+    "lugares/c-sao-joao-da-madeira.html": {
+     "n": 27,
+     "sha": "b1f5b398ca8132a8"
+    },
+    "lugares/c-sao-joao-da-pesqueira.html": {
+     "n": 27,
+     "sha": "d0f2226bdff0fbca"
+    },
+    "lugares/c-sao-pedro-do-sul.html": {
+     "n": 27,
+     "sha": "38adaea4cdf35aee"
+    },
+    "lugares/c-sao-roque-do-pico.html": {
+     "n": 27,
+     "sha": "66a04b1bfcc988fe"
+    },
+    "lugares/c-sao-vicente.html": {
+     "n": 27,
+     "sha": "d8ac8e9f277b510e"
+    },
+    "lugares/c-sardoal.html": {
+     "n": 27,
+     "sha": "bce2d0db81bca163"
+    },
+    "lugares/c-satao.html": {
+     "n": 27,
+     "sha": "b638bf02f77c045a"
+    },
+    "lugares/c-seia.html": {
+     "n": 27,
+     "sha": "b7f707fa26b6c1f8"
+    },
+    "lugares/c-seixal.html": {
+     "n": 27,
+     "sha": "191b290ed6706a98"
+    },
+    "lugares/c-sernancelhe.html": {
+     "n": 27,
+     "sha": "02b4b2a7ba6ca41a"
+    },
+    "lugares/c-serpa.html": {
+     "n": 27,
+     "sha": "82bd0dcdecbef1aa"
+    },
+    "lugares/c-serta.html": {
+     "n": 27,
+     "sha": "f4a81f6e3dcdcb7c"
+    },
+    "lugares/c-sesimbra.html": {
+     "n": 27,
+     "sha": "564ecaa191c278f6"
+    },
+    "lugares/c-setubal.html": {
+     "n": 27,
+     "sha": "33bc8d1e868a4612"
+    },
+    "lugares/c-sever-do-vouga.html": {
+     "n": 27,
+     "sha": "ef637688cfdd31ae"
+    },
+    "lugares/c-silves.html": {
+     "n": 27,
+     "sha": "2a5ac0c8a953e9d6"
+    },
+    "lugares/c-sines.html": {
+     "n": 27,
+     "sha": "e06b7c7004b38b31"
+    },
+    "lugares/c-sintra.html": {
+     "n": 27,
+     "sha": "58ef8f3d90b5a315"
+    },
+    "lugares/c-sobral-de-monte-agraco.html": {
+     "n": 27,
+     "sha": "ca6b37436e6857d4"
+    },
+    "lugares/c-soure.html": {
+     "n": 27,
+     "sha": "3fc261e0aed01647"
+    },
+    "lugares/c-sousel.html": {
+     "n": 27,
+     "sha": "cb3126856b5b2bb9"
+    },
+    "lugares/c-tabua.html": {
+     "n": 27,
+     "sha": "288b2abe00848858"
+    },
+    "lugares/c-tabuaco.html": {
+     "n": 27,
+     "sha": "4d20da95a0e78f3a"
+    },
+    "lugares/c-tarouca.html": {
+     "n": 27,
+     "sha": "0429435f01f96a8b"
+    },
+    "lugares/c-tavira.html": {
+     "n": 27,
+     "sha": "9f6ed86539d79631"
+    },
+    "lugares/c-terras-de-bouro.html": {
+     "n": 27,
+     "sha": "45a52c6207a09908"
+    },
+    "lugares/c-tomar.html": {
+     "n": 27,
+     "sha": "060446f22822a4d2"
+    },
+    "lugares/c-tondela.html": {
+     "n": 27,
+     "sha": "6217fe7ff7e378cc"
+    },
+    "lugares/c-torre-de-moncorvo.html": {
+     "n": 27,
+     "sha": "e77aa435ddd6862b"
+    },
+    "lugares/c-torres-novas.html": {
+     "n": 27,
+     "sha": "de32808d50f4de02"
+    },
+    "lugares/c-torres-vedras.html": {
+     "n": 27,
+     "sha": "eb51fec86f833f99"
+    },
+    "lugares/c-trancoso.html": {
+     "n": 27,
+     "sha": "906581b64c6c88ea"
+    },
+    "lugares/c-trofa.html": {
+     "n": 27,
+     "sha": "a8f00dad9942194f"
+    },
+    "lugares/c-vagos.html": {
+     "n": 27,
+     "sha": "6476a75864bfd2f4"
+    },
+    "lugares/c-vale-de-cambra.html": {
+     "n": 27,
+     "sha": "eafbd98080dae6e9"
+    },
+    "lugares/c-valenca.html": {
+     "n": 27,
+     "sha": "c58828d73a67c1e8"
+    },
+    "lugares/c-valongo.html": {
+     "n": 27,
+     "sha": "dc41aa958822d8ae"
+    },
+    "lugares/c-valpacos.html": {
+     "n": 27,
+     "sha": "35981bbef5b23c4d"
+    },
+    "lugares/c-velas.html": {
+     "n": 27,
+     "sha": "2048c00dd4e2ef21"
+    },
+    "lugares/c-vendas-novas.html": {
+     "n": 27,
+     "sha": "e9bc38e537dbb171"
+    },
+    "lugares/c-viana-do-alentejo.html": {
+     "n": 27,
+     "sha": "407c3add9158d0a9"
+    },
+    "lugares/c-viana-do-castelo.html": {
+     "n": 27,
+     "sha": "3bb363fffa8467ba"
+    },
+    "lugares/c-vidigueira.html": {
+     "n": 27,
+     "sha": "5ec6376bc2d38721"
+    },
+    "lugares/c-vieira-do-minho.html": {
+     "n": 27,
+     "sha": "be7848ba496f5c30"
+    },
+    "lugares/c-vila-de-rei.html": {
+     "n": 27,
+     "sha": "205c68e27aa200a1"
+    },
+    "lugares/c-vila-do-bispo.html": {
+     "n": 27,
+     "sha": "ec107d9e7a47189b"
+    },
+    "lugares/c-vila-do-conde.html": {
+     "n": 27,
+     "sha": "5249d6426cf3f05f"
+    },
+    "lugares/c-vila-do-porto.html": {
+     "n": 27,
+     "sha": "a1f888b91b212ad3"
+    },
+    "lugares/c-vila-flor.html": {
+     "n": 27,
+     "sha": "83d9b9c91924a057"
+    },
+    "lugares/c-vila-franca-de-xira.html": {
+     "n": 27,
+     "sha": "c9a438ba2573d884"
+    },
+    "lugares/c-vila-franca-do-campo.html": {
+     "n": 27,
+     "sha": "f4d2b9db4fad0452"
+    },
+    "lugares/c-vila-nova-da-barquinha.html": {
+     "n": 27,
+     "sha": "6290ecfd846a6fb6"
+    },
+    "lugares/c-vila-nova-de-cerveira.html": {
+     "n": 27,
+     "sha": "68fedb966d877ff6"
+    },
+    "lugares/c-vila-nova-de-famalicao.html": {
+     "n": 27,
+     "sha": "cb0b14791c09e61b"
+    },
+    "lugares/c-vila-nova-de-foz-coa.html": {
+     "n": 27,
+     "sha": "d1140525b1ae9575"
+    },
+    "lugares/c-vila-nova-de-gaia.html": {
+     "n": 27,
+     "sha": "d421756fcf24705a"
+    },
+    "lugares/c-vila-nova-de-paiva.html": {
+     "n": 27,
+     "sha": "d76cddb1847f54ef"
+    },
+    "lugares/c-vila-nova-de-poiares.html": {
+     "n": 27,
+     "sha": "a75b0f3e2a5bf47d"
+    },
+    "lugares/c-vila-pouca-de-aguiar.html": {
+     "n": 27,
+     "sha": "880ddba3c28453a3"
+    },
+    "lugares/c-vila-real-de-santo-antonio.html": {
+     "n": 27,
+     "sha": "060b7668a836def2"
+    },
+    "lugares/c-vila-real.html": {
+     "n": 27,
+     "sha": "e10914746db1d3d5"
+    },
+    "lugares/c-vila-velha-de-rodao.html": {
+     "n": 27,
+     "sha": "1bf6b13784210c30"
+    },
+    "lugares/c-vila-verde.html": {
+     "n": 27,
+     "sha": "34e3b90306820a8c"
+    },
+    "lugares/c-vila-vicosa.html": {
+     "n": 27,
+     "sha": "a56d626e00727950"
+    },
+    "lugares/c-vimioso.html": {
+     "n": 27,
+     "sha": "4bfe290c6a6f9660"
+    },
+    "lugares/c-vinhais.html": {
+     "n": 27,
+     "sha": "3fe58944d0a21d4c"
+    },
+    "lugares/c-viseu.html": {
+     "n": 27,
+     "sha": "4fe807965bfcde27"
+    },
+    "lugares/c-vizela.html": {
+     "n": 27,
+     "sha": "b2fa78470b99e39b"
+    },
+    "lugares/c-vouzela.html": {
+     "n": 27,
+     "sha": "46cb780ac8d039b4"
     },
     "lugares/d-lisboa.html": {
      "n": 27,
@@ -1512,21 +2728,1237 @@
       "sha": "1dc6331e94a89c77"
      }
     },
+    "lugares/c-abrantes.html": {
+     "n": 27,
+     "sha": "3493dc0d1c4168be"
+    },
+    "lugares/c-agueda.html": {
+     "n": 27,
+     "sha": "a867ffd841ba6b58"
+    },
+    "lugares/c-aguiar-da-beira.html": {
+     "n": 27,
+     "sha": "d38ec0dbe5518061"
+    },
+    "lugares/c-alandroal.html": {
+     "n": 27,
+     "sha": "4501ed1c70f77430"
+    },
+    "lugares/c-albergaria-a-velha.html": {
+     "n": 27,
+     "sha": "28d0ff03fcac9c87"
+    },
+    "lugares/c-albufeira.html": {
+     "n": 27,
+     "sha": "3911ea1b9c168660"
+    },
+    "lugares/c-alcacer-do-sal.html": {
+     "n": 27,
+     "sha": "c0cc93f30714158f"
+    },
+    "lugares/c-alcanena.html": {
+     "n": 27,
+     "sha": "f3fabb8f5a1507b7"
+    },
+    "lugares/c-alcobaca.html": {
+     "n": 27,
+     "sha": "d5f4a25f8138c13a"
+    },
+    "lugares/c-alcochete.html": {
+     "n": 27,
+     "sha": "c29386bb1bb659ba"
+    },
+    "lugares/c-alcoutim.html": {
+     "n": 27,
+     "sha": "687bcfd14848d5ca"
+    },
+    "lugares/c-alenquer.html": {
+     "n": 27,
+     "sha": "03a3dfcd1aa7f7c6"
+    },
+    "lugares/c-alfandega-da-fe.html": {
+     "n": 27,
+     "sha": "7e3b77862a470ee6"
+    },
+    "lugares/c-alijo.html": {
+     "n": 27,
+     "sha": "cd77b173df26cf50"
+    },
+    "lugares/c-aljezur.html": {
+     "n": 27,
+     "sha": "2e188e77efbd7d2e"
+    },
+    "lugares/c-aljustrel.html": {
+     "n": 27,
+     "sha": "3acbc7c696edb597"
+    },
     "lugares/c-almada.html": {
      "n": 27,
      "sha": "35fe730e5a9626ed"
+    },
+    "lugares/c-almeida.html": {
+     "n": 27,
+     "sha": "a712a6265879e604"
+    },
+    "lugares/c-almeirim.html": {
+     "n": 27,
+     "sha": "9bdc8ba0e2e2aaac"
+    },
+    "lugares/c-almodovar.html": {
+     "n": 27,
+     "sha": "33efc35f0bb4e3fb"
+    },
+    "lugares/c-alpiarca.html": {
+     "n": 27,
+     "sha": "627f50073c537ebd"
+    },
+    "lugares/c-alter-do-chao.html": {
+     "n": 27,
+     "sha": "9d29314b56faf77c"
+    },
+    "lugares/c-alvaiazere.html": {
+     "n": 27,
+     "sha": "434db2b5585da3c0"
+    },
+    "lugares/c-alvito.html": {
+     "n": 27,
+     "sha": "a5e7ae89e5f23a03"
     },
     "lugares/c-amadora.html": {
      "n": 27,
      "sha": "35e28a68a6421546"
     },
+    "lugares/c-amarante.html": {
+     "n": 27,
+     "sha": "4f9b5a2b17a6634c"
+    },
+    "lugares/c-amares.html": {
+     "n": 27,
+     "sha": "255d1a53c67613a7"
+    },
+    "lugares/c-anadia.html": {
+     "n": 27,
+     "sha": "a3fe8cbcd326ae97"
+    },
+    "lugares/c-angra-do-heroismo.html": {
+     "n": 27,
+     "sha": "a69e726ba7ae8004"
+    },
+    "lugares/c-ansiao.html": {
+     "n": 27,
+     "sha": "883c27faa7687a49"
+    },
+    "lugares/c-arcos-de-valdevez.html": {
+     "n": 27,
+     "sha": "5d7d401c7719a6a0"
+    },
+    "lugares/c-arganil.html": {
+     "n": 27,
+     "sha": "e0f2b539e97dc7de"
+    },
+    "lugares/c-armamar.html": {
+     "n": 27,
+     "sha": "6c71e5bc47bfc2d0"
+    },
+    "lugares/c-arouca.html": {
+     "n": 27,
+     "sha": "368d7192f0cda5f9"
+    },
+    "lugares/c-arraiolos.html": {
+     "n": 27,
+     "sha": "3ed0fb9f58537009"
+    },
+    "lugares/c-arronches.html": {
+     "n": 27,
+     "sha": "ea8fd2139bb4b3ff"
+    },
+    "lugares/c-arruda-dos-vinhos.html": {
+     "n": 27,
+     "sha": "1dbcb86e7f006fa4"
+    },
+    "lugares/c-aveiro.html": {
+     "n": 27,
+     "sha": "4e5b9eb2ac62094b"
+    },
+    "lugares/c-avis.html": {
+     "n": 27,
+     "sha": "3d35e264f34981d6"
+    },
+    "lugares/c-azambuja.html": {
+     "n": 27,
+     "sha": "53bb6695f132c681"
+    },
+    "lugares/c-baiao.html": {
+     "n": 27,
+     "sha": "068c27c87b131b3d"
+    },
+    "lugares/c-barcelos.html": {
+     "n": 27,
+     "sha": "9dadd0914f30b574"
+    },
+    "lugares/c-barrancos.html": {
+     "n": 27,
+     "sha": "8613096e362af523"
+    },
     "lugares/c-barreiro.html": {
      "n": 27,
      "sha": "534d7445c1c9de6b"
     },
+    "lugares/c-batalha.html": {
+     "n": 27,
+     "sha": "809fcb234c54b2ba"
+    },
+    "lugares/c-beja.html": {
+     "n": 27,
+     "sha": "029dd748a2693e68"
+    },
+    "lugares/c-belmonte.html": {
+     "n": 27,
+     "sha": "1acc5971b183c7da"
+    },
+    "lugares/c-benavente.html": {
+     "n": 27,
+     "sha": "57b87df33ecdfc12"
+    },
+    "lugares/c-bombarral.html": {
+     "n": 27,
+     "sha": "f26a2eb2e905a1a9"
+    },
+    "lugares/c-borba.html": {
+     "n": 27,
+     "sha": "eb5eb88a8b62f691"
+    },
+    "lugares/c-boticas.html": {
+     "n": 27,
+     "sha": "dadfc6c3cdee80be"
+    },
+    "lugares/c-braga.html": {
+     "n": 27,
+     "sha": "726e0b11968f5df2"
+    },
+    "lugares/c-braganca.html": {
+     "n": 27,
+     "sha": "9a55dfa7d680daee"
+    },
+    "lugares/c-cabeceiras-de-basto.html": {
+     "n": 27,
+     "sha": "50f1e515b92a8bf6"
+    },
+    "lugares/c-cadaval.html": {
+     "n": 27,
+     "sha": "f9ab5892bd239e33"
+    },
+    "lugares/c-caldas-da-rainha.html": {
+     "n": 27,
+     "sha": "4cd92d7b45c01bdf"
+    },
+    "lugares/c-calheta-acores.html": {
+     "n": 27,
+     "sha": "29162994c2060a25"
+    },
+    "lugares/c-calheta-madeira.html": {
+     "n": 27,
+     "sha": "b9cfc2401dc8b21d"
+    },
+    "lugares/c-camara-de-lobos.html": {
+     "n": 27,
+     "sha": "31b713004f76f2f7"
+    },
+    "lugares/c-caminha.html": {
+     "n": 27,
+     "sha": "5ca169c94e50abe9"
+    },
+    "lugares/c-campo-maior.html": {
+     "n": 27,
+     "sha": "dc2014cf2e717e18"
+    },
+    "lugares/c-cantanhede.html": {
+     "n": 27,
+     "sha": "71ee3c7ccdf5b77b"
+    },
+    "lugares/c-carrazeda-de-ansiaes.html": {
+     "n": 27,
+     "sha": "aaebe5a3210842d8"
+    },
+    "lugares/c-carregal-do-sal.html": {
+     "n": 27,
+     "sha": "5e1e313d66286ae0"
+    },
+    "lugares/c-cartaxo.html": {
+     "n": 27,
+     "sha": "c1fa0a2db4ca3e69"
+    },
+    "lugares/c-cascais.html": {
+     "n": 27,
+     "sha": "46834e8af9152898"
+    },
+    "lugares/c-castanheira-de-pera.html": {
+     "n": 27,
+     "sha": "5899462baf2f12b7"
+    },
+    "lugares/c-castelo-branco.html": {
+     "n": 27,
+     "sha": "016875e0625750bb"
+    },
+    "lugares/c-castelo-de-paiva.html": {
+     "n": 27,
+     "sha": "46a97184268a20c8"
+    },
+    "lugares/c-castelo-de-vide.html": {
+     "n": 27,
+     "sha": "c7492bcde07ef448"
+    },
+    "lugares/c-castro-daire.html": {
+     "n": 27,
+     "sha": "bdc51f521486cd68"
+    },
+    "lugares/c-castro-marim.html": {
+     "n": 27,
+     "sha": "87f0d645fffe17f2"
+    },
+    "lugares/c-castro-verde.html": {
+     "n": 27,
+     "sha": "b0e803cd5bc1ee37"
+    },
+    "lugares/c-celorico-da-beira.html": {
+     "n": 27,
+     "sha": "c04016c9d23af52a"
+    },
+    "lugares/c-celorico-de-basto.html": {
+     "n": 27,
+     "sha": "888de1d81e215e45"
+    },
+    "lugares/c-chamusca.html": {
+     "n": 27,
+     "sha": "65cc7b2b8db78722"
+    },
+    "lugares/c-chaves.html": {
+     "n": 27,
+     "sha": "a2a232f42676c355"
+    },
+    "lugares/c-cinfaes.html": {
+     "n": 27,
+     "sha": "741838a7a5f76146"
+    },
+    "lugares/c-coimbra.html": {
+     "n": 27,
+     "sha": "6ecb45d253f2c969"
+    },
+    "lugares/c-condeixa-a-nova.html": {
+     "n": 27,
+     "sha": "7127d635295526de"
+    },
+    "lugares/c-constancia.html": {
+     "n": 27,
+     "sha": "5ffff16d2335725f"
+    },
+    "lugares/c-coruche.html": {
+     "n": 27,
+     "sha": "e42b23ab35857e26"
+    },
+    "lugares/c-corvo.html": {
+     "n": 27,
+     "sha": "75e35f54c810c298"
+    },
+    "lugares/c-covilha.html": {
+     "n": 27,
+     "sha": "4b83ddfd93ac0c43"
+    },
+    "lugares/c-crato.html": {
+     "n": 27,
+     "sha": "c16e9095655acce2"
+    },
+    "lugares/c-cuba.html": {
+     "n": 27,
+     "sha": "bcfd6606370535d8"
+    },
+    "lugares/c-elvas.html": {
+     "n": 27,
+     "sha": "6010ef6dbe8a483d"
+    },
+    "lugares/c-entroncamento.html": {
+     "n": 27,
+     "sha": "0bfb50e0e9cfa3f5"
+    },
+    "lugares/c-espinho.html": {
+     "n": 27,
+     "sha": "c9b2af7d57823ae1"
+    },
+    "lugares/c-esposende.html": {
+     "n": 27,
+     "sha": "11bc600d8439a12f"
+    },
+    "lugares/c-estarreja.html": {
+     "n": 27,
+     "sha": "5068c1ef04ca9f15"
+    },
+    "lugares/c-estremoz.html": {
+     "n": 27,
+     "sha": "00e5802bb83dae8f"
+    },
+    "lugares/c-evora.html": {
+     "n": 27,
+     "sha": "0d2673ffec491f3d"
+    },
+    "lugares/c-fafe.html": {
+     "n": 27,
+     "sha": "9bda0f93f9a25377"
+    },
+    "lugares/c-faro.html": {
+     "n": 27,
+     "sha": "111cfc4337cc8015"
+    },
+    "lugares/c-felgueiras.html": {
+     "n": 27,
+     "sha": "0dff662c5dcbad98"
+    },
+    "lugares/c-ferreira-do-alentejo.html": {
+     "n": 27,
+     "sha": "a270813c1a2dfd54"
+    },
+    "lugares/c-ferreira-do-zezere.html": {
+     "n": 27,
+     "sha": "ec5a60fa2618d4f7"
+    },
+    "lugares/c-figueira-da-foz.html": {
+     "n": 27,
+     "sha": "420f8d3892f72d1d"
+    },
+    "lugares/c-figueira-de-castelo-rodrigo.html": {
+     "n": 27,
+     "sha": "d8231c05a462822b"
+    },
+    "lugares/c-figueiro-dos-vinhos.html": {
+     "n": 27,
+     "sha": "8d8f28a33a2eb038"
+    },
+    "lugares/c-fornos-de-algodres.html": {
+     "n": 27,
+     "sha": "058af6672e554af3"
+    },
+    "lugares/c-freixo-de-espada-a-cinta.html": {
+     "n": 27,
+     "sha": "5af44e535639e72b"
+    },
+    "lugares/c-fronteira.html": {
+     "n": 27,
+     "sha": "f431961b978f461f"
+    },
+    "lugares/c-funchal.html": {
+     "n": 27,
+     "sha": "3da17e673167cfa4"
+    },
+    "lugares/c-fundao.html": {
+     "n": 27,
+     "sha": "08a2a65c26196f95"
+    },
+    "lugares/c-gaviao.html": {
+     "n": 27,
+     "sha": "7bce4abbb3029e75"
+    },
+    "lugares/c-gois.html": {
+     "n": 27,
+     "sha": "09ed11887490a2cc"
+    },
+    "lugares/c-golega.html": {
+     "n": 27,
+     "sha": "f20d80c52e4dcd3a"
+    },
+    "lugares/c-gondomar.html": {
+     "n": 27,
+     "sha": "6668c837e0a92c95"
+    },
+    "lugares/c-gouveia.html": {
+     "n": 27,
+     "sha": "449352103fef1dcd"
+    },
+    "lugares/c-grandola.html": {
+     "n": 27,
+     "sha": "bf5d0fea896eaeac"
+    },
+    "lugares/c-guarda.html": {
+     "n": 27,
+     "sha": "03b961c6f165de9e"
+    },
+    "lugares/c-guimaraes.html": {
+     "n": 27,
+     "sha": "7d03491035499476"
+    },
+    "lugares/c-horta.html": {
+     "n": 27,
+     "sha": "f547d0a69284973f"
+    },
+    "lugares/c-idanha-a-nova.html": {
+     "n": 27,
+     "sha": "ce0e02e7d3b565ea"
+    },
+    "lugares/c-ilhavo.html": {
+     "n": 27,
+     "sha": "f55019200beacfdd"
+    },
+    "lugares/c-lagoa-acores.html": {
+     "n": 27,
+     "sha": "450310bbecee9059"
+    },
+    "lugares/c-lagoa-faro.html": {
+     "n": 27,
+     "sha": "d3dab78ceb7507a2"
+    },
+    "lugares/c-lagos.html": {
+     "n": 27,
+     "sha": "b36c64b5fb7f175e"
+    },
+    "lugares/c-lajes-das-flores.html": {
+     "n": 27,
+     "sha": "a96369295afdc316"
+    },
+    "lugares/c-lajes-do-pico.html": {
+     "n": 27,
+     "sha": "73bc4800ad9c6275"
+    },
+    "lugares/c-lamego.html": {
+     "n": 27,
+     "sha": "99a775a67aa7c9d7"
+    },
+    "lugares/c-leiria.html": {
+     "n": 27,
+     "sha": "1356e6ef553d472e"
+    },
     "lugares/c-lisboa.html": {
      "n": 27,
      "sha": "c2e26ea2158e7683"
+    },
+    "lugares/c-loule.html": {
+     "n": 27,
+     "sha": "210c0a640f569c5e"
+    },
+    "lugares/c-loures.html": {
+     "n": 27,
+     "sha": "272d64128f14ccc5"
+    },
+    "lugares/c-lourinha.html": {
+     "n": 27,
+     "sha": "68468c3998c3aca7"
+    },
+    "lugares/c-lousa.html": {
+     "n": 27,
+     "sha": "54ea49696602a2ca"
+    },
+    "lugares/c-lousada.html": {
+     "n": 27,
+     "sha": "9ae991dbc47f91f4"
+    },
+    "lugares/c-macao.html": {
+     "n": 27,
+     "sha": "36c0e3c53337c35a"
+    },
+    "lugares/c-macedo-de-cavaleiros.html": {
+     "n": 27,
+     "sha": "ef50923f3912915c"
+    },
+    "lugares/c-machico.html": {
+     "n": 27,
+     "sha": "7673180d5c8582fb"
+    },
+    "lugares/c-madalena.html": {
+     "n": 27,
+     "sha": "faef29207ec0daec"
+    },
+    "lugares/c-mafra.html": {
+     "n": 27,
+     "sha": "bb845d163bf36bf6"
+    },
+    "lugares/c-maia.html": {
+     "n": 27,
+     "sha": "bd691841605e4621"
+    },
+    "lugares/c-mangualde.html": {
+     "n": 27,
+     "sha": "4e12913d126bdeef"
+    },
+    "lugares/c-manteigas.html": {
+     "n": 27,
+     "sha": "34698090622d1b25"
+    },
+    "lugares/c-marco-de-canaveses.html": {
+     "n": 27,
+     "sha": "2c6321b6ced3002b"
+    },
+    "lugares/c-marinha-grande.html": {
+     "n": 27,
+     "sha": "d3e771623a3ce369"
+    },
+    "lugares/c-marvao.html": {
+     "n": 27,
+     "sha": "51898c9d486f96ff"
+    },
+    "lugares/c-matosinhos.html": {
+     "n": 27,
+     "sha": "3f0d13382df02ec2"
+    },
+    "lugares/c-mealhada.html": {
+     "n": 27,
+     "sha": "0d00765e67fd03a7"
+    },
+    "lugares/c-meda.html": {
+     "n": 27,
+     "sha": "319edbfe032a31fd"
+    },
+    "lugares/c-melgaco.html": {
+     "n": 27,
+     "sha": "be699630e257363e"
+    },
+    "lugares/c-mertola.html": {
+     "n": 27,
+     "sha": "ebdaadd5c1a72bb8"
+    },
+    "lugares/c-mesao-frio.html": {
+     "n": 27,
+     "sha": "88b3db5152001b7d"
+    },
+    "lugares/c-mira.html": {
+     "n": 27,
+     "sha": "d23ac15751ce4c34"
+    },
+    "lugares/c-miranda-do-corvo.html": {
+     "n": 27,
+     "sha": "dd956524c75112d6"
+    },
+    "lugares/c-miranda-do-douro.html": {
+     "n": 27,
+     "sha": "bbab5b0eda90ad61"
+    },
+    "lugares/c-mirandela.html": {
+     "n": 27,
+     "sha": "33f7900af41f8914"
+    },
+    "lugares/c-mogadouro.html": {
+     "n": 27,
+     "sha": "d2698d69af907bc8"
+    },
+    "lugares/c-moimenta-da-beira.html": {
+     "n": 27,
+     "sha": "978673553ae57814"
+    },
+    "lugares/c-moita.html": {
+     "n": 27,
+     "sha": "d9af866ccbc1c5ff"
+    },
+    "lugares/c-moncao.html": {
+     "n": 27,
+     "sha": "fde92bf8d5ea9e3b"
+    },
+    "lugares/c-monchique.html": {
+     "n": 27,
+     "sha": "047daa5c73b3ba0e"
+    },
+    "lugares/c-mondim-de-basto.html": {
+     "n": 27,
+     "sha": "67b2086c2adce4d7"
+    },
+    "lugares/c-monforte.html": {
+     "n": 27,
+     "sha": "7c35800ade3e1ade"
+    },
+    "lugares/c-montalegre.html": {
+     "n": 27,
+     "sha": "2141f45875625213"
+    },
+    "lugares/c-montemor-o-novo.html": {
+     "n": 27,
+     "sha": "b8ad8fe55df2d263"
+    },
+    "lugares/c-montemor-o-velho.html": {
+     "n": 27,
+     "sha": "46652a4ca6e56137"
+    },
+    "lugares/c-montijo.html": {
+     "n": 27,
+     "sha": "018eda26dd44558f"
+    },
+    "lugares/c-mora.html": {
+     "n": 27,
+     "sha": "3b17a4411f9a0217"
+    },
+    "lugares/c-mortagua.html": {
+     "n": 27,
+     "sha": "3bb20d358789fe3b"
+    },
+    "lugares/c-moura.html": {
+     "n": 27,
+     "sha": "db4139956ee0724d"
+    },
+    "lugares/c-mourao.html": {
+     "n": 27,
+     "sha": "5ce2249e08882a65"
+    },
+    "lugares/c-murca.html": {
+     "n": 27,
+     "sha": "e0950da06a34fe8a"
+    },
+    "lugares/c-murtosa.html": {
+     "n": 27,
+     "sha": "f18ce249d2bfab31"
+    },
+    "lugares/c-nazare.html": {
+     "n": 27,
+     "sha": "65446b8487cf72a6"
+    },
+    "lugares/c-nelas.html": {
+     "n": 27,
+     "sha": "f25e9a785d3d2ce9"
+    },
+    "lugares/c-nisa.html": {
+     "n": 27,
+     "sha": "18d7ed0b1fe6d7b9"
+    },
+    "lugares/c-nordeste.html": {
+     "n": 27,
+     "sha": "62be58681105ea4e"
+    },
+    "lugares/c-obidos.html": {
+     "n": 27,
+     "sha": "768f7446ebdc33f6"
+    },
+    "lugares/c-odemira.html": {
+     "n": 27,
+     "sha": "2bdc4e42edf12e86"
+    },
+    "lugares/c-odivelas.html": {
+     "n": 27,
+     "sha": "99f43ffadb67aefd"
+    },
+    "lugares/c-oeiras.html": {
+     "n": 27,
+     "sha": "d2bf54fa477365b0"
+    },
+    "lugares/c-oleiros.html": {
+     "n": 27,
+     "sha": "30f581b139a28098"
+    },
+    "lugares/c-olhao.html": {
+     "n": 27,
+     "sha": "d882ba6d6f0ecd9f"
+    },
+    "lugares/c-oliveira-de-azemeis.html": {
+     "n": 27,
+     "sha": "308839ea3a9e08e7"
+    },
+    "lugares/c-oliveira-de-frades.html": {
+     "n": 27,
+     "sha": "196ebeffdce69dbc"
+    },
+    "lugares/c-oliveira-do-bairro.html": {
+     "n": 27,
+     "sha": "a9f6b3e4d23fd505"
+    },
+    "lugares/c-oliveira-do-hospital.html": {
+     "n": 27,
+     "sha": "f4e8061f47669f2e"
+    },
+    "lugares/c-ourem.html": {
+     "n": 27,
+     "sha": "2d8c497916ffd772"
+    },
+    "lugares/c-ourique.html": {
+     "n": 27,
+     "sha": "15ac9d038cadfe77"
+    },
+    "lugares/c-ovar.html": {
+     "n": 27,
+     "sha": "d3a840373ef02712"
+    },
+    "lugares/c-pacos-de-ferreira.html": {
+     "n": 27,
+     "sha": "8b2632b60d347a93"
+    },
+    "lugares/c-palmela.html": {
+     "n": 27,
+     "sha": "18573527490ba8ff"
+    },
+    "lugares/c-pampilhosa-da-serra.html": {
+     "n": 27,
+     "sha": "6f352e51097d812a"
+    },
+    "lugares/c-paredes-de-coura.html": {
+     "n": 27,
+     "sha": "dd314ca73a5160e0"
+    },
+    "lugares/c-paredes.html": {
+     "n": 27,
+     "sha": "c612d73b6d8d84ad"
+    },
+    "lugares/c-pedrogao-grande.html": {
+     "n": 27,
+     "sha": "d9a55ee29f1e8201"
+    },
+    "lugares/c-penacova.html": {
+     "n": 27,
+     "sha": "fe0e90710f13a717"
+    },
+    "lugares/c-penafiel.html": {
+     "n": 27,
+     "sha": "35fcb1bf1faf37c1"
+    },
+    "lugares/c-penalva-do-castelo.html": {
+     "n": 27,
+     "sha": "0210c4e46abca32a"
+    },
+    "lugares/c-penamacor.html": {
+     "n": 27,
+     "sha": "46ecadcfdbd65439"
+    },
+    "lugares/c-penedono.html": {
+     "n": 27,
+     "sha": "8e2152a9a0b1ec7e"
+    },
+    "lugares/c-penela.html": {
+     "n": 27,
+     "sha": "a803d1caf698a51c"
+    },
+    "lugares/c-peniche.html": {
+     "n": 27,
+     "sha": "b3c73c72f0c832cb"
+    },
+    "lugares/c-peso-da-regua.html": {
+     "n": 27,
+     "sha": "e170df982c5e1139"
+    },
+    "lugares/c-pinhel.html": {
+     "n": 27,
+     "sha": "da851c6aefc3b972"
+    },
+    "lugares/c-pombal.html": {
+     "n": 27,
+     "sha": "9203ed4ff6e3c0c0"
+    },
+    "lugares/c-ponta-delgada.html": {
+     "n": 27,
+     "sha": "0377e8d976cef191"
+    },
+    "lugares/c-ponta-do-sol.html": {
+     "n": 27,
+     "sha": "89d458e45a91cf69"
+    },
+    "lugares/c-ponte-da-barca.html": {
+     "n": 27,
+     "sha": "0fc3c9219e8f1779"
+    },
+    "lugares/c-ponte-de-lima.html": {
+     "n": 27,
+     "sha": "933de7d42dd5c0d2"
+    },
+    "lugares/c-ponte-de-sor.html": {
+     "n": 27,
+     "sha": "822e460e51c55d55"
+    },
+    "lugares/c-portalegre.html": {
+     "n": 27,
+     "sha": "da5d150899c14f54"
+    },
+    "lugares/c-portel.html": {
+     "n": 27,
+     "sha": "7060a726fcf37d6c"
+    },
+    "lugares/c-portimao.html": {
+     "n": 27,
+     "sha": "5d107f214ddfaaa2"
+    },
+    "lugares/c-porto-de-mos.html": {
+     "n": 27,
+     "sha": "285a72d51e7c0a53"
+    },
+    "lugares/c-porto-moniz.html": {
+     "n": 27,
+     "sha": "7b089840a3a43c75"
+    },
+    "lugares/c-porto-santo.html": {
+     "n": 27,
+     "sha": "925fb283c236293f"
+    },
+    "lugares/c-porto.html": {
+     "n": 27,
+     "sha": "6545c15bd592a0db"
+    },
+    "lugares/c-povoa-de-lanhoso.html": {
+     "n": 27,
+     "sha": "9b4e4b132d9a4be9"
+    },
+    "lugares/c-povoa-de-varzim.html": {
+     "n": 27,
+     "sha": "7004e5d953cc5a4c"
+    },
+    "lugares/c-povoacao.html": {
+     "n": 27,
+     "sha": "9cb7ca90594afa4f"
+    },
+    "lugares/c-praia-da-vitoria.html": {
+     "n": 27,
+     "sha": "6e222c7f2c539eb8"
+    },
+    "lugares/c-proenca-a-nova.html": {
+     "n": 27,
+     "sha": "7309e2895b664c30"
+    },
+    "lugares/c-redondo.html": {
+     "n": 27,
+     "sha": "c96f4c58f1990a0b"
+    },
+    "lugares/c-reguengos-de-monsaraz.html": {
+     "n": 27,
+     "sha": "4a7fa6f65cbbbcfe"
+    },
+    "lugares/c-resende.html": {
+     "n": 27,
+     "sha": "e3b8a4aad6bb9a38"
+    },
+    "lugares/c-ribeira-brava.html": {
+     "n": 27,
+     "sha": "c3aa4926d7bcbee6"
+    },
+    "lugares/c-ribeira-de-pena.html": {
+     "n": 27,
+     "sha": "63dc40c350e26195"
+    },
+    "lugares/c-ribeira-grande.html": {
+     "n": 27,
+     "sha": "181f7d3d92dd1aff"
+    },
+    "lugares/c-rio-maior.html": {
+     "n": 27,
+     "sha": "287b1e305d21cd1b"
+    },
+    "lugares/c-sabrosa.html": {
+     "n": 27,
+     "sha": "0b096fc622313344"
+    },
+    "lugares/c-sabugal.html": {
+     "n": 27,
+     "sha": "3d35874a161091ab"
+    },
+    "lugares/c-salvaterra-de-magos.html": {
+     "n": 27,
+     "sha": "8b74d7b4b47e5325"
+    },
+    "lugares/c-santa-comba-dao.html": {
+     "n": 27,
+     "sha": "3f457c9cb6222531"
+    },
+    "lugares/c-santa-cruz-da-graciosa.html": {
+     "n": 27,
+     "sha": "c2e416797ed96cb9"
+    },
+    "lugares/c-santa-cruz-das-flores.html": {
+     "n": 27,
+     "sha": "ab5f563876ceb32e"
+    },
+    "lugares/c-santa-cruz.html": {
+     "n": 27,
+     "sha": "0f0336938da3b73b"
+    },
+    "lugares/c-santa-maria-da-feira.html": {
+     "n": 27,
+     "sha": "f647fd040a536a07"
+    },
+    "lugares/c-santa-marta-de-penaguiao.html": {
+     "n": 27,
+     "sha": "3b6a431aff520a1f"
+    },
+    "lugares/c-santana.html": {
+     "n": 27,
+     "sha": "d15ee41486566704"
+    },
+    "lugares/c-santarem.html": {
+     "n": 27,
+     "sha": "d142669f45e69cc1"
+    },
+    "lugares/c-santiago-do-cacem.html": {
+     "n": 27,
+     "sha": "bec77a010a22e0b7"
+    },
+    "lugares/c-santo-tirso.html": {
+     "n": 27,
+     "sha": "feaa73c9feb0daeb"
+    },
+    "lugares/c-sao-bras-de-alportel.html": {
+     "n": 27,
+     "sha": "300e647e187ee6fe"
+    },
+    "lugares/c-sao-joao-da-madeira.html": {
+     "n": 27,
+     "sha": "b1f5b398ca8132a8"
+    },
+    "lugares/c-sao-joao-da-pesqueira.html": {
+     "n": 27,
+     "sha": "d0f2226bdff0fbca"
+    },
+    "lugares/c-sao-pedro-do-sul.html": {
+     "n": 27,
+     "sha": "38adaea4cdf35aee"
+    },
+    "lugares/c-sao-roque-do-pico.html": {
+     "n": 27,
+     "sha": "66a04b1bfcc988fe"
+    },
+    "lugares/c-sao-vicente.html": {
+     "n": 27,
+     "sha": "d8ac8e9f277b510e"
+    },
+    "lugares/c-sardoal.html": {
+     "n": 27,
+     "sha": "bce2d0db81bca163"
+    },
+    "lugares/c-satao.html": {
+     "n": 27,
+     "sha": "b638bf02f77c045a"
+    },
+    "lugares/c-seia.html": {
+     "n": 27,
+     "sha": "b7f707fa26b6c1f8"
+    },
+    "lugares/c-seixal.html": {
+     "n": 27,
+     "sha": "191b290ed6706a98"
+    },
+    "lugares/c-sernancelhe.html": {
+     "n": 27,
+     "sha": "02b4b2a7ba6ca41a"
+    },
+    "lugares/c-serpa.html": {
+     "n": 27,
+     "sha": "82bd0dcdecbef1aa"
+    },
+    "lugares/c-serta.html": {
+     "n": 27,
+     "sha": "f4a81f6e3dcdcb7c"
+    },
+    "lugares/c-sesimbra.html": {
+     "n": 27,
+     "sha": "564ecaa191c278f6"
+    },
+    "lugares/c-setubal.html": {
+     "n": 27,
+     "sha": "33bc8d1e868a4612"
+    },
+    "lugares/c-sever-do-vouga.html": {
+     "n": 27,
+     "sha": "ef637688cfdd31ae"
+    },
+    "lugares/c-silves.html": {
+     "n": 27,
+     "sha": "2a5ac0c8a953e9d6"
+    },
+    "lugares/c-sines.html": {
+     "n": 27,
+     "sha": "e06b7c7004b38b31"
+    },
+    "lugares/c-sintra.html": {
+     "n": 27,
+     "sha": "58ef8f3d90b5a315"
+    },
+    "lugares/c-sobral-de-monte-agraco.html": {
+     "n": 27,
+     "sha": "ca6b37436e6857d4"
+    },
+    "lugares/c-soure.html": {
+     "n": 27,
+     "sha": "3fc261e0aed01647"
+    },
+    "lugares/c-sousel.html": {
+     "n": 27,
+     "sha": "cb3126856b5b2bb9"
+    },
+    "lugares/c-tabua.html": {
+     "n": 27,
+     "sha": "288b2abe00848858"
+    },
+    "lugares/c-tabuaco.html": {
+     "n": 27,
+     "sha": "4d20da95a0e78f3a"
+    },
+    "lugares/c-tarouca.html": {
+     "n": 27,
+     "sha": "0429435f01f96a8b"
+    },
+    "lugares/c-tavira.html": {
+     "n": 27,
+     "sha": "9f6ed86539d79631"
+    },
+    "lugares/c-terras-de-bouro.html": {
+     "n": 27,
+     "sha": "45a52c6207a09908"
+    },
+    "lugares/c-tomar.html": {
+     "n": 27,
+     "sha": "060446f22822a4d2"
+    },
+    "lugares/c-tondela.html": {
+     "n": 27,
+     "sha": "6217fe7ff7e378cc"
+    },
+    "lugares/c-torre-de-moncorvo.html": {
+     "n": 27,
+     "sha": "e77aa435ddd6862b"
+    },
+    "lugares/c-torres-novas.html": {
+     "n": 27,
+     "sha": "de32808d50f4de02"
+    },
+    "lugares/c-torres-vedras.html": {
+     "n": 27,
+     "sha": "eb51fec86f833f99"
+    },
+    "lugares/c-trancoso.html": {
+     "n": 27,
+     "sha": "906581b64c6c88ea"
+    },
+    "lugares/c-trofa.html": {
+     "n": 27,
+     "sha": "a8f00dad9942194f"
+    },
+    "lugares/c-vagos.html": {
+     "n": 27,
+     "sha": "6476a75864bfd2f4"
+    },
+    "lugares/c-vale-de-cambra.html": {
+     "n": 27,
+     "sha": "eafbd98080dae6e9"
+    },
+    "lugares/c-valenca.html": {
+     "n": 27,
+     "sha": "c58828d73a67c1e8"
+    },
+    "lugares/c-valongo.html": {
+     "n": 27,
+     "sha": "dc41aa958822d8ae"
+    },
+    "lugares/c-valpacos.html": {
+     "n": 27,
+     "sha": "35981bbef5b23c4d"
+    },
+    "lugares/c-velas.html": {
+     "n": 27,
+     "sha": "2048c00dd4e2ef21"
+    },
+    "lugares/c-vendas-novas.html": {
+     "n": 27,
+     "sha": "e9bc38e537dbb171"
+    },
+    "lugares/c-viana-do-alentejo.html": {
+     "n": 27,
+     "sha": "407c3add9158d0a9"
+    },
+    "lugares/c-viana-do-castelo.html": {
+     "n": 27,
+     "sha": "3bb363fffa8467ba"
+    },
+    "lugares/c-vidigueira.html": {
+     "n": 27,
+     "sha": "5ec6376bc2d38721"
+    },
+    "lugares/c-vieira-do-minho.html": {
+     "n": 27,
+     "sha": "be7848ba496f5c30"
+    },
+    "lugares/c-vila-de-rei.html": {
+     "n": 27,
+     "sha": "205c68e27aa200a1"
+    },
+    "lugares/c-vila-do-bispo.html": {
+     "n": 27,
+     "sha": "ec107d9e7a47189b"
+    },
+    "lugares/c-vila-do-conde.html": {
+     "n": 27,
+     "sha": "5249d6426cf3f05f"
+    },
+    "lugares/c-vila-do-porto.html": {
+     "n": 27,
+     "sha": "a1f888b91b212ad3"
+    },
+    "lugares/c-vila-flor.html": {
+     "n": 27,
+     "sha": "83d9b9c91924a057"
+    },
+    "lugares/c-vila-franca-de-xira.html": {
+     "n": 27,
+     "sha": "c9a438ba2573d884"
+    },
+    "lugares/c-vila-franca-do-campo.html": {
+     "n": 27,
+     "sha": "f4d2b9db4fad0452"
+    },
+    "lugares/c-vila-nova-da-barquinha.html": {
+     "n": 27,
+     "sha": "6290ecfd846a6fb6"
+    },
+    "lugares/c-vila-nova-de-cerveira.html": {
+     "n": 27,
+     "sha": "68fedb966d877ff6"
+    },
+    "lugares/c-vila-nova-de-famalicao.html": {
+     "n": 27,
+     "sha": "cb0b14791c09e61b"
+    },
+    "lugares/c-vila-nova-de-foz-coa.html": {
+     "n": 27,
+     "sha": "d1140525b1ae9575"
+    },
+    "lugares/c-vila-nova-de-gaia.html": {
+     "n": 27,
+     "sha": "d421756fcf24705a"
+    },
+    "lugares/c-vila-nova-de-paiva.html": {
+     "n": 27,
+     "sha": "d76cddb1847f54ef"
+    },
+    "lugares/c-vila-nova-de-poiares.html": {
+     "n": 27,
+     "sha": "a75b0f3e2a5bf47d"
+    },
+    "lugares/c-vila-pouca-de-aguiar.html": {
+     "n": 27,
+     "sha": "880ddba3c28453a3"
+    },
+    "lugares/c-vila-real-de-santo-antonio.html": {
+     "n": 27,
+     "sha": "060b7668a836def2"
+    },
+    "lugares/c-vila-real.html": {
+     "n": 27,
+     "sha": "e10914746db1d3d5"
+    },
+    "lugares/c-vila-velha-de-rodao.html": {
+     "n": 27,
+     "sha": "1bf6b13784210c30"
+    },
+    "lugares/c-vila-verde.html": {
+     "n": 27,
+     "sha": "34e3b90306820a8c"
+    },
+    "lugares/c-vila-vicosa.html": {
+     "n": 27,
+     "sha": "a56d626e00727950"
+    },
+    "lugares/c-vimioso.html": {
+     "n": 27,
+     "sha": "4bfe290c6a6f9660"
+    },
+    "lugares/c-vinhais.html": {
+     "n": 27,
+     "sha": "3fe58944d0a21d4c"
+    },
+    "lugares/c-viseu.html": {
+     "n": 27,
+     "sha": "4fe807965bfcde27"
+    },
+    "lugares/c-vizela.html": {
+     "n": 27,
+     "sha": "b2fa78470b99e39b"
+    },
+    "lugares/c-vouzela.html": {
+     "n": 27,
+     "sha": "46cb780ac8d039b4"
     },
     "lugares/d-lisboa.html": {
      "n": 27,
@@ -2366,21 +4798,1237 @@
       "sha": "1dc6331e94a89c77"
      }
     },
+    "lugares/c-abrantes.html": {
+     "n": 27,
+     "sha": "3493dc0d1c4168be"
+    },
+    "lugares/c-agueda.html": {
+     "n": 27,
+     "sha": "a867ffd841ba6b58"
+    },
+    "lugares/c-aguiar-da-beira.html": {
+     "n": 27,
+     "sha": "d38ec0dbe5518061"
+    },
+    "lugares/c-alandroal.html": {
+     "n": 27,
+     "sha": "4501ed1c70f77430"
+    },
+    "lugares/c-albergaria-a-velha.html": {
+     "n": 27,
+     "sha": "28d0ff03fcac9c87"
+    },
+    "lugares/c-albufeira.html": {
+     "n": 27,
+     "sha": "3911ea1b9c168660"
+    },
+    "lugares/c-alcacer-do-sal.html": {
+     "n": 27,
+     "sha": "c0cc93f30714158f"
+    },
+    "lugares/c-alcanena.html": {
+     "n": 27,
+     "sha": "f3fabb8f5a1507b7"
+    },
+    "lugares/c-alcobaca.html": {
+     "n": 27,
+     "sha": "d5f4a25f8138c13a"
+    },
+    "lugares/c-alcochete.html": {
+     "n": 27,
+     "sha": "c29386bb1bb659ba"
+    },
+    "lugares/c-alcoutim.html": {
+     "n": 27,
+     "sha": "687bcfd14848d5ca"
+    },
+    "lugares/c-alenquer.html": {
+     "n": 27,
+     "sha": "03a3dfcd1aa7f7c6"
+    },
+    "lugares/c-alfandega-da-fe.html": {
+     "n": 27,
+     "sha": "7e3b77862a470ee6"
+    },
+    "lugares/c-alijo.html": {
+     "n": 27,
+     "sha": "cd77b173df26cf50"
+    },
+    "lugares/c-aljezur.html": {
+     "n": 27,
+     "sha": "2e188e77efbd7d2e"
+    },
+    "lugares/c-aljustrel.html": {
+     "n": 27,
+     "sha": "3acbc7c696edb597"
+    },
     "lugares/c-almada.html": {
      "n": 27,
      "sha": "35fe730e5a9626ed"
+    },
+    "lugares/c-almeida.html": {
+     "n": 27,
+     "sha": "a712a6265879e604"
+    },
+    "lugares/c-almeirim.html": {
+     "n": 27,
+     "sha": "9bdc8ba0e2e2aaac"
+    },
+    "lugares/c-almodovar.html": {
+     "n": 27,
+     "sha": "33efc35f0bb4e3fb"
+    },
+    "lugares/c-alpiarca.html": {
+     "n": 27,
+     "sha": "627f50073c537ebd"
+    },
+    "lugares/c-alter-do-chao.html": {
+     "n": 27,
+     "sha": "9d29314b56faf77c"
+    },
+    "lugares/c-alvaiazere.html": {
+     "n": 27,
+     "sha": "434db2b5585da3c0"
+    },
+    "lugares/c-alvito.html": {
+     "n": 27,
+     "sha": "a5e7ae89e5f23a03"
     },
     "lugares/c-amadora.html": {
      "n": 27,
      "sha": "35e28a68a6421546"
     },
+    "lugares/c-amarante.html": {
+     "n": 27,
+     "sha": "4f9b5a2b17a6634c"
+    },
+    "lugares/c-amares.html": {
+     "n": 27,
+     "sha": "255d1a53c67613a7"
+    },
+    "lugares/c-anadia.html": {
+     "n": 27,
+     "sha": "a3fe8cbcd326ae97"
+    },
+    "lugares/c-angra-do-heroismo.html": {
+     "n": 27,
+     "sha": "a69e726ba7ae8004"
+    },
+    "lugares/c-ansiao.html": {
+     "n": 27,
+     "sha": "883c27faa7687a49"
+    },
+    "lugares/c-arcos-de-valdevez.html": {
+     "n": 27,
+     "sha": "5d7d401c7719a6a0"
+    },
+    "lugares/c-arganil.html": {
+     "n": 27,
+     "sha": "e0f2b539e97dc7de"
+    },
+    "lugares/c-armamar.html": {
+     "n": 27,
+     "sha": "6c71e5bc47bfc2d0"
+    },
+    "lugares/c-arouca.html": {
+     "n": 27,
+     "sha": "368d7192f0cda5f9"
+    },
+    "lugares/c-arraiolos.html": {
+     "n": 27,
+     "sha": "3ed0fb9f58537009"
+    },
+    "lugares/c-arronches.html": {
+     "n": 27,
+     "sha": "ea8fd2139bb4b3ff"
+    },
+    "lugares/c-arruda-dos-vinhos.html": {
+     "n": 27,
+     "sha": "1dbcb86e7f006fa4"
+    },
+    "lugares/c-aveiro.html": {
+     "n": 27,
+     "sha": "4e5b9eb2ac62094b"
+    },
+    "lugares/c-avis.html": {
+     "n": 27,
+     "sha": "3d35e264f34981d6"
+    },
+    "lugares/c-azambuja.html": {
+     "n": 27,
+     "sha": "53bb6695f132c681"
+    },
+    "lugares/c-baiao.html": {
+     "n": 27,
+     "sha": "068c27c87b131b3d"
+    },
+    "lugares/c-barcelos.html": {
+     "n": 27,
+     "sha": "9dadd0914f30b574"
+    },
+    "lugares/c-barrancos.html": {
+     "n": 27,
+     "sha": "8613096e362af523"
+    },
     "lugares/c-barreiro.html": {
      "n": 27,
      "sha": "534d7445c1c9de6b"
     },
+    "lugares/c-batalha.html": {
+     "n": 27,
+     "sha": "809fcb234c54b2ba"
+    },
+    "lugares/c-beja.html": {
+     "n": 27,
+     "sha": "029dd748a2693e68"
+    },
+    "lugares/c-belmonte.html": {
+     "n": 27,
+     "sha": "1acc5971b183c7da"
+    },
+    "lugares/c-benavente.html": {
+     "n": 27,
+     "sha": "57b87df33ecdfc12"
+    },
+    "lugares/c-bombarral.html": {
+     "n": 27,
+     "sha": "f26a2eb2e905a1a9"
+    },
+    "lugares/c-borba.html": {
+     "n": 27,
+     "sha": "eb5eb88a8b62f691"
+    },
+    "lugares/c-boticas.html": {
+     "n": 27,
+     "sha": "dadfc6c3cdee80be"
+    },
+    "lugares/c-braga.html": {
+     "n": 27,
+     "sha": "726e0b11968f5df2"
+    },
+    "lugares/c-braganca.html": {
+     "n": 27,
+     "sha": "9a55dfa7d680daee"
+    },
+    "lugares/c-cabeceiras-de-basto.html": {
+     "n": 27,
+     "sha": "50f1e515b92a8bf6"
+    },
+    "lugares/c-cadaval.html": {
+     "n": 27,
+     "sha": "f9ab5892bd239e33"
+    },
+    "lugares/c-caldas-da-rainha.html": {
+     "n": 27,
+     "sha": "4cd92d7b45c01bdf"
+    },
+    "lugares/c-calheta-acores.html": {
+     "n": 27,
+     "sha": "29162994c2060a25"
+    },
+    "lugares/c-calheta-madeira.html": {
+     "n": 27,
+     "sha": "b9cfc2401dc8b21d"
+    },
+    "lugares/c-camara-de-lobos.html": {
+     "n": 27,
+     "sha": "31b713004f76f2f7"
+    },
+    "lugares/c-caminha.html": {
+     "n": 27,
+     "sha": "5ca169c94e50abe9"
+    },
+    "lugares/c-campo-maior.html": {
+     "n": 27,
+     "sha": "dc2014cf2e717e18"
+    },
+    "lugares/c-cantanhede.html": {
+     "n": 27,
+     "sha": "71ee3c7ccdf5b77b"
+    },
+    "lugares/c-carrazeda-de-ansiaes.html": {
+     "n": 27,
+     "sha": "aaebe5a3210842d8"
+    },
+    "lugares/c-carregal-do-sal.html": {
+     "n": 27,
+     "sha": "5e1e313d66286ae0"
+    },
+    "lugares/c-cartaxo.html": {
+     "n": 27,
+     "sha": "c1fa0a2db4ca3e69"
+    },
+    "lugares/c-cascais.html": {
+     "n": 27,
+     "sha": "46834e8af9152898"
+    },
+    "lugares/c-castanheira-de-pera.html": {
+     "n": 27,
+     "sha": "5899462baf2f12b7"
+    },
+    "lugares/c-castelo-branco.html": {
+     "n": 27,
+     "sha": "016875e0625750bb"
+    },
+    "lugares/c-castelo-de-paiva.html": {
+     "n": 27,
+     "sha": "46a97184268a20c8"
+    },
+    "lugares/c-castelo-de-vide.html": {
+     "n": 27,
+     "sha": "c7492bcde07ef448"
+    },
+    "lugares/c-castro-daire.html": {
+     "n": 27,
+     "sha": "bdc51f521486cd68"
+    },
+    "lugares/c-castro-marim.html": {
+     "n": 27,
+     "sha": "87f0d645fffe17f2"
+    },
+    "lugares/c-castro-verde.html": {
+     "n": 27,
+     "sha": "b0e803cd5bc1ee37"
+    },
+    "lugares/c-celorico-da-beira.html": {
+     "n": 27,
+     "sha": "c04016c9d23af52a"
+    },
+    "lugares/c-celorico-de-basto.html": {
+     "n": 27,
+     "sha": "888de1d81e215e45"
+    },
+    "lugares/c-chamusca.html": {
+     "n": 27,
+     "sha": "65cc7b2b8db78722"
+    },
+    "lugares/c-chaves.html": {
+     "n": 27,
+     "sha": "a2a232f42676c355"
+    },
+    "lugares/c-cinfaes.html": {
+     "n": 27,
+     "sha": "741838a7a5f76146"
+    },
+    "lugares/c-coimbra.html": {
+     "n": 27,
+     "sha": "6ecb45d253f2c969"
+    },
+    "lugares/c-condeixa-a-nova.html": {
+     "n": 27,
+     "sha": "7127d635295526de"
+    },
+    "lugares/c-constancia.html": {
+     "n": 27,
+     "sha": "5ffff16d2335725f"
+    },
+    "lugares/c-coruche.html": {
+     "n": 27,
+     "sha": "e42b23ab35857e26"
+    },
+    "lugares/c-corvo.html": {
+     "n": 27,
+     "sha": "75e35f54c810c298"
+    },
+    "lugares/c-covilha.html": {
+     "n": 27,
+     "sha": "4b83ddfd93ac0c43"
+    },
+    "lugares/c-crato.html": {
+     "n": 27,
+     "sha": "c16e9095655acce2"
+    },
+    "lugares/c-cuba.html": {
+     "n": 27,
+     "sha": "bcfd6606370535d8"
+    },
+    "lugares/c-elvas.html": {
+     "n": 27,
+     "sha": "6010ef6dbe8a483d"
+    },
+    "lugares/c-entroncamento.html": {
+     "n": 27,
+     "sha": "0bfb50e0e9cfa3f5"
+    },
+    "lugares/c-espinho.html": {
+     "n": 27,
+     "sha": "c9b2af7d57823ae1"
+    },
+    "lugares/c-esposende.html": {
+     "n": 27,
+     "sha": "11bc600d8439a12f"
+    },
+    "lugares/c-estarreja.html": {
+     "n": 27,
+     "sha": "5068c1ef04ca9f15"
+    },
+    "lugares/c-estremoz.html": {
+     "n": 27,
+     "sha": "00e5802bb83dae8f"
+    },
+    "lugares/c-evora.html": {
+     "n": 27,
+     "sha": "0d2673ffec491f3d"
+    },
+    "lugares/c-fafe.html": {
+     "n": 27,
+     "sha": "9bda0f93f9a25377"
+    },
+    "lugares/c-faro.html": {
+     "n": 27,
+     "sha": "111cfc4337cc8015"
+    },
+    "lugares/c-felgueiras.html": {
+     "n": 27,
+     "sha": "0dff662c5dcbad98"
+    },
+    "lugares/c-ferreira-do-alentejo.html": {
+     "n": 27,
+     "sha": "a270813c1a2dfd54"
+    },
+    "lugares/c-ferreira-do-zezere.html": {
+     "n": 27,
+     "sha": "ec5a60fa2618d4f7"
+    },
+    "lugares/c-figueira-da-foz.html": {
+     "n": 27,
+     "sha": "420f8d3892f72d1d"
+    },
+    "lugares/c-figueira-de-castelo-rodrigo.html": {
+     "n": 27,
+     "sha": "d8231c05a462822b"
+    },
+    "lugares/c-figueiro-dos-vinhos.html": {
+     "n": 27,
+     "sha": "8d8f28a33a2eb038"
+    },
+    "lugares/c-fornos-de-algodres.html": {
+     "n": 27,
+     "sha": "058af6672e554af3"
+    },
+    "lugares/c-freixo-de-espada-a-cinta.html": {
+     "n": 27,
+     "sha": "5af44e535639e72b"
+    },
+    "lugares/c-fronteira.html": {
+     "n": 27,
+     "sha": "f431961b978f461f"
+    },
+    "lugares/c-funchal.html": {
+     "n": 27,
+     "sha": "3da17e673167cfa4"
+    },
+    "lugares/c-fundao.html": {
+     "n": 27,
+     "sha": "08a2a65c26196f95"
+    },
+    "lugares/c-gaviao.html": {
+     "n": 27,
+     "sha": "7bce4abbb3029e75"
+    },
+    "lugares/c-gois.html": {
+     "n": 27,
+     "sha": "09ed11887490a2cc"
+    },
+    "lugares/c-golega.html": {
+     "n": 27,
+     "sha": "f20d80c52e4dcd3a"
+    },
+    "lugares/c-gondomar.html": {
+     "n": 27,
+     "sha": "6668c837e0a92c95"
+    },
+    "lugares/c-gouveia.html": {
+     "n": 27,
+     "sha": "449352103fef1dcd"
+    },
+    "lugares/c-grandola.html": {
+     "n": 27,
+     "sha": "bf5d0fea896eaeac"
+    },
+    "lugares/c-guarda.html": {
+     "n": 27,
+     "sha": "03b961c6f165de9e"
+    },
+    "lugares/c-guimaraes.html": {
+     "n": 27,
+     "sha": "7d03491035499476"
+    },
+    "lugares/c-horta.html": {
+     "n": 27,
+     "sha": "f547d0a69284973f"
+    },
+    "lugares/c-idanha-a-nova.html": {
+     "n": 27,
+     "sha": "ce0e02e7d3b565ea"
+    },
+    "lugares/c-ilhavo.html": {
+     "n": 27,
+     "sha": "f55019200beacfdd"
+    },
+    "lugares/c-lagoa-acores.html": {
+     "n": 27,
+     "sha": "450310bbecee9059"
+    },
+    "lugares/c-lagoa-faro.html": {
+     "n": 27,
+     "sha": "d3dab78ceb7507a2"
+    },
+    "lugares/c-lagos.html": {
+     "n": 27,
+     "sha": "b36c64b5fb7f175e"
+    },
+    "lugares/c-lajes-das-flores.html": {
+     "n": 27,
+     "sha": "a96369295afdc316"
+    },
+    "lugares/c-lajes-do-pico.html": {
+     "n": 27,
+     "sha": "73bc4800ad9c6275"
+    },
+    "lugares/c-lamego.html": {
+     "n": 27,
+     "sha": "99a775a67aa7c9d7"
+    },
+    "lugares/c-leiria.html": {
+     "n": 27,
+     "sha": "1356e6ef553d472e"
+    },
     "lugares/c-lisboa.html": {
      "n": 27,
      "sha": "c2e26ea2158e7683"
+    },
+    "lugares/c-loule.html": {
+     "n": 27,
+     "sha": "210c0a640f569c5e"
+    },
+    "lugares/c-loures.html": {
+     "n": 27,
+     "sha": "272d64128f14ccc5"
+    },
+    "lugares/c-lourinha.html": {
+     "n": 27,
+     "sha": "68468c3998c3aca7"
+    },
+    "lugares/c-lousa.html": {
+     "n": 27,
+     "sha": "54ea49696602a2ca"
+    },
+    "lugares/c-lousada.html": {
+     "n": 27,
+     "sha": "9ae991dbc47f91f4"
+    },
+    "lugares/c-macao.html": {
+     "n": 27,
+     "sha": "36c0e3c53337c35a"
+    },
+    "lugares/c-macedo-de-cavaleiros.html": {
+     "n": 27,
+     "sha": "ef50923f3912915c"
+    },
+    "lugares/c-machico.html": {
+     "n": 27,
+     "sha": "7673180d5c8582fb"
+    },
+    "lugares/c-madalena.html": {
+     "n": 27,
+     "sha": "faef29207ec0daec"
+    },
+    "lugares/c-mafra.html": {
+     "n": 27,
+     "sha": "bb845d163bf36bf6"
+    },
+    "lugares/c-maia.html": {
+     "n": 27,
+     "sha": "bd691841605e4621"
+    },
+    "lugares/c-mangualde.html": {
+     "n": 27,
+     "sha": "4e12913d126bdeef"
+    },
+    "lugares/c-manteigas.html": {
+     "n": 27,
+     "sha": "34698090622d1b25"
+    },
+    "lugares/c-marco-de-canaveses.html": {
+     "n": 27,
+     "sha": "2c6321b6ced3002b"
+    },
+    "lugares/c-marinha-grande.html": {
+     "n": 27,
+     "sha": "d3e771623a3ce369"
+    },
+    "lugares/c-marvao.html": {
+     "n": 27,
+     "sha": "51898c9d486f96ff"
+    },
+    "lugares/c-matosinhos.html": {
+     "n": 27,
+     "sha": "3f0d13382df02ec2"
+    },
+    "lugares/c-mealhada.html": {
+     "n": 27,
+     "sha": "0d00765e67fd03a7"
+    },
+    "lugares/c-meda.html": {
+     "n": 27,
+     "sha": "319edbfe032a31fd"
+    },
+    "lugares/c-melgaco.html": {
+     "n": 27,
+     "sha": "be699630e257363e"
+    },
+    "lugares/c-mertola.html": {
+     "n": 27,
+     "sha": "ebdaadd5c1a72bb8"
+    },
+    "lugares/c-mesao-frio.html": {
+     "n": 27,
+     "sha": "88b3db5152001b7d"
+    },
+    "lugares/c-mira.html": {
+     "n": 27,
+     "sha": "d23ac15751ce4c34"
+    },
+    "lugares/c-miranda-do-corvo.html": {
+     "n": 27,
+     "sha": "dd956524c75112d6"
+    },
+    "lugares/c-miranda-do-douro.html": {
+     "n": 27,
+     "sha": "bbab5b0eda90ad61"
+    },
+    "lugares/c-mirandela.html": {
+     "n": 27,
+     "sha": "33f7900af41f8914"
+    },
+    "lugares/c-mogadouro.html": {
+     "n": 27,
+     "sha": "d2698d69af907bc8"
+    },
+    "lugares/c-moimenta-da-beira.html": {
+     "n": 27,
+     "sha": "978673553ae57814"
+    },
+    "lugares/c-moita.html": {
+     "n": 27,
+     "sha": "d9af866ccbc1c5ff"
+    },
+    "lugares/c-moncao.html": {
+     "n": 27,
+     "sha": "fde92bf8d5ea9e3b"
+    },
+    "lugares/c-monchique.html": {
+     "n": 27,
+     "sha": "047daa5c73b3ba0e"
+    },
+    "lugares/c-mondim-de-basto.html": {
+     "n": 27,
+     "sha": "67b2086c2adce4d7"
+    },
+    "lugares/c-monforte.html": {
+     "n": 27,
+     "sha": "7c35800ade3e1ade"
+    },
+    "lugares/c-montalegre.html": {
+     "n": 27,
+     "sha": "2141f45875625213"
+    },
+    "lugares/c-montemor-o-novo.html": {
+     "n": 27,
+     "sha": "b8ad8fe55df2d263"
+    },
+    "lugares/c-montemor-o-velho.html": {
+     "n": 27,
+     "sha": "46652a4ca6e56137"
+    },
+    "lugares/c-montijo.html": {
+     "n": 27,
+     "sha": "018eda26dd44558f"
+    },
+    "lugares/c-mora.html": {
+     "n": 27,
+     "sha": "3b17a4411f9a0217"
+    },
+    "lugares/c-mortagua.html": {
+     "n": 27,
+     "sha": "3bb20d358789fe3b"
+    },
+    "lugares/c-moura.html": {
+     "n": 27,
+     "sha": "db4139956ee0724d"
+    },
+    "lugares/c-mourao.html": {
+     "n": 27,
+     "sha": "5ce2249e08882a65"
+    },
+    "lugares/c-murca.html": {
+     "n": 27,
+     "sha": "e0950da06a34fe8a"
+    },
+    "lugares/c-murtosa.html": {
+     "n": 27,
+     "sha": "f18ce249d2bfab31"
+    },
+    "lugares/c-nazare.html": {
+     "n": 27,
+     "sha": "65446b8487cf72a6"
+    },
+    "lugares/c-nelas.html": {
+     "n": 27,
+     "sha": "f25e9a785d3d2ce9"
+    },
+    "lugares/c-nisa.html": {
+     "n": 27,
+     "sha": "18d7ed0b1fe6d7b9"
+    },
+    "lugares/c-nordeste.html": {
+     "n": 27,
+     "sha": "62be58681105ea4e"
+    },
+    "lugares/c-obidos.html": {
+     "n": 27,
+     "sha": "768f7446ebdc33f6"
+    },
+    "lugares/c-odemira.html": {
+     "n": 27,
+     "sha": "2bdc4e42edf12e86"
+    },
+    "lugares/c-odivelas.html": {
+     "n": 27,
+     "sha": "99f43ffadb67aefd"
+    },
+    "lugares/c-oeiras.html": {
+     "n": 27,
+     "sha": "d2bf54fa477365b0"
+    },
+    "lugares/c-oleiros.html": {
+     "n": 27,
+     "sha": "30f581b139a28098"
+    },
+    "lugares/c-olhao.html": {
+     "n": 27,
+     "sha": "d882ba6d6f0ecd9f"
+    },
+    "lugares/c-oliveira-de-azemeis.html": {
+     "n": 27,
+     "sha": "308839ea3a9e08e7"
+    },
+    "lugares/c-oliveira-de-frades.html": {
+     "n": 27,
+     "sha": "196ebeffdce69dbc"
+    },
+    "lugares/c-oliveira-do-bairro.html": {
+     "n": 27,
+     "sha": "a9f6b3e4d23fd505"
+    },
+    "lugares/c-oliveira-do-hospital.html": {
+     "n": 27,
+     "sha": "f4e8061f47669f2e"
+    },
+    "lugares/c-ourem.html": {
+     "n": 27,
+     "sha": "2d8c497916ffd772"
+    },
+    "lugares/c-ourique.html": {
+     "n": 27,
+     "sha": "15ac9d038cadfe77"
+    },
+    "lugares/c-ovar.html": {
+     "n": 27,
+     "sha": "d3a840373ef02712"
+    },
+    "lugares/c-pacos-de-ferreira.html": {
+     "n": 27,
+     "sha": "8b2632b60d347a93"
+    },
+    "lugares/c-palmela.html": {
+     "n": 27,
+     "sha": "18573527490ba8ff"
+    },
+    "lugares/c-pampilhosa-da-serra.html": {
+     "n": 27,
+     "sha": "6f352e51097d812a"
+    },
+    "lugares/c-paredes-de-coura.html": {
+     "n": 27,
+     "sha": "dd314ca73a5160e0"
+    },
+    "lugares/c-paredes.html": {
+     "n": 27,
+     "sha": "c612d73b6d8d84ad"
+    },
+    "lugares/c-pedrogao-grande.html": {
+     "n": 27,
+     "sha": "d9a55ee29f1e8201"
+    },
+    "lugares/c-penacova.html": {
+     "n": 27,
+     "sha": "fe0e90710f13a717"
+    },
+    "lugares/c-penafiel.html": {
+     "n": 27,
+     "sha": "35fcb1bf1faf37c1"
+    },
+    "lugares/c-penalva-do-castelo.html": {
+     "n": 27,
+     "sha": "0210c4e46abca32a"
+    },
+    "lugares/c-penamacor.html": {
+     "n": 27,
+     "sha": "46ecadcfdbd65439"
+    },
+    "lugares/c-penedono.html": {
+     "n": 27,
+     "sha": "8e2152a9a0b1ec7e"
+    },
+    "lugares/c-penela.html": {
+     "n": 27,
+     "sha": "a803d1caf698a51c"
+    },
+    "lugares/c-peniche.html": {
+     "n": 27,
+     "sha": "b3c73c72f0c832cb"
+    },
+    "lugares/c-peso-da-regua.html": {
+     "n": 27,
+     "sha": "e170df982c5e1139"
+    },
+    "lugares/c-pinhel.html": {
+     "n": 27,
+     "sha": "da851c6aefc3b972"
+    },
+    "lugares/c-pombal.html": {
+     "n": 27,
+     "sha": "9203ed4ff6e3c0c0"
+    },
+    "lugares/c-ponta-delgada.html": {
+     "n": 27,
+     "sha": "0377e8d976cef191"
+    },
+    "lugares/c-ponta-do-sol.html": {
+     "n": 27,
+     "sha": "89d458e45a91cf69"
+    },
+    "lugares/c-ponte-da-barca.html": {
+     "n": 27,
+     "sha": "0fc3c9219e8f1779"
+    },
+    "lugares/c-ponte-de-lima.html": {
+     "n": 27,
+     "sha": "933de7d42dd5c0d2"
+    },
+    "lugares/c-ponte-de-sor.html": {
+     "n": 27,
+     "sha": "822e460e51c55d55"
+    },
+    "lugares/c-portalegre.html": {
+     "n": 27,
+     "sha": "da5d150899c14f54"
+    },
+    "lugares/c-portel.html": {
+     "n": 27,
+     "sha": "7060a726fcf37d6c"
+    },
+    "lugares/c-portimao.html": {
+     "n": 27,
+     "sha": "5d107f214ddfaaa2"
+    },
+    "lugares/c-porto-de-mos.html": {
+     "n": 27,
+     "sha": "285a72d51e7c0a53"
+    },
+    "lugares/c-porto-moniz.html": {
+     "n": 27,
+     "sha": "7b089840a3a43c75"
+    },
+    "lugares/c-porto-santo.html": {
+     "n": 27,
+     "sha": "925fb283c236293f"
+    },
+    "lugares/c-porto.html": {
+     "n": 27,
+     "sha": "6545c15bd592a0db"
+    },
+    "lugares/c-povoa-de-lanhoso.html": {
+     "n": 27,
+     "sha": "9b4e4b132d9a4be9"
+    },
+    "lugares/c-povoa-de-varzim.html": {
+     "n": 27,
+     "sha": "7004e5d953cc5a4c"
+    },
+    "lugares/c-povoacao.html": {
+     "n": 27,
+     "sha": "9cb7ca90594afa4f"
+    },
+    "lugares/c-praia-da-vitoria.html": {
+     "n": 27,
+     "sha": "6e222c7f2c539eb8"
+    },
+    "lugares/c-proenca-a-nova.html": {
+     "n": 27,
+     "sha": "7309e2895b664c30"
+    },
+    "lugares/c-redondo.html": {
+     "n": 27,
+     "sha": "c96f4c58f1990a0b"
+    },
+    "lugares/c-reguengos-de-monsaraz.html": {
+     "n": 27,
+     "sha": "4a7fa6f65cbbbcfe"
+    },
+    "lugares/c-resende.html": {
+     "n": 27,
+     "sha": "e3b8a4aad6bb9a38"
+    },
+    "lugares/c-ribeira-brava.html": {
+     "n": 27,
+     "sha": "c3aa4926d7bcbee6"
+    },
+    "lugares/c-ribeira-de-pena.html": {
+     "n": 27,
+     "sha": "63dc40c350e26195"
+    },
+    "lugares/c-ribeira-grande.html": {
+     "n": 27,
+     "sha": "181f7d3d92dd1aff"
+    },
+    "lugares/c-rio-maior.html": {
+     "n": 27,
+     "sha": "287b1e305d21cd1b"
+    },
+    "lugares/c-sabrosa.html": {
+     "n": 27,
+     "sha": "0b096fc622313344"
+    },
+    "lugares/c-sabugal.html": {
+     "n": 27,
+     "sha": "3d35874a161091ab"
+    },
+    "lugares/c-salvaterra-de-magos.html": {
+     "n": 27,
+     "sha": "8b74d7b4b47e5325"
+    },
+    "lugares/c-santa-comba-dao.html": {
+     "n": 27,
+     "sha": "3f457c9cb6222531"
+    },
+    "lugares/c-santa-cruz-da-graciosa.html": {
+     "n": 27,
+     "sha": "c2e416797ed96cb9"
+    },
+    "lugares/c-santa-cruz-das-flores.html": {
+     "n": 27,
+     "sha": "ab5f563876ceb32e"
+    },
+    "lugares/c-santa-cruz.html": {
+     "n": 27,
+     "sha": "0f0336938da3b73b"
+    },
+    "lugares/c-santa-maria-da-feira.html": {
+     "n": 27,
+     "sha": "f647fd040a536a07"
+    },
+    "lugares/c-santa-marta-de-penaguiao.html": {
+     "n": 27,
+     "sha": "3b6a431aff520a1f"
+    },
+    "lugares/c-santana.html": {
+     "n": 27,
+     "sha": "d15ee41486566704"
+    },
+    "lugares/c-santarem.html": {
+     "n": 27,
+     "sha": "d142669f45e69cc1"
+    },
+    "lugares/c-santiago-do-cacem.html": {
+     "n": 27,
+     "sha": "bec77a010a22e0b7"
+    },
+    "lugares/c-santo-tirso.html": {
+     "n": 27,
+     "sha": "feaa73c9feb0daeb"
+    },
+    "lugares/c-sao-bras-de-alportel.html": {
+     "n": 27,
+     "sha": "300e647e187ee6fe"
+    },
+    "lugares/c-sao-joao-da-madeira.html": {
+     "n": 27,
+     "sha": "b1f5b398ca8132a8"
+    },
+    "lugares/c-sao-joao-da-pesqueira.html": {
+     "n": 27,
+     "sha": "d0f2226bdff0fbca"
+    },
+    "lugares/c-sao-pedro-do-sul.html": {
+     "n": 27,
+     "sha": "38adaea4cdf35aee"
+    },
+    "lugares/c-sao-roque-do-pico.html": {
+     "n": 27,
+     "sha": "66a04b1bfcc988fe"
+    },
+    "lugares/c-sao-vicente.html": {
+     "n": 27,
+     "sha": "d8ac8e9f277b510e"
+    },
+    "lugares/c-sardoal.html": {
+     "n": 27,
+     "sha": "bce2d0db81bca163"
+    },
+    "lugares/c-satao.html": {
+     "n": 27,
+     "sha": "b638bf02f77c045a"
+    },
+    "lugares/c-seia.html": {
+     "n": 27,
+     "sha": "b7f707fa26b6c1f8"
+    },
+    "lugares/c-seixal.html": {
+     "n": 27,
+     "sha": "191b290ed6706a98"
+    },
+    "lugares/c-sernancelhe.html": {
+     "n": 27,
+     "sha": "02b4b2a7ba6ca41a"
+    },
+    "lugares/c-serpa.html": {
+     "n": 27,
+     "sha": "82bd0dcdecbef1aa"
+    },
+    "lugares/c-serta.html": {
+     "n": 27,
+     "sha": "f4a81f6e3dcdcb7c"
+    },
+    "lugares/c-sesimbra.html": {
+     "n": 27,
+     "sha": "564ecaa191c278f6"
+    },
+    "lugares/c-setubal.html": {
+     "n": 27,
+     "sha": "33bc8d1e868a4612"
+    },
+    "lugares/c-sever-do-vouga.html": {
+     "n": 27,
+     "sha": "ef637688cfdd31ae"
+    },
+    "lugares/c-silves.html": {
+     "n": 27,
+     "sha": "2a5ac0c8a953e9d6"
+    },
+    "lugares/c-sines.html": {
+     "n": 27,
+     "sha": "e06b7c7004b38b31"
+    },
+    "lugares/c-sintra.html": {
+     "n": 27,
+     "sha": "58ef8f3d90b5a315"
+    },
+    "lugares/c-sobral-de-monte-agraco.html": {
+     "n": 27,
+     "sha": "ca6b37436e6857d4"
+    },
+    "lugares/c-soure.html": {
+     "n": 27,
+     "sha": "3fc261e0aed01647"
+    },
+    "lugares/c-sousel.html": {
+     "n": 27,
+     "sha": "cb3126856b5b2bb9"
+    },
+    "lugares/c-tabua.html": {
+     "n": 27,
+     "sha": "288b2abe00848858"
+    },
+    "lugares/c-tabuaco.html": {
+     "n": 27,
+     "sha": "4d20da95a0e78f3a"
+    },
+    "lugares/c-tarouca.html": {
+     "n": 27,
+     "sha": "0429435f01f96a8b"
+    },
+    "lugares/c-tavira.html": {
+     "n": 27,
+     "sha": "9f6ed86539d79631"
+    },
+    "lugares/c-terras-de-bouro.html": {
+     "n": 27,
+     "sha": "45a52c6207a09908"
+    },
+    "lugares/c-tomar.html": {
+     "n": 27,
+     "sha": "060446f22822a4d2"
+    },
+    "lugares/c-tondela.html": {
+     "n": 27,
+     "sha": "6217fe7ff7e378cc"
+    },
+    "lugares/c-torre-de-moncorvo.html": {
+     "n": 27,
+     "sha": "e77aa435ddd6862b"
+    },
+    "lugares/c-torres-novas.html": {
+     "n": 27,
+     "sha": "de32808d50f4de02"
+    },
+    "lugares/c-torres-vedras.html": {
+     "n": 27,
+     "sha": "eb51fec86f833f99"
+    },
+    "lugares/c-trancoso.html": {
+     "n": 27,
+     "sha": "906581b64c6c88ea"
+    },
+    "lugares/c-trofa.html": {
+     "n": 27,
+     "sha": "a8f00dad9942194f"
+    },
+    "lugares/c-vagos.html": {
+     "n": 27,
+     "sha": "6476a75864bfd2f4"
+    },
+    "lugares/c-vale-de-cambra.html": {
+     "n": 27,
+     "sha": "eafbd98080dae6e9"
+    },
+    "lugares/c-valenca.html": {
+     "n": 27,
+     "sha": "c58828d73a67c1e8"
+    },
+    "lugares/c-valongo.html": {
+     "n": 27,
+     "sha": "dc41aa958822d8ae"
+    },
+    "lugares/c-valpacos.html": {
+     "n": 27,
+     "sha": "35981bbef5b23c4d"
+    },
+    "lugares/c-velas.html": {
+     "n": 27,
+     "sha": "2048c00dd4e2ef21"
+    },
+    "lugares/c-vendas-novas.html": {
+     "n": 27,
+     "sha": "e9bc38e537dbb171"
+    },
+    "lugares/c-viana-do-alentejo.html": {
+     "n": 27,
+     "sha": "407c3add9158d0a9"
+    },
+    "lugares/c-viana-do-castelo.html": {
+     "n": 27,
+     "sha": "3bb363fffa8467ba"
+    },
+    "lugares/c-vidigueira.html": {
+     "n": 27,
+     "sha": "5ec6376bc2d38721"
+    },
+    "lugares/c-vieira-do-minho.html": {
+     "n": 27,
+     "sha": "be7848ba496f5c30"
+    },
+    "lugares/c-vila-de-rei.html": {
+     "n": 27,
+     "sha": "205c68e27aa200a1"
+    },
+    "lugares/c-vila-do-bispo.html": {
+     "n": 27,
+     "sha": "ec107d9e7a47189b"
+    },
+    "lugares/c-vila-do-conde.html": {
+     "n": 27,
+     "sha": "5249d6426cf3f05f"
+    },
+    "lugares/c-vila-do-porto.html": {
+     "n": 27,
+     "sha": "a1f888b91b212ad3"
+    },
+    "lugares/c-vila-flor.html": {
+     "n": 27,
+     "sha": "83d9b9c91924a057"
+    },
+    "lugares/c-vila-franca-de-xira.html": {
+     "n": 27,
+     "sha": "c9a438ba2573d884"
+    },
+    "lugares/c-vila-franca-do-campo.html": {
+     "n": 27,
+     "sha": "f4d2b9db4fad0452"
+    },
+    "lugares/c-vila-nova-da-barquinha.html": {
+     "n": 27,
+     "sha": "6290ecfd846a6fb6"
+    },
+    "lugares/c-vila-nova-de-cerveira.html": {
+     "n": 27,
+     "sha": "68fedb966d877ff6"
+    },
+    "lugares/c-vila-nova-de-famalicao.html": {
+     "n": 27,
+     "sha": "cb0b14791c09e61b"
+    },
+    "lugares/c-vila-nova-de-foz-coa.html": {
+     "n": 27,
+     "sha": "d1140525b1ae9575"
+    },
+    "lugares/c-vila-nova-de-gaia.html": {
+     "n": 27,
+     "sha": "d421756fcf24705a"
+    },
+    "lugares/c-vila-nova-de-paiva.html": {
+     "n": 27,
+     "sha": "d76cddb1847f54ef"
+    },
+    "lugares/c-vila-nova-de-poiares.html": {
+     "n": 27,
+     "sha": "a75b0f3e2a5bf47d"
+    },
+    "lugares/c-vila-pouca-de-aguiar.html": {
+     "n": 27,
+     "sha": "880ddba3c28453a3"
+    },
+    "lugares/c-vila-real-de-santo-antonio.html": {
+     "n": 27,
+     "sha": "060b7668a836def2"
+    },
+    "lugares/c-vila-real.html": {
+     "n": 27,
+     "sha": "e10914746db1d3d5"
+    },
+    "lugares/c-vila-velha-de-rodao.html": {
+     "n": 27,
+     "sha": "1bf6b13784210c30"
+    },
+    "lugares/c-vila-verde.html": {
+     "n": 27,
+     "sha": "34e3b90306820a8c"
+    },
+    "lugares/c-vila-vicosa.html": {
+     "n": 27,
+     "sha": "a56d626e00727950"
+    },
+    "lugares/c-vimioso.html": {
+     "n": 27,
+     "sha": "4bfe290c6a6f9660"
+    },
+    "lugares/c-vinhais.html": {
+     "n": 27,
+     "sha": "3fe58944d0a21d4c"
+    },
+    "lugares/c-viseu.html": {
+     "n": 27,
+     "sha": "4fe807965bfcde27"
+    },
+    "lugares/c-vizela.html": {
+     "n": 27,
+     "sha": "b2fa78470b99e39b"
+    },
+    "lugares/c-vouzela.html": {
+     "n": 27,
+     "sha": "46cb780ac8d039b4"
     },
     "lugares/d-lisboa.html": {
      "n": 27,
@@ -2413,7 +6061,7 @@
    }
   }
  },
- "pytest": "86 passed",
+ "pytest": "94 passed",
  "site": {
   "analise.html": {
    "erros": [],
@@ -2775,6 +6423,25 @@
     "titulo": "Mapa do clube · Squadrats Club"
    }
   },
+  "club.html#lugar=c-abrantes": {
+   "erros": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "inicial": {
+    "canvas": 8,
+    "links": {
+     "n": 15,
+     "sha": "bf229884998a3432"
+    },
+    "svg": 0,
+    "texto": "Squadrats Club Mapa Perfis Lugares Histórico Diário + − Mapa do clube Ana Bruno Célia 391 squadratinhos visíveis ▲",
+    "titulo": "Mapa do clube · Squadrats Club"
+   },
+   "limite": {
+    "ouro": 1,
+    "zoom": 10
+   }
+  },
   "diario.html": {
    "area do quadrado": {
     "clique": [
@@ -2907,6 +6574,24 @@
     "titulo": "Squadrats Club"
    }
   },
+  "lugares/c-abrantes.html": {
+   "erros": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "inicial": {
+    "canvas": 0,
+    "links": {
+     "n": 19,
+     "sha": "8d645fb1034059b2"
+    },
+    "svg": 0,
+    "texto": {
+     "n": 1,
+     "sha": "dc3c1e56fef2915b"
+    },
+    "titulo": "Abrantes · Squadrats Club"
+   }
+  },
   "lugares/c-almada.html": {
    "erros": [],
    "inicial": {
@@ -2982,9 +6667,38 @@
     "svg": 0,
     "texto": {
      "n": 1,
-     "sha": "32fb99822943eb3e"
+     "sha": "989c10f55afb909d"
     },
     "titulo": "Lugares · Squadrats Club"
+   }
+  },
+  "lugares/index.html#zona": {
+   "erros": [],
+   "inicial": {
+    "canvas": 0,
+    "links": {
+     "n": 12,
+     "sha": "b17824cf08247357"
+    },
+    "svg": 0,
+    "texto": {
+     "n": 1,
+     "sha": "804609427e68c7cd"
+    },
+    "titulo": "Lugares · Squadrats Club"
+   },
+   "interruptor desligado igual ao inicial": true,
+   "interruptor ligado": {
+    "inativas": 304,
+    "linhas": 309,
+    "primeira": "Abrantes\t–\t–\t12 831\t12 831\t–\t"
+   },
+   "pesquisa abr": {
+    "aviso": "A pesquisa inclui 2 lugares sem atividade.",
+    "linhas": [
+     "Abrantes – – 12 831 12 831 – ",
+     "Sabrosa – – 2965 2965 – "
+    ]
    }
   },
   "lugares/pais-es.html": {

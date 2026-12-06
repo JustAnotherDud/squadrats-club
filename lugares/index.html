@@ -35,6 +35,10 @@
   }
   .idx-toggle.on { color: var(--tinta); border-color: var(--marca); }
   .idx-toggle.susp { opacity: .5; }
+  /* lugares sem atividade: mesma linha, mais apagada */
+  .idx-t tr.inativo td, .idx-t tr.inativo td a, .idx-t tr.inativo td.idx-t-n { color: var(--tinta-3); }
+  .idx-t tr.inativo td.idx-t-n.fraco { opacity: .6; }
+  .idx-aviso { font-size: 11.5px; color: var(--tinta-3); margin: 0 0 8px; }
 
   /* tabela densa e ordenável, modelada no .perfil-tabela da secção 04 dos
      perfis. Lista plana do nível escolhido (sem grupos): o drill-down para
@@ -124,11 +128,13 @@
   <dl class="meta" id="meta"></dl>
   <div class="seg" id="idx-nivel"></div>
   <button class="idx-toggle" id="idx-disp">Só disputados (2+ membros)</button>
+  <button class="idx-toggle" id="idx-inativos" aria-pressed="false">Incluir lugares sem atividade</button>
   <div class="idx-pesq">
     <input type="search" id="idx-q" inputmode="search" autocomplete="off" spellcheck="false"
            placeholder="Pesquisar lugar" aria-label="Pesquisar lugar">
     <button type="button" id="idx-q-x" aria-label="Limpar pesquisa" hidden>×</button>
   </div>
+  <p class="idx-aviso" id="idx-aviso" hidden></p>
   <div id="lista"><p class="idx-estado">A carregar…</p></div>
   <p class="idx-nota"><b>do clube</b> = squadratinhos que o clube cobre no lugar
     (união dos membros, sem repetir os partilhados); <b>Total</b> = o tamanho do
@@ -190,11 +196,28 @@
     nivel: nivelDoHash(),
     sort: { k: 'uniao', dir: 'desc' },
     soDisputados: false,
+    inativos: false,   // "Incluir lugares sem atividade"; desligado = lista de sempre
     q: new URLSearchParams(location.search).get('q') || '',
   };
   // sem maiúsculas nem acentos, dos dois lados ("alcobaca" acha "Alcobaça")
   const norm = t => String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   let IDX = null;
+  // concelhos de Portugal sem actividade, de lugares/concelhos.json (carrega só
+  // quando faz falta: interruptor ligado ou pesquisa). Linhas já no formato do índice.
+  let INATIVOS = [], inativosPedido = null;
+  function carregarInativos() {
+    if (!inativosPedido) {
+      inativosPedido = carregarJson('concelhos.json').then(lista => {
+        const ativos = new Set((IDX.regioes || []).map(x => x.key));
+        INATIVOS = lista.filter(c => !ativos.has(c.key)).map(c => ({
+          key: c.key, cc: 'PT', nivel: 'concelho', regiao: c.regiao, pai: c.pai,
+          uniao: 0, total: c.total, n: 0, lider: null, disp: false, inativo: true }));
+      }).catch(e => { console.warn('concelhos.json:', e.message); inativosPedido = null; });
+    }
+    return inativosPedido;
+  }
+  // a pesquisa também procura nos sem atividade, como suspende o "só disputados"
+  const comInativos = q => estado.inativos || !!q;
 
   function ordenar(rows) {
     const dir = estado.sort.dir === 'asc' ? 1 : -1;
@@ -219,13 +242,14 @@
 
   function linha(x) {
     const explorar = (x.total != null && x.uniao != null) ? x.total - x.uniao : null;
-    return `<tr>
+    const traco = x.inativo ? '–' : null;  // sem actividade: sem zeros soltos
+    return `<tr${x.inativo ? ' class="inativo"' : ''}>
       <td class="idx-t-lugar">${bandeiraSvg(x.cc, 14, 10)}<a class="${x.disp ? 'disp' : ''}" href="${x.key}.html">${esc(x.regiao)}</a></td>
-      <td class="idx-t-n">${celPct(x)}</td>
-      <td class="idx-t-n">${num(x.uniao)}</td>
+      <td class="idx-t-n">${traco || celPct(x)}</td>
+      <td class="idx-t-n">${traco || num(x.uniao)}</td>
       <td class="idx-t-n">${num(x.total)}</td>
       <td class="idx-t-n">${num(explorar)}</td>
-      <td class="idx-t-n fraco">${x.n}</td>
+      <td class="idx-t-n fraco">${traco || x.n}</td>
       <td class="idx-t-lid">${lider(x.lider)}</td></tr>`;
   }
 
@@ -273,6 +297,7 @@
   // com texto na pesquisa o "só disputados" fica suspenso (não conta)
   function filtrar(nivel, q) {
     let rows = (IDX.regioes || []).filter(NIVEL_MATCH[nivel]);
+    if (comInativos(q) && NIVEL_MATCH[nivel]({ nivel: 'concelho' })) rows = rows.concat(INATIVOS);
     if (estado.soDisputados && !q) rows = rows.filter(x => x.n >= 2);
     if (q) rows = rows.filter(x => norm(x.regiao).includes(q));
     return rows;
@@ -298,6 +323,12 @@
     disp.classList.toggle('susp', !!q);
     disp.setAttribute('aria-disabled', q ? 'true' : 'false');
     const rows = ordenar(filtrar(estado.nivel, q));
+
+    // pesquisa com o interruptor desligado: avisa que há resultados sem atividade
+    const nIn = rows.filter(x => x.inativo).length;
+    const aviso = document.getElementById('idx-aviso');
+    aviso.hidden = !(q && !estado.inativos && nIn);
+    aviso.textContent = `A pesquisa inclui ${nIn} ${nIn === 1 ? 'lugar' : 'lugares'} sem atividade.`;
 
     const corpo = rows.length
       ? rows.map(linha).join('')
@@ -330,6 +361,7 @@
     if (v.trim()) u.searchParams.set('q', v); else u.searchParams.delete('q');
     history.replaceState(null, '', u.pathname + u.search + u.hash);
     pintar();
+    if (v.trim() && IDX) carregarInativos().then(pintar);
   }
   inq.value = estado.q;
   inx.hidden = !estado.q;
@@ -346,6 +378,14 @@
     pintar();
   };
 
+  document.getElementById('idx-inativos').onclick = function () {
+    estado.inativos = !estado.inativos;
+    this.classList.toggle('on', estado.inativos);
+    this.setAttribute('aria-pressed', estado.inativos);
+    pintar();
+    if (estado.inativos) carregarInativos().then(pintar);
+  };
+
   (async function () {
     await carregarCores(mainUrl('membros_cores.json'), NC);
     try {
@@ -358,6 +398,7 @@
     avisoDadosVelhos(IDX.gerado);  // shared.js
     segNivel();
     pintar();
+    if (estado.q.trim()) carregarInativos().then(pintar);  // ?q= no URL
   })();
 })();
 </script>

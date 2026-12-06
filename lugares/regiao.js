@@ -169,12 +169,44 @@
     renderSubs();
   }
 
+  // Concelho de Portugal sem regioes/<key>.json = ninguém do clube tem tiles
+  // lá. Mesmo cabeçalho e rodapé; no lugar do ranking vazio, uma frase. Os
+  // dados vêm do lugares/concelhos.json (gerado com os stubs) e da adjacência.
+  async function pintarInativo() {
+    const lista = await carregarJson('concelhos.json');
+    const c = lista.find(x => x.key === KEY);
+    if (!c) throw new Error('404 (' + KEY + ')');
+    const adj = await carregarJson(mainUrl('adjacency.json'))
+      .then(j => (j.concelhos[c.regiao] || {}).neighbors || [])
+      .catch(e => { console.warn('adjacency.json:', e.message); return []; });
+    const porNome = Object.fromEntries(lista.map(x => [x.regiao, x.key]));
+    const viz = adj.map(n => porNome[n] ? `<a href="${porNome[n]}.html">${esc(n)}</a>` : `<span>${esc(n)}</span>`).join(' ');
+    const pai = c.pai ? `<dt>distrito</dt><dd>${c.pai_key ? `<a href="${esc(c.pai_key)}.html">${esc(c.pai)}</a>` : esc(c.pai)}</dd>` : '';
+    document.title = `${c.regiao} · Squadrats Club`;
+    alvo.innerHTML = `
+      <div class="reg-cab">
+        <h1>${esc(c.regiao)} <a class="lb-saltar" href="../club.html#lugar=${encodeURIComponent(KEY)}"
+           aria-label="ver ${esc(c.regiao)} no mapa do clube"></a></h1>
+        <p class="sub">concelho</p>
+        <dl class="meta">${pai}<dt>país</dt><dd><a href="pais-pt.html">Portugal</a></dd></dl>
+      </div>
+      <div class="sec"><span class="n">01</span><span class="t">Sem actividade</span></div>
+      <p class="reg-vazio reg-inativo">Ninguém do clube tem tiles em ${esc(c.regiao)}.</p>
+      ${c.total != null ? `<p class="reg-cobre">Concelho com <b>${nfmt(c.total)}</b> squadratinhos, todos por explorar.</p>` : ''}
+      ${viz ? `<div class="sec"><span class="n">02</span><span class="t">Faz fronteira com</span></div><div class="reg-viz">${viz}</div>` : ''}
+      <p class="reg-rodape"><a class="voltar" href="index.html">todos os lugares</a></p>`;
+  }
+
   async function carregar() {
     await carregarCores(mainUrl('membros_cores.json'), NC);
     let d;
     try {
       d = await carregarJson(dadosUrl(`regioes/${KEY}.json`));  // primário
     } catch (e) {
+      // 404 = sem ficheiro = sem actividade; qualquer outro erro é falha real
+      if (NIVEL === 'concelho' && /^404 /.test(e.message)) {
+        try { return await pintarInativo(); } catch (e2) { e = e2; }
+      }
       mostrarErroDados(alvo, e);
       return;
     }
