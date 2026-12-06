@@ -9,9 +9,10 @@ commitado); os dias anteriores vêm do histórico de `origin/data`.
 
 RECALCULA em vez de acrescentar: os dias que o walk cobre (de `ultimo`, o dia do
 último evento, até hoje) são apagados do events.json e regenerados de raiz,
-comparando o último snapshot do dia anterior com o último do dia. Assim os
-6 runs do mesmo dia deixam só o estado do fim do dia (valores e combinação de
-estreia/marco/ultrapassagem incluídos), e não há chave de idempotência. Dias
+comparando o último snapshot do dia anterior com o último do dia. Assim as
+12 corridas/dia (trigger externo) mais uma de reserva deixam só o estado do
+fim do dia (valores e combinação de estreia/marco/ultrapassagem incluídos), e
+não há chave de idempotência. Dias
 anteriores a `ultimo` não se tocam.
 """
 import json

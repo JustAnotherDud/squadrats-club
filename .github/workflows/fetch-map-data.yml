@@ -3,15 +3,16 @@ name: fetch-map-data
 # Lê os vector tiles do Squadrats, gera os JSON e publica-os na branch `data`
 # só quando mudam. O site e o folha-do-clube lêem-nos por raw.githubusercontent,
 # por isso o main só recebe código e stubs.
-# Horário: 6 corridas por dia, ao minuto 7 para fugir ao pico do scheduler. A
-# última é às 20h07 UTC porque o GitHub, além de atrasar, salta várias corridas
-# agendadas (na prática correm 2 a 3 por dia), e o dia dos ganhos é a data UTC
-# do arranque. O aviso de dados velhos no shared.js está calibrado para isto.
+# Horário: a fonte principal é o trigger externo (cron-job.org, workflow_dispatch
+# ao minuto 50 das horas ímpares UTC, 12 corridas por dia; README, "External
+# trigger"). O cron nativo do GitHub salta e atrasa corridas, por isso fica só
+# como reserva (1 por dia) e para manter o schedule e o heartbeat vivos. O
+# aviso de dados velhos no shared.js está calibrado para o trigger externo.
 # Não subir a frequência sem refazer as contas de pedidos ao Squadrats (README,
 # "usage rules").
 on:
   schedule:
-    - cron: "7 1,5,9,13,17,20 * * *"
+    - cron: "37 3 * * *"
   workflow_dispatch: {}
 
 concurrency:

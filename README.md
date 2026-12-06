@@ -4,8 +4,8 @@ Club site for the squares (squadrats and squadratinhos) a running club has
 captured on [Squadrats](https://squadrats.com): club map, profiles, places,
 history and gains, served by GitHub Pages from `main`.
 
-`fetch-map-data.yml` is scheduled 6 times a day (GitHub skips and delays some,
-in practice 2 to 3 runs happen). It reads each athlete's squares from
+`fetch-map-data.yml` runs 12 times a day, fired every 2 h by an external
+trigger (cron-job.org), plus one native GitHub fallback run a day. It reads each athlete's squares from
 Squadrats' vector tiles, builds the JSON files and publishes them to the `data`
 branch only when something changed. The pages read those files from
 `raw.githubusercontent.com/JustAnotherDud/squadrats-club/data/data/...`, so
@@ -167,7 +167,9 @@ and übersquadrat.
 documented API. The athletes' maps are public and the UID is in the map URL.
 To avoid abuse:
 
-- At most 12 runs a day (every 2 h). Cost: an unchanged run is 1 probe per
+- At most 12 runs a day (every 2 h). The native fallback run can make a day
+  reach 13 occasionally; that is accepted because an unchanged run is only
+  1 probe per athlete. Cost: an unchanged run is 1 probe per
   athlete; the full scan only happens for athletes whose total changed, so
   more runs do not multiply the heavy requests. Recompute the worst-case
   count before raising it again.
@@ -249,7 +251,9 @@ Run:
 
 ## Workflows
 
-- `fetch-map-data.yml`: the pipeline, scheduled 6 times a day, plus
+- `fetch-map-data.yml`: the pipeline. Fired by the external trigger 12 times a
+  day (every 2 h, minute 50 of the odd UTC hours, see "External trigger"),
+  with one native `schedule` fallback run a day (`37 3 * * *`), plus manual
   `workflow_dispatch`. It also regenerates the profile and place stubs on
   `main` when the set changes, and commits `heartbeat.txt` when `main` has had
   no commit for 25 days, so GitHub does not disable the schedule.
@@ -257,8 +261,8 @@ Run:
 
 ### External trigger (cron-job.org)
 
-GitHub's own `schedule` skips and delays runs (some days only 2 or 3 of the 6
-fire). A free external cron calling `workflow_dispatch` is punctual.
+GitHub's own `schedule` skips and delays runs (when it fired 6 times a day,
+only 2 to 3 happened). A free external cron calling `workflow_dispatch` is punctual.
 
 1. **Token.** GitHub → Settings → Developer settings → Fine-grained tokens →
    new token, *only* this repo, permission **Actions: Read and write**
@@ -276,12 +280,11 @@ fire). A free external cron calling `workflow_dispatch` is punctual.
    - Enable "notify on failure".
 3. **Test** with "Test run": a `workflow_dispatch` run must appear in the
    Actions tab within seconds.
-4. **Native schedule.** While both are active, a day can get up to 12 runs
-   (more probes to Squadrats). After a few days of reliable external
-   runs, cut the `cron:` in `fetch-map-data.yml` to one fallback run a day
-   and lower `DADOS_VELHOS_H` in `shared.js` from 14 to ~5 (two missed runs)
-   (e.g. `"37 3 * * *"`). Keep one: the heartbeat step only matters for the
-   native schedule.
+4. **Native schedule.** Done on 2026-12-06, after two days of external runs
+   without failures: the `cron:` in `fetch-map-data.yml` is a single fallback
+   run a day (`"37 3 * * *"`) and `DADOS_VELHOS_H` in `shared.js` went from 14
+   to 5 (two failed external runs in a row). Keep the native run: the
+   heartbeat step only matters for the native schedule.
 
 ## Debugging: "the map stopped updating"
 

@@ -3,7 +3,7 @@
 Faz o diff dos snapshots consecutivos de club_regioes.json ainda não
 cobertos (anda só nesses dias no histórico de origin/data). Sem
 classificação nova, o club_regioes.json já traz o breakdown por região.
-Idempotente entre os 6 runs/dia: recomputa o(s) dia(s) do topo e reescreve.
+Idempotente entre as 12 corridas/dia (trigger externo) mais uma de reserva: recomputa o(s) dia(s) do topo e reescreve.
 
 Fallback shallow (mesmo padrão do append_regioes.py): se o git log de
 origin/data não der histórico, compara só o topo vs o snapshot novo.

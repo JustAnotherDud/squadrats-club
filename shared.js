@@ -292,13 +292,14 @@ function _empilharOverlay() {
 }
 if (typeof window !== 'undefined') window.addEventListener('resize', _empilharOverlay);
 
-// Se o snapshot tem mais de DADOS_VELHOS_H horas, o cron pode ter falhado e
+// Se o snapshot tem mais de DADOS_VELHOS_H horas, o trigger pode ter falhado e
 // os números estão a mostrar o dia anterior com ar de frescos.
-// O valor vem da prática: o GitHub salta e atrasa corridas agendadas, e os
-// intervalos reais entre commits na branch `data` chegaram a ~12,5 h (nov 2026).
-// 14 h fica acima disso, por isso o aviso só aparece quando falha uma corrida
-// a mais do que o normal.
-const DADOS_VELHOS_H = 14;
+// O trigger externo (cron-job.org) corre de 2 em 2 h, pontual. 5 h são duas
+// corridas falhadas seguidas (2 h + 2 h + folga para a duração do run), por
+// isso um atraso isolado não acende o aviso, mas duas falhas sim. Antes do
+// trigger externo eram 14 h, porque o cron nativo do GitHub chegava a ~12,5 h
+// entre corridas (nov 2026).
+const DADOS_VELHOS_H = 5;
 function avisoDadosVelhos(iso) {
   const antigo = document.getElementById('aviso-stale');
   if (antigo) { antigo.remove(); _empilharOverlay(); }
