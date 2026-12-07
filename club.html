@@ -650,6 +650,17 @@ document.getElementById('painel-cabeca').onclick = function () {
   window.addEventListener('hashchange', aplicarGanhos);
   const mLugar = location.hash.match(/^#lugar=([a-z0-9-]{2,60})$/i);
   if (mLugar) {
+    const estiloFronteira = { color: '#e6bd63', weight: 2.5, opacity: 0.9, fill: false };
+    // concelho sem actividade: não há regioes/<key>.json, desenha-se o limite
+    // a partir do geojson do site e enquadra-se o mapa nele
+    const semActividade = async e => {
+      if (!/^404 /.test(e.message)) throw e;
+      const geo = await carregarJson(mainUrl('concelhos_pt.geojson'));
+      const ft = geo.features.find(f => 'c-' + slugify(f.properties.NAME_2) === mLugar[1]);
+      if (!ft) throw e;
+      const cam = L.geoJSON(ft, { interactive: false, style: estiloFronteira }).addTo(map);
+      map.fitBounds(cam.getBounds(), { animate: false, padding: [20, 20] });
+    };
     carregarJson(dadosUrl(`regioes/${mLugar[1]}.json`)).then(reg => {
       if (Array.isArray(reg.centro)) {
         // sem animação: é uma chegada por link, o salto instantâneo é mais
@@ -662,10 +673,10 @@ document.getElementById('painel-cabeca').onclick = function () {
         // intercepta cliques.
         L.geoJSON({ type: 'Feature', geometry: reg.fronteira }, {
           interactive: false,
-          style: { color: '#e6bd63', weight: 2.5, opacity: 0.9, fill: false },
+          style: estiloFronteira,
         }).addTo(map);
       }
-    }).catch(e => console.warn('fronteira do lugar:', e.message));
+    }, semActividade).catch(e => console.warn('fronteira do lugar:', e.message));
   }
 
   // detalhe geográfico: opcional, não bloqueia o resto

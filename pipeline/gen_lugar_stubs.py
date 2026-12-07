@@ -5,7 +5,9 @@ data/regioes/<key>.json da branch `data`.
 
 Corre no fetch-map-data.yml a seguir ao append_regioes; commita para o `main`
 só se a lista de lugares tiver mudado (padrão do gen_profile_stubs.py).
-Apaga stubs de lugares que já não têm ficheiro de dados.
+Todos os concelhos de Portugal têm stub, com ou sem actividade; escreve
+também lugares/concelhos.json (lista deles, para o interruptor do índice e
+para a página sem actividade). Apaga os outros stubs sem ficheiro de dados.
 
 Uso: py gen_lugar_stubs.py [pasta_repo] [pasta_dados]
 """
@@ -13,6 +15,8 @@ import argparse
 import glob
 import json
 import os
+
+from regioes import key_de
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO_DIR = os.path.dirname(HERE)
@@ -53,6 +57,12 @@ STUB = cabeca("{nome}", "regiao.css") + """<body>
 """
 
 
+def escrever_stub(destino, key, nome, nivel):
+    with open(os.path.join(destino, key + ".html"), "w", encoding="utf-8", newline="\n") as f:
+        f.write(STUB.format(nome=nome, key=key, nivel=nivel))
+    print(f"stub: lugares/{key}.html")
+
+
 def main(repo_dir, dados_dir):
     destino = os.path.join(repo_dir, "lugares")
     os.makedirs(destino, exist_ok=True)
@@ -63,15 +73,38 @@ def main(repo_dir, dados_dir):
         key = os.path.splitext(os.path.basename(p))[0]  # <key>.json -> <key>
         with open(p, encoding="utf-8") as f:
             d = json.load(f)
-        with open(os.path.join(destino, key + ".html"), "w", encoding="utf-8", newline="\n") as f:
-            f.write(STUB.format(nome=d["regiao"], key=key, nivel=d["nivel"]))
+        escrever_stub(destino, key, d["regiao"], d["nivel"])
         escritos.add(key + ".html")
-        print(f"stub: lugares/{key}.html")
+
+    # Concelhos de Portugal sem actividade: o stub é igual (o regiao.js vê que
+    # não há regioes/<key>.json e pinta a página sem actividade). Nunca se
+    # apagam, ao contrário dos outros lugares.
+    with open(os.path.join(HERE, "refdata", "concelhos_pt.geojson"), encoding="utf-8") as f:
+        feats = json.load(f)["features"]
+    with open(os.path.join(HERE, "refdata", "grid_totals.json"), encoding="utf-8") as f:
+        totais = json.load(f)["by_concelho"]
+    # distritos que têm página (os sem actividade não têm): o pai só liga se existir
+    distritos = {x[:-5] for x in escritos if x.startswith("d-")}
+    lista = []
+    for ft in sorted(feats, key=lambda x: x["properties"]["NAME_2"]):
+        nome, pai = ft["properties"]["NAME_2"], ft["properties"].get("parent")
+        key = key_de("PT", "concelho", nome)
+        if key + ".html" not in escritos:
+            escrever_stub(destino, key, nome, "concelho")
+            escritos.add(key + ".html")
+        pai_key = key_de("PT", "distrito", pai) if pai else None
+        lista.append({"key": key, "regiao": nome, "pai": pai,
+                      "pai_key": pai_key if pai_key in distritos else None,
+                      "total": totais.get(nome, {}).get("z17")})
+    # lista para o índice (interruptor) e para a página sem actividade
+    with open(os.path.join(destino, "concelhos.json"), "w", encoding="utf-8", newline="\n") as f:
+        json.dump(lista, f, ensure_ascii=False, separators=(",", ":"))
+        f.write("\n")
 
     for ficheiro in os.listdir(destino):
         if ficheiro.endswith(".html") and ficheiro not in escritos:
             os.remove(os.path.join(destino, ficheiro))
-            print(f"removido (lugar sem actividade): lugares/{ficheiro}")
+            print(f"removido (lugar sem dados): lugares/{ficheiro}")
 
 
 if __name__ == "__main__":
