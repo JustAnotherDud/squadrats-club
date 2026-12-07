@@ -1939,13 +1939,85 @@
      "n": 27,
      "sha": "46cb780ac8d039b4"
     },
+    "lugares/d-acores.html": {
+     "n": 27,
+     "sha": "d00e6e729584ea3b"
+    },
+    "lugares/d-aveiro.html": {
+     "n": 27,
+     "sha": "22ae16e5dccb332e"
+    },
+    "lugares/d-beja.html": {
+     "n": 27,
+     "sha": "8745e368d450d71b"
+    },
+    "lugares/d-braga.html": {
+     "n": 27,
+     "sha": "14b9585da44ad062"
+    },
+    "lugares/d-braganca.html": {
+     "n": 27,
+     "sha": "40c85a9f18e38f2c"
+    },
+    "lugares/d-castelo-branco.html": {
+     "n": 27,
+     "sha": "96ce876b16cd45dd"
+    },
+    "lugares/d-coimbra.html": {
+     "n": 27,
+     "sha": "aa9f316a3d8d8c67"
+    },
+    "lugares/d-evora.html": {
+     "n": 27,
+     "sha": "888eef22239ec243"
+    },
+    "lugares/d-faro.html": {
+     "n": 27,
+     "sha": "13463986f964b753"
+    },
+    "lugares/d-guarda.html": {
+     "n": 27,
+     "sha": "e7319373afb40554"
+    },
+    "lugares/d-leiria.html": {
+     "n": 27,
+     "sha": "eb838ab6fa24eb52"
+    },
     "lugares/d-lisboa.html": {
      "n": 27,
      "sha": "90c0ef46a1028129"
     },
+    "lugares/d-madeira.html": {
+     "n": 27,
+     "sha": "d064f214f0e76f24"
+    },
+    "lugares/d-portalegre.html": {
+     "n": 27,
+     "sha": "ded881b44a183546"
+    },
+    "lugares/d-porto.html": {
+     "n": 27,
+     "sha": "abc5b8fa863c9256"
+    },
+    "lugares/d-santarem.html": {
+     "n": 27,
+     "sha": "8664305414f19f53"
+    },
     "lugares/d-setubal.html": {
      "n": 27,
      "sha": "7c97c8c6d61bf1ee"
+    },
+    "lugares/d-viana-do-castelo.html": {
+     "n": 27,
+     "sha": "25cd3bc7babdffda"
+    },
+    "lugares/d-vila-real.html": {
+     "n": 27,
+     "sha": "413349c93676816f"
+    },
+    "lugares/d-viseu.html": {
+     "n": 27,
+     "sha": "6e3c7df090b9e1c9"
     },
     "lugares/es-r-sevilla.html": {
      "n": 27,
@@ -3960,13 +4032,85 @@
      "n": 27,
      "sha": "46cb780ac8d039b4"
     },
+    "lugares/d-acores.html": {
+     "n": 27,
+     "sha": "d00e6e729584ea3b"
+    },
+    "lugares/d-aveiro.html": {
+     "n": 27,
+     "sha": "22ae16e5dccb332e"
+    },
+    "lugares/d-beja.html": {
+     "n": 27,
+     "sha": "8745e368d450d71b"
+    },
+    "lugares/d-braga.html": {
+     "n": 27,
+     "sha": "14b9585da44ad062"
+    },
+    "lugares/d-braganca.html": {
+     "n": 27,
+     "sha": "40c85a9f18e38f2c"
+    },
+    "lugares/d-castelo-branco.html": {
+     "n": 27,
+     "sha": "96ce876b16cd45dd"
+    },
+    "lugares/d-coimbra.html": {
+     "n": 27,
+     "sha": "aa9f316a3d8d8c67"
+    },
+    "lugares/d-evora.html": {
+     "n": 27,
+     "sha": "888eef22239ec243"
+    },
+    "lugares/d-faro.html": {
+     "n": 27,
+     "sha": "13463986f964b753"
+    },
+    "lugares/d-guarda.html": {
+     "n": 27,
+     "sha": "e7319373afb40554"
+    },
+    "lugares/d-leiria.html": {
+     "n": 27,
+     "sha": "eb838ab6fa24eb52"
+    },
     "lugares/d-lisboa.html": {
      "n": 27,
      "sha": "90c0ef46a1028129"
     },
+    "lugares/d-madeira.html": {
+     "n": 27,
+     "sha": "d064f214f0e76f24"
+    },
+    "lugares/d-portalegre.html": {
+     "n": 27,
+     "sha": "ded881b44a183546"
+    },
+    "lugares/d-porto.html": {
+     "n": 27,
+     "sha": "abc5b8fa863c9256"
+    },
+    "lugares/d-santarem.html": {
+     "n": 27,
+     "sha": "8664305414f19f53"
+    },
     "lugares/d-setubal.html": {
      "n": 27,
      "sha": "7c97c8c6d61bf1ee"
+    },
+    "lugares/d-viana-do-castelo.html": {
+     "n": 27,
+     "sha": "25cd3bc7babdffda"
+    },
+    "lugares/d-vila-real.html": {
+     "n": 27,
+     "sha": "413349c93676816f"
+    },
+    "lugares/d-viseu.html": {
+     "n": 27,
+     "sha": "6e3c7df090b9e1c9"
     },
     "lugares/es-r-sevilla.html": {
      "n": 27,
@@ -6030,13 +6174,85 @@
      "n": 27,
      "sha": "46cb780ac8d039b4"
     },
+    "lugares/d-acores.html": {
+     "n": 27,
+     "sha": "d00e6e729584ea3b"
+    },
+    "lugares/d-aveiro.html": {
+     "n": 27,
+     "sha": "22ae16e5dccb332e"
+    },
+    "lugares/d-beja.html": {
+     "n": 27,
+     "sha": "8745e368d450d71b"
+    },
+    "lugares/d-braga.html": {
+     "n": 27,
+     "sha": "14b9585da44ad062"
+    },
+    "lugares/d-braganca.html": {
+     "n": 27,
+     "sha": "40c85a9f18e38f2c"
+    },
+    "lugares/d-castelo-branco.html": {
+     "n": 27,
+     "sha": "96ce876b16cd45dd"
+    },
+    "lugares/d-coimbra.html": {
+     "n": 27,
+     "sha": "aa9f316a3d8d8c67"
+    },
+    "lugares/d-evora.html": {
+     "n": 27,
+     "sha": "888eef22239ec243"
+    },
+    "lugares/d-faro.html": {
+     "n": 27,
+     "sha": "13463986f964b753"
+    },
+    "lugares/d-guarda.html": {
+     "n": 27,
+     "sha": "e7319373afb40554"
+    },
+    "lugares/d-leiria.html": {
+     "n": 27,
+     "sha": "eb838ab6fa24eb52"
+    },
     "lugares/d-lisboa.html": {
      "n": 27,
      "sha": "90c0ef46a1028129"
     },
+    "lugares/d-madeira.html": {
+     "n": 27,
+     "sha": "d064f214f0e76f24"
+    },
+    "lugares/d-portalegre.html": {
+     "n": 27,
+     "sha": "ded881b44a183546"
+    },
+    "lugares/d-porto.html": {
+     "n": 27,
+     "sha": "abc5b8fa863c9256"
+    },
+    "lugares/d-santarem.html": {
+     "n": 27,
+     "sha": "8664305414f19f53"
+    },
     "lugares/d-setubal.html": {
      "n": 27,
      "sha": "7c97c8c6d61bf1ee"
+    },
+    "lugares/d-viana-do-castelo.html": {
+     "n": 27,
+     "sha": "25cd3bc7babdffda"
+    },
+    "lugares/d-vila-real.html": {
+     "n": 27,
+     "sha": "413349c93676816f"
+    },
+    "lugares/d-viseu.html": {
+     "n": 27,
+     "sha": "6e3c7df090b9e1c9"
     },
     "lugares/es-r-sevilla.html": {
      "n": 27,
@@ -6061,7 +6277,7 @@
    }
   }
  },
- "pytest": "94 passed",
+ "pytest": "95 passed",
  "site": {
   "analise.html": {
    "erros": [],
@@ -6442,6 +6658,25 @@
     "zoom": 10
    }
   },
+  "club.html#lugar=d-beja": {
+   "erros": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "inicial": {
+    "canvas": 12,
+    "links": {
+     "n": 15,
+     "sha": "bf229884998a3432"
+    },
+    "svg": 0,
+    "texto": "Squadrats Club Mapa Perfis Lugares Histórico Diário + − Mapa do clube Ana Bruno Célia 391 squadratinhos visíveis ▲",
+    "titulo": "Mapa do clube · Squadrats Club"
+   },
+   "limite": {
+    "ouro": 1,
+    "zoom": 8
+   }
+  },
   "diario.html": {
    "area do quadrado": {
     "clique": [
@@ -6581,8 +6816,8 @@
    "inicial": {
     "canvas": 0,
     "links": {
-     "n": 19,
-     "sha": "8d645fb1034059b2"
+     "n": 20,
+     "sha": "8d589ba3e05e5285"
     },
     "svg": 0,
     "texto": {
@@ -6606,6 +6841,24 @@
      "sha": "ec7712d6a89850aa"
     },
     "titulo": "Almada · Squadrats Club"
+   }
+  },
+  "lugares/d-acores.html": {
+   "erros": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "inicial": {
+    "canvas": 0,
+    "links": {
+     "n": 28,
+     "sha": "dbcf0f3799d9e3ea"
+    },
+    "svg": 0,
+    "texto": {
+     "n": 1,
+     "sha": "77e6ae3337f0ce3a"
+    },
+    "titulo": "Açores · Squadrats Club"
    }
   },
   "lugares/d-lisboa.html": {
@@ -6671,6 +6924,46 @@
     },
     "titulo": "Lugares · Squadrats Club"
    }
+  },
+  "lugares/index.html#regiao": {
+   "distritos desligado igual ao inicial": true,
+   "distritos ligado": [
+    "Açores",
+    "Aveiro",
+    "Beja",
+    "Braga",
+    "Bragança",
+    "Castelo Branco",
+    "Coimbra",
+    "Évora",
+    "Faro",
+    "Guarda",
+    "Leiria",
+    "Madeira",
+    "Portalegre",
+    "Porto",
+    "Santarém",
+    "Viana do Castelo",
+    "Vila Real",
+    "Viseu"
+   ],
+   "erros": [],
+   "inicial": {
+    "canvas": 0,
+    "links": {
+     "n": 10,
+     "sha": "7b4cb16b4461951d"
+    },
+    "svg": 0,
+    "texto": {
+     "n": 1,
+     "sha": "989c10f55afb909d"
+    },
+    "titulo": "Lugares · Squadrats Club"
+   },
+   "pesquisa beja": [
+    "Beja – – 178 012 178 012 – "
+   ]
   },
   "lugares/index.html#zona": {
    "erros": [],

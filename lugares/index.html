@@ -202,17 +202,18 @@
   // sem maiúsculas nem acentos, dos dois lados ("alcobaca" acha "Alcobaça")
   const norm = t => String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   let IDX = null;
-  // concelhos de Portugal sem actividade, de lugares/concelhos.json (carrega só
-  // quando faz falta: interruptor ligado ou pesquisa). Linhas já no formato do índice.
+  // distritos e concelhos de Portugal sem actividade, de lugares/lugares-pt.json
+  // (carrega só quando faz falta: interruptor ligado ou pesquisa). Linhas já no
+  // formato do índice, cada uma no seu nível.
   let INATIVOS = [], inativosPedido = null;
   function carregarInativos() {
     if (!inativosPedido) {
-      inativosPedido = carregarJson('concelhos.json').then(lista => {
+      inativosPedido = carregarJson('lugares-pt.json').then(lista => {
         const ativos = new Set((IDX.regioes || []).map(x => x.key));
         INATIVOS = lista.filter(c => !ativos.has(c.key)).map(c => ({
-          key: c.key, cc: 'PT', nivel: 'concelho', regiao: c.regiao, pai: c.pai,
+          key: c.key, cc: 'PT', nivel: c.nivel, regiao: c.regiao, pai: c.pai,
           uniao: 0, total: c.total, n: 0, lider: null, disp: false, inativo: true }));
-      }).catch(e => { console.warn('concelhos.json:', e.message); inativosPedido = null; });
+      }).catch(e => { console.warn('lugares-pt.json:', e.message); inativosPedido = null; });
     }
     return inativosPedido;
   }
@@ -297,7 +298,7 @@
   // com texto na pesquisa o "só disputados" fica suspenso (não conta)
   function filtrar(nivel, q) {
     let rows = (IDX.regioes || []).filter(NIVEL_MATCH[nivel]);
-    if (comInativos(q) && NIVEL_MATCH[nivel]({ nivel: 'concelho' })) rows = rows.concat(INATIVOS);
+    if (comInativos(q)) rows = rows.concat(INATIVOS.filter(NIVEL_MATCH[nivel]));
     if (estado.soDisputados && !q) rows = rows.filter(x => x.n >= 2);
     if (q) rows = rows.filter(x => norm(x.regiao).includes(q));
     return rows;

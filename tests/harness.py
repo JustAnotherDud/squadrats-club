@@ -260,8 +260,10 @@ def casos_site(copia):
     # c-almada = concelho com actividade (era a amostra "c-" antes de haver
     # stubs sem actividade); c-abrantes = concelho sem actividade
     amostra += ["c-almada.html"]
+    # idem para o distrito: d-lisboa com actividade, d-acores o 1.º sem actividade
+    amostra += ["d-lisboa.html"]
     paginas =["index.html", "club.html", "analise.html", "historico.html", "diario.html", "ganhos.html",
-               "lugares/index.html", "lugares/index.html#zona", "club.html#lugar=c-abrantes", "atletas/index.html", "atletas/ana.html", "atletas/celia.html"]
+               "lugares/index.html", "lugares/index.html#zona", "club.html#lugar=c-abrantes", "lugares/index.html#regiao", "club.html#lugar=d-beja", "atletas/index.html", "atletas/ana.html", "atletas/celia.html"]
     paginas += [f"lugares/{n}" for n in amostra]
     # deep-link #ganhos=: o dia todo, só um atleta, um dia sem ganhos, um atleta sem ganhos nesse dia
     paginas += ["club.html#ganhos=2026-09-02", "club.html#ganhos=2026-09-02&atleta=bruno",
@@ -378,8 +380,22 @@ def casos_site(copia):
                     "linhas": [t.inner_text().replace("\n", " ").replace("\t", " ")
                                for t in page.locator("#lista tbody tr").all()],
                 }
-            if pag == "club.html#lugar=c-abrantes":
-                # concelho sem actividade: o limite entra a ouro e o mapa enquadra-o
+            if pag == "lugares/index.html#regiao":
+                # nível Região: ligado entram os distritos sem actividade (e só eles);
+                # desligado volta igual; a pesquisa acha-os sempre
+                antes = page.inner_html("#lista")
+                page.click("#idx-inativos")
+                page.wait_for_timeout(500)
+                r["distritos ligado"] = [t.inner_text().split("\t")[0] for t in page.locator("tr.inativo").all()]
+                page.click("#idx-inativos")
+                page.wait_for_timeout(200)
+                r["distritos desligado igual ao inicial"] = page.inner_html("#lista") == antes
+                page.fill("#idx-q", "beja")
+                page.wait_for_timeout(300)
+                r["pesquisa beja"] = [t.inner_text().replace("\n", " ").replace("\t", " ")
+                                      for t in page.locator("#lista tbody tr").all()]
+            if pag in ("club.html#lugar=c-abrantes", "club.html#lugar=d-beja"):
+                # sem actividade: o limite entra a ouro e o mapa enquadra-o
                 r["limite"] = page.evaluate("""() => ({
                     ouro: [...document.querySelectorAll('#map .leaflet-overlay-pane path')]
                         .filter(p => p.getAttribute('stroke') === '#e6bd63').length,
