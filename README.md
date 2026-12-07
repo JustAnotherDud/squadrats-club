@@ -68,8 +68,7 @@ Static files (border geojsons, `adjacency.json`, `membros_cores.json`) live in
 - `diario.html`: squadratinhos gained per day, by athlete and municipality,
   from `data/daily_gains.json` and `data/gains_regioes.json`; the date and the
   athlete name of each row open the club map with that day's gains
-  (`#ganhos=`, see `club.html`) (`ganhos.html`
-  only redirects there; `data/ganhos.json` is still generated, no page reads it).
+  (`#ganhos=`, see `club.html`) (`ganhos.html` only redirects there).
 - `analise.html`: the map owner's detailed personal map (first athlete in
   `ATHLETES_JSON`). Left out of the navigation on purpose.
 - Shared code: `shared.js` (vocabulary, XYZ grid, data URLs, formatting,
@@ -98,11 +97,10 @@ scanned once:
    (`club_regioes.json`).
 5. `append_events.py`: new events from the day-by-day history of
    `club_regioes.json` on `origin/data` (`events.json`, logic in `eventos.py`).
-6. `append_ganhos.py`: gain windows between consecutive runs (`ganhos.json`).
-7. `append_regioes.py`: one file per place plus the index (`regioes/`,
+6. `append_regioes.py`: one file per place plus the index (`regioes/`,
    `regioes_index.json`, logic in `regioes.py`).
-8. `append_gains_regioes.py`: daily gains per region (`gains_regioes.json`).
-9. `append_ganhos_tiles.py`: the squadratinhos each athlete gained each day
+7. `append_gains_regioes.py`: daily gains per region (`gains_regioes.json`).
+8. `append_ganhos_tiles.py`: the squadratinhos each athlete gained each day
    (`ganhos_tiles/<YYYY-MM-DD>.json`, `{"data", "zoom": 17, "atletas": {name:
    [[x, y], ...]}}`, one file per day with gains). A gain is a square whose
    bit for the athlete is on in the last `club.json` snapshot of the UTC day

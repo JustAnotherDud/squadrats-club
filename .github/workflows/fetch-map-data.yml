@@ -21,7 +21,7 @@ concurrency:
 
 env:
   # ficheiros que o pipeline regenera; o resto de data/ é estático e vive no main
-  FILES: "data/tile_info_squadrats.json data/tile_info_squadratinhos.json data/stats.json data/squadrats.json data/trophies.json data/suggestions.json data/club.json data/club_regioes.json data/daily_gains.json data/gains_regioes.json data/regioes_index.json data/scan_cache.json data/events.json data/ganhos.json"
+  FILES: "data/tile_info_squadrats.json data/tile_info_squadratinhos.json data/stats.json data/squadrats.json data/trophies.json data/suggestions.json data/club.json data/club_regioes.json data/daily_gains.json data/gains_regioes.json data/regioes_index.json data/scan_cache.json data/events.json"
   # um JSON por atleta (build_profiles.py) e por lugar (append_regioes.py)
   PROFILES_DIR: "data/atletas"
   REGIOES_DIR: "data/regioes"
@@ -50,7 +50,7 @@ jobs:
           git config user.name "squadrats-bot"
           git config user.email "actions@users.noreply.github.com"
           # parte do último estado publicado (cache de cobertura, base dos
-          # ganhos). Histórico completo: o append_ganhos recalcula tudo desde o início
+          # ganhos). Histórico completo: os passos append_* leem o histórico de origin/data
           git fetch origin data
           git checkout origin/data -- $FILES "$PROFILES_DIR" "$REGIOES_DIR"
           # a pasta só existe na branch depois da 1.ª corrida com o passo novo

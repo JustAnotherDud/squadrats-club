@@ -15,7 +15,6 @@ import pytest
 
 import eventos
 import gains_regioes
-from ganhos import deltas_squadratinhos
 
 
 def _git(repo, *args):
@@ -76,8 +75,7 @@ def _correcoes(shas):
 def test_sem_correcoes_os_snapshots_ficam_como_publicados(repo):
     r, _ = repo
     snaps, _ = eventos.snapshots_commits(str(r), "data", "data/squadrats.json", correcoes={})
-    janelas = deltas_squadratinhos(snaps)
-    assert [(j["atleta"], j["ganho"]) for j in janelas] == [("Xeira", 146), ("Carolina", 2)]
+    assert [d["atletas"]["Xeira"]["squadratinhos"] for _, d in snaps] == [6052, 6198, 6198, 6055]
 
 
 def test_correcao_substitui_so_o_atleta_indicado(repo):
@@ -87,9 +85,6 @@ def test_correcao_substitui_so_o_atleta_indicado(repo):
     assert [d["atletas"]["Xeira"]["squadratinhos"] for _, d in snaps] == [6052, 6055, 6055, 6055]
     # a Carolina dos snapshots corrigidos é a publicada, não a do snapshot correcto
     assert [d["atletas"]["Carolina"]["squadratinhos"] for _, d in snaps] == [1079, 1081, 1081, 1081]
-    janelas = deltas_squadratinhos(snaps)
-    assert [(j["atleta"], j["inicio"].isoformat(), j["ganho"]) for j in janelas] == [
-        ("Xeira", "2026-09-25T06:07:24+00:00", 3), ("Carolina", "2026-09-25T06:07:24+00:00", 2)]
 
 
 def test_correcao_vale_para_qualquer_ficheiro_do_historico(repo):

@@ -164,10 +164,6 @@
      "dias": [],
      "gerado": "2026-09-01T10:07:00Z"
     },
-    "data/ganhos.json": {
-     "gerado": "2026-09-01T10:07:00Z",
-     "janelas": []
-    },
     "data/regioes/c-almada.json": {
      "avo_key": "pais-pt",
      "avo_nome": "Portugal",
@@ -2241,17 +2237,6 @@
       }
      ],
      "gerado": "2026-09-02T13:07:00Z"
-    },
-    "data/ganhos.json": {
-     "gerado": "2026-09-02T13:07:00Z",
-     "janelas": [
-      {
-       "atleta": "Bruno",
-       "fim": "2026-09-02T13:07:00Z",
-       "ganho": 49,
-       "inicio": "2026-09-01T10:07:00Z"
-      }
-     ]
     },
     "data/ganhos_tiles/2026-09-02.json": {
      "atletas": {
@@ -4348,13 +4333,6 @@
      },
      "gerado": "2026-09-03T15:07:00Z"
     },
-    "data/ganhos.json": {
-     "gerado": "2026-09-03T15:07:00Z",
-     "janelas": {
-      "n": 3,
-      "sha": "bbc3fee37f49506a"
-     }
-    },
     "data/ganhos_tiles/2026-09-02.json": {
      "atletas": {
       "n": 1,
@@ -6277,7 +6255,7 @@
    }
   }
  },
- "pytest": "95 passed",
+ "pytest": "91 passed",
  "site": {
   "analise.html": {
    "erros": [],

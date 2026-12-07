@@ -11,7 +11,6 @@ import time
 
 import append_events
 import append_gains_regioes
-import append_ganhos
 import append_ganhos_tiles
 import append_regioes
 import build_analise
@@ -37,9 +36,6 @@ def main(out_dir):
         # compara o club_regioes.json anterior (origin/data) com o novo e faz
         # append dos eventos novos a events.json, idempotente entre runs do dia
         ("eventos do club", lambda: append_events.main(out_dir)),
-        # janelas de ganho de squadratinhos entre corridas consecutivas do
-        # pipeline (data/ganhos.json), recompute total a cada corrida
-        ("ganhos (janelas)", lambda: append_ganhos.main(out_dir)),
         # páginas por região: reescreve ranking/totais/união/vizinhos de cada
         # região activa a partir do snapshot novo (data/regioes/<key>.json)
         ("regiões (páginas)", lambda: append_regioes.main(out_dir)),
