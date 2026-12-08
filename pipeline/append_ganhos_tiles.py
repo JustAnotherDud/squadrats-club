@@ -29,6 +29,7 @@ import subprocess
 from datetime import datetime
 
 import eventos
+import retroativos
 from util import load_json, dia_do_clube
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -91,11 +92,13 @@ def main(out_dir):
     existentes = {m.group(1) for f in (os.listdir(pasta) if os.path.isdir(pasta) else [])
                   if (m := _FICHEIRO.fullmatch(f))}
     ultimo = max(existentes, default=DESDE)
+    grupos = retroativos.carregar()
 
     try:
         # com o último snapshot antes de `ultimo`: o dia `ultimo` (que pode ser
-        # hoje) recalcula-se todo. As correcções por omissão aplicam-se.
-        snaps, saltados = eventos.snapshots_por_dia(REPO, "origin/data", desde=ultimo,
+        # hoje) recalcula-se todo. As correcções por omissão aplicam-se. A
+        # janela vai até ao dia real mais antigo dos retroativos.
+        snaps, saltados = eventos.snapshots_por_dia(REPO, "origin/data", desde=retroativos.desde(ultimo, grupos),
                                                     com_anterior=True, path="data/club.json")
     except Exception as e:
         print(f"append_ganhos_tiles: histórico de origin/data indisponível ({e})")
@@ -124,10 +127,17 @@ def main(out_dir):
             except json.JSONDecodeError:
                 pass
 
-    contagens = {}
+    por_dia = {}
     for prev, d in zip(dias, dias[1:]):
-        g = ganhos_entre(snaps[prev], snaps[d])
-        data = hoje if d == "_prev" else d
+        por_dia[hoje if d == "_prev" else d] = ganhos_entre(snaps[prev], snaps[d])
+    # atividades carregadas com data passada: o ganho passa do dia detetado ao real
+    pend = retroativos.mover_tiles(por_dia, grupos)
+    if pend:
+        print(f"append_ganhos_tiles: retroativos por mover (dia detetado sem o ganho): {pend}")
+    por_dia = retroativos.so_dias_em_causa(por_dia, ultimo, grupos)
+
+    contagens = {}
+    for data, g in sorted(por_dia.items()):
         contagens[data] = {n: len(v) for n, v in g.items()}
         if g:
             _escrever(pasta, data, zoom, g)

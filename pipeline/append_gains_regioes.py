@@ -15,6 +15,7 @@ from datetime import datetime, timezone
 
 import eventos
 import gains_regioes
+import retroativos
 from util import iso_utc, load_json, dia_do_clube
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -31,11 +32,13 @@ def main(out_dir):
     existente = gains_regioes.carregar(out_dir)
     por_data = {x["data"]: x for x in existente["dias"]}
     ultimo = max(por_data, default=gains_regioes.DESDE)
+    grupos = retroativos.carregar()
 
     try:
         # com o último snapshot antes de `ultimo`: o dia `ultimo` (que pode ser
-        # hoje) recalcula-se todo, não só com a primeira corrida que teve ganhos
-        snaps, saltados = eventos.snapshots_por_dia(REPO, "origin/data", desde=ultimo,
+        # hoje) recalcula-se todo, não só com a primeira corrida que teve ganhos.
+        # A janela vai até ao dia real mais antigo dos retroativos.
+        snaps, saltados = eventos.snapshots_por_dia(REPO, "origin/data", desde=retroativos.desde(ultimo, grupos),
                                                     com_anterior=True)
     except Exception as e:
         print(f"append_gains_regioes: histórico de origin/data indisponível ({e})")
@@ -67,20 +70,27 @@ def main(out_dir):
             except json.JSONDecodeError:
                 pass
 
+    diffs, shallow_keys = {}, set()
+    for prev, d in zip(dias, dias[1:]):
+        data_key = hoje if d == "_prev" else d
+        diffs[data_key] = gains_regioes.diff_snapshots(snaps[prev], snaps[d])
+        if d == "_prev":
+            shallow_keys.add(data_key)
+    # atividades carregadas com data passada: o ganho passa do dia detetado ao real
+    pend = retroativos.mover_regioes(diffs, grupos)
+    if pend:
+        print(f"append_gains_regioes: retroativos por mover (dia detetado sem o ganho): {pend}")
+    diffs = retroativos.so_dias_em_causa(diffs, ultimo, grupos)
+
     novos = 0
-    prev = None
-    for d in dias:
-        if prev is not None:
-            g = gains_regioes.diff_snapshots(snaps[prev], snaps[d])
-            data_key = hoje if d == "_prev" else d
-            if g:
-                por_data[data_key] = {"data": data_key, "atletas": g}
-                novos += 1
-            elif data_key != hoje or d != "_prev":
-                # dia passado que deixou de ter ganho (re-scan): remove.
-                # No fallback shallow não se apaga nada.
-                por_data.pop(data_key, None)
-        prev = d
+    for data_key, g in sorted(diffs.items()):
+        if g:
+            por_data[data_key] = {"data": data_key, "atletas": g}
+            novos += 1
+        elif data_key not in shallow_keys:
+            # dia passado que deixou de ter ganho (re-scan): remove.
+            # No fallback shallow não se apaga nada.
+            por_data.pop(data_key, None)
 
     gerado = iso_utc(datetime.now(timezone.utc))
     dias_final = [por_data[k] for k in sorted(por_data)]

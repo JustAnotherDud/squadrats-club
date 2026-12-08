@@ -20,6 +20,7 @@ inteiro apareceria como um pico só por ter sido acrescentado ao ATHLETES.
 import json
 import os
 from datetime import datetime, timezone
+import retroativos
 from util import iso_utc, dia_do_clube
 
 CAMPOS = ["squadrats", "squadratinhos", "yard", "yardinho",
@@ -83,6 +84,9 @@ def actualizar(data_dir, atletas_agora, hoje_iso=None):
         if not dias[hoje_iso]:
             dias.pop(hoje_iso)
         actual["dias"] = [{"data": d, "atletas": dias[d]} for d in sorted(dias)]
+
+    # atividades carregadas com data passada: uma vez só, ver retroativos.py
+    retroativos.aplicar_daily(actual, retroativos.carregar())
 
     actual["ultimo_total"] = atletas_agora
     actual["gerado"] = iso_utc(datetime.now(timezone.utc))
