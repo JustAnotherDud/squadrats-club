@@ -1,0 +1,45 @@
+{
+  "motivo": "atividades carregadas com data passada: o scan só as viu em 2026-12-08, a data real é a do grupo",
+  "grupos": [
+    {
+      "id": "ze-2026-10-09",
+      "atleta": "Zé",
+      "data": "2026-10-09",
+      "detetado": "2026-12-08",
+      "z17": [[62587, 49716]],
+      "z14": [[7823, 6214]],
+      "concelho": {"Sertã": 1},
+      "distrito": {"Castelo Branco": 1}
+    },
+    {
+      "id": "ze-2026-11-06",
+      "atleta": "Zé",
+      "data": "2026-11-06",
+      "detetado": "2026-12-08",
+      "z17": [[62393, 49068], [62409, 49031], [62410, 49031]],
+      "z14": [[7801, 6128]],
+      "concelho": {"Porto": 1, "Maia": 2},
+      "distrito": {"Porto": 3}
+    },
+    {
+      "id": "ze-2026-11-07",
+      "atleta": "Zé",
+      "data": "2026-11-07",
+      "detetado": "2026-12-08",
+      "z17": [[62402, 49029], [62402, 49030]],
+      "z14": [[7800, 6128]],
+      "concelho": {"Maia": 2},
+      "distrito": {"Porto": 2}
+    },
+    {
+      "id": "ze-2026-11-10",
+      "atleta": "Zé",
+      "data": "2026-11-10",
+      "detetado": "2026-12-08",
+      "z17": [[62401, 49046]],
+      "z14": [],
+      "concelho": {"Matosinhos": 1},
+      "distrito": {"Porto": 1}
+    }
+  ]
+}
