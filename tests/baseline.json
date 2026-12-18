@@ -21,8 +21,8 @@
      "sha": "bf4d37eda6b2fa32"
     },
     "atletas/index.html": {
-     "n": 34,
-     "sha": "b56dec4d956c204d"
+     "n": 36,
+     "sha": "e8e1eab4b2688311"
     },
     "data/atletas/ana.json": {
      "atualizado": "2026-09-01T10:07:00Z",
@@ -149,6 +149,7 @@
     "data/daily_gains.json": {
      "dias": [],
      "gerado": "2026-09-01T10:07:00Z",
+     "retroativos": [],
      "ultimo_total": {
       "n": 3,
       "sha": "1d6e2f4fa2969b9b"
@@ -2052,8 +2053,8 @@
      "sha": "bf4d37eda6b2fa32"
     },
     "atletas/index.html": {
-     "n": 34,
-     "sha": "b56dec4d956c204d"
+     "n": 36,
+     "sha": "e8e1eab4b2688311"
     },
     "data/atletas/ana.json": {
      "atualizado": "2026-09-02T13:07:00Z",
@@ -2205,6 +2206,7 @@
       }
      ],
      "gerado": "2026-09-02T13:07:00Z",
+     "retroativos": [],
      "ultimo_total": {
       "n": 3,
       "sha": "8d1243a606a10eda"
@@ -4136,8 +4138,8 @@
      "sha": "bf4d37eda6b2fa32"
     },
     "atletas/index.html": {
-     "n": 34,
-     "sha": "b56dec4d956c204d"
+     "n": 36,
+     "sha": "e8e1eab4b2688311"
     },
     "data/atletas/ana.json": {
      "atualizado": "2026-09-03T15:07:00Z",
@@ -4312,6 +4314,7 @@
       "sha": "026ecb1795192965"
      },
      "gerado": "2026-09-03T15:07:00Z",
+     "retroativos": [],
      "ultimo_total": {
       "n": 3,
       "sha": "02bd9b995f709b6c"
@@ -6255,7 +6258,7 @@
    }
   }
  },
- "pytest": "91 passed",
+ "pytest": "112 passed",
  "site": {
   "analise.html": {
    "erros": [],
@@ -6325,15 +6328,15 @@
      "../lugares/",
      "../historico.html",
      "../diario.html",
-     "ana.html",
      "bruno.html",
      "celia.html",
+     "ana.html",
      "../club.html"
     ],
     "svg": 0,
     "texto": {
      "n": 1,
-     "sha": "5adf57569c522fd9"
+     "sha": "cea0423630bfadd8"
     },
     "titulo": "Perfis · Squadrats Club"
    }

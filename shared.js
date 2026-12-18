@@ -165,6 +165,66 @@ function ganhoDetalhe(reg, total, curto) {
   return h;
 }
 
+// --- resumo por atleta (índice dos perfis) ---
+// Trabalha sobre data/atletas/<slug>.json (ganhos_diarios já com as regiões,
+// as mesmas linhas que o perfil mostra e que vêm de daily_gains.json +
+// gains_regioes.json, correcções incluídas). Funções puras: `hoje` é um
+// "AAAA-MM-DD" (hojeLisboa()) para se poderem testar com datas fixas.
+
+// "AAAA-MM-DD" do dia de calendário em Europe/Lisbon.
+function hojeLisboa(agora) {
+  return new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Europe/Lisbon', year: 'numeric', month: '2-digit', day: '2-digit',
+  }).format(agora || new Date());
+}
+
+// dias de calendário de `a` até `b` (b - a), ambos "AAAA-MM-DD"
+function diasEntre(a, b) {
+  return Math.round((Date.parse(b + 'T00:00:00Z') - Date.parse(a + 'T00:00:00Z')) / 864e5);
+}
+
+// Onde caiu um dia de ganho: o sítio com mais squadratinhos nesse dia
+// (concelhos de PT e países estrangeiros, os mesmos que o Diário mostra) e
+// quantos outros sítios tocou. null se o dia não tem regiões.
+function localDoGanho(reg) {
+  const sitios = [];
+  Object.entries((reg && reg.concelho) || {}).forEach(([nome, n]) => sitios.push([nome, n]));
+  Object.entries((reg && reg.pais) || {}).forEach(([cc, n]) => sitios.push([PAIS_NOME[cc] || cc, n]));
+  if (!sitios.length) return null;
+  sitios.sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'pt'));
+  return { nome: sitios[0][0], outros: sitios.length - 1 };
+}
+
+// {total, g7, ultimo: {data, local} | null}. g7 = soma dos dias com ganho
+// (> 0) nos 7 dias de calendário até `hoje` inclusive; um dia líquido <= 0 (re-scan) não é ganho.
+function resumoAtleta(dados, hoje) {
+  const dias = (dados.ganhos_diarios || []).filter(d => (d.squadratinhos || 0) > 0);
+  const g7 = dias.filter(d => d.data <= hoje && diasEntre(d.data, hoje) < 7)
+    .reduce((s, d) => s + d.squadratinhos, 0);
+  const ult = dias.reduce((m, d) => (!m || d.data > m.data ? d : m), null);
+  return {
+    nome: dados.nome, slug: dados.slug,
+    total: (dados.totais || {}).squadratinhos || 0,
+    g7,
+    ultimo: ult ? { data: ult.data, local: localDoGanho(ult.regioes) } : null,
+  };
+}
+
+// "Último ganho há 3 dias em Rio Maior +2" (texto simples)
+function fraseUltimoGanho(ultimo, hoje) {
+  if (!ultimo) return 'Sem ganhos registados';
+  const n = Math.max(0, diasEntre(ultimo.data, hoje));
+  const quando = n === 0 ? 'hoje' : n === 1 ? 'ontem' : `há ${n} dias`;
+  const l = ultimo.local;
+  return `Último ganho ${quando}` + (l ? ` em ${l.nome}` + (l.outros ? ` +${l.outros}` : '') : '');
+}
+
+// mais ganhos nos últimos 7 dias primeiro; empate: maior total; depois o nome
+function ordenarResumos(resumos) {
+  return [...resumos].sort((a, b) => b.g7 - a.g7 || b.total - a.total
+    || String(a.nome).localeCompare(String(b.nome), 'pt'));
+}
+
 // tira de quota: `frac` (0..1) -> N células na cor `corHex`, comparáveis em
 // comprimento dentro do mesmo grupo. NÃO é magnitude (o número mono leva
 // isso). `n` = máximo de células.

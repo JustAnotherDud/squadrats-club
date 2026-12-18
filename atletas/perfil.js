@@ -4,7 +4,7 @@
 // já juntou e pivotou os dados; aqui é só render.
 //
 // Duas entradas: #perfil[data-slug] (um atleta) e #perfil-indice (a lista,
-// que só precisa das cores).
+// com o resumo de cada atleta).
 
 (function () {
   'use strict';
@@ -41,11 +41,40 @@
   const flag = cc => BANDEIRA[cc] || '';
 
   // ---------- índice ----------
+  // Um cartão por atleta com o resumo dos squadratinhos (total, ganhos nos
+  // últimos 7 dias, último ganho), por ordem de ganhos recentes. Lê os mesmos
+  // data/atletas/<slug>.json do perfil, por isso os números batem; a lógica
+  // pura (resumoAtleta, ordenarResumos, fraseUltimoGanho) está no shared.js.
   async function renderIndice() {
     await carregarCores(mainUrl('membros_cores.json'), NC);  // funde membros_cores.json em CORES
-    INDICE.querySelectorAll('.perfil-cor').forEach(el => {
-      el.style.background = cor(el.dataset.nome);
+    const lista = INDICE.querySelector('.perfil-lista');
+    const itens = [...lista.querySelectorAll('li')].map(li => {
+      const a = li.querySelector('a');
+      return { li, a, slug: a.dataset.slug, nome: a.querySelector('.perfil-cor').dataset.nome };
     });
+    itens.forEach(it => { it.a.querySelector('.perfil-cor').style.background = cor(it.nome); });
+
+    const hoje = hojeLisboa();
+    const lidos = await Promise.all(itens.map(async it => {
+      try {
+        return resumoAtleta(await carregarJson(dadosUrl('atletas/' + encodeURIComponent(it.slug) + '.json')), hoje);
+      } catch (e) { return null; }  // sem dados deste atleta: fica o cartão simples, no fim
+    }));
+    const porSlug = new Map();
+    lidos.forEach(r => { if (r) porSlug.set(r.slug, r); });
+
+    ordenarResumos([...porSlug.values()]).forEach(r => {
+      const it = itens.find(x => x.slug === r.slug);
+      const sete = r.g7 > 0 ? `+${nfmt(r.g7)} 7d` : '+0 7d';
+      it.a.innerHTML = `<span class="perfil-cor" style="background:${cor(it.nome)}"></span>
+        <span class="perfil-id"><span class="perfil-nome">${esc(it.nome)}</span>
+          <span class="perfil-ultimo">${esc(fraseUltimoGanho(r.ultimo, hoje))}</span></span>
+        <span class="perfil-nums"><b class="perfil-total">${nfmt(r.total)}</b>
+          <span class="perfil-7d${r.g7 > 0 ? '' : ' zero'}">${sete}</span></span>`;
+      lista.appendChild(it.li);
+    });
+    // atletas sem dados (fetch falhou) vão para o fim
+    itens.filter(it => !porSlug.has(it.slug)).forEach(it => lista.appendChild(it.li));
   }
 
   // ---------- perfil ----------
