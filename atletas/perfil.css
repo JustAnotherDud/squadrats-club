@@ -150,9 +150,23 @@
   text-decoration: none;
 }
 .perfil-lista a:hover { border-color: var(--marca); }
-.perfil-lista .perfil-cor { width: 12px; height: 12px; border-radius: 2px; }
+.perfil-lista .perfil-cor { width: 12px; height: 12px; border-radius: 2px; flex: none; }
+/* resumo: nome + último ganho à esquerda (encolhe e quebra), total + 7d à direita (não encolhe) */
+.perfil-id { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.perfil-nome { overflow-wrap: anywhere; }
+.perfil-ultimo {
+  font-family: var(--f-txt); font-weight: 400; font-size: 12px; line-height: 1.4;
+  color: var(--tinta-3);
+}
+.perfil-nums { flex: none; display: flex; align-items: baseline; gap: 8px; font-family: var(--f-mono); }
+.perfil-total { font-size: 22px; font-weight: 500; line-height: 1; font-variant-numeric: tabular-nums; }
+.perfil-7d { font-size: 12px; font-weight: 400; color: var(--ganho); white-space: nowrap; }
+.perfil-7d.zero { color: var(--tinta-3); }
 
 @media (max-width: 480px) {
+  .perfil-lista a { padding: 12px; gap: 9px; }
+  .perfil-nums { flex-direction: column; align-items: flex-end; gap: 4px; }
+  .perfil-total { font-size: 20px; }
   .perfil-num .v { font-size: 18px; }
   .perfil-grid { grid-template-columns: 1fr 1fr; }
   .perfil-num.grande { grid-column: 1 / -1; }
