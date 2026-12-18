@@ -210,13 +210,13 @@ function resumoAtleta(dados, hoje) {
   };
 }
 
-// "Último ganho há 3 dias em Rio Maior +2" (texto simples)
+// "há 3 dias · Rio Maior +2" (texto simples)
 function fraseUltimoGanho(ultimo, hoje) {
-  if (!ultimo) return 'Sem ganhos registados';
+  if (!ultimo) return 'sem ganhos';
   const n = Math.max(0, diasEntre(ultimo.data, hoje));
   const quando = n === 0 ? 'hoje' : n === 1 ? 'ontem' : `há ${n} dias`;
   const l = ultimo.local;
-  return `Último ganho ${quando}` + (l ? ` em ${l.nome}` + (l.outros ? ` +${l.outros}` : '') : '');
+  return quando + (l ? ` · ${l.nome}` + (l.outros ? ` +${l.outros}` : '') : '');
 }
 
 // mais ganhos nos últimos 7 dias primeiro; empate: maior total; depois o nome
