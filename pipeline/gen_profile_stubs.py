@@ -37,7 +37,7 @@ INDICE = cabeca("Perfis", "perfil.css") + """<body>
   </ul>
   <p class="perfil-nota">Um perfil por atleta, com contagens, ganhos diários,
   sobreposição de squadratinhos e posição por região. Cada cartão mostra o total de
-  squadratinhos, os ganhos dos últimos 7 dias (hoje incluído) e o último ganho; a lista
+  squadratinhos, os ganhos dos últimos 7 dias (hoje incluído) e, por baixo do nome, quando e onde foi o último ganho; a lista
   está ordenada por esses ganhos, e o total desempata. Dados actualizados várias vezes por dia
   pelo mesmo processo que gera o <a href="../club.html">mapa do clube</a>.</p>
 </main>

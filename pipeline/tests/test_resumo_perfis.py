@@ -50,17 +50,17 @@ def _frase(dias, hoje=HOJE):
 # --- texto do último ganho ---
 
 def test_hoje_e_ontem():
-    assert _frase([("2026-12-18", 3, {"concelho": {"Rio Maior": 3}})]) == "Último ganho hoje em Rio Maior"
-    assert _frase([("2026-12-17", 3, {"concelho": {"Rio Maior": 3}})]) == "Último ganho ontem em Rio Maior"
+    assert _frase([("2026-12-18", 3, {"concelho": {"Rio Maior": 3}})]) == "hoje · Rio Maior"
+    assert _frase([("2026-12-17", 3, {"concelho": {"Rio Maior": 3}})]) == "ontem · Rio Maior"
 
 
 def test_ha_n_dias_um_concelho():
-    assert _frase([("2026-12-15", 5, {"concelho": {"Rio Maior": 5}})]) == "Último ganho há 3 dias em Rio Maior"
+    assert _frase([("2026-12-15", 5, {"concelho": {"Rio Maior": 5}})]) == "há 3 dias · Rio Maior"
 
 
 def test_varios_concelhos_o_maior_e_os_outros():
     reg = {"concelho": {"Lisboa": 3, "Rio Maior": 9, "Almeirim": 3}}
-    assert _frase([("2026-12-15", 15, reg)]) == "Último ganho há 3 dias em Rio Maior +2"
+    assert _frase([("2026-12-15", 15, reg)]) == "há 3 dias · Rio Maior +2"
 
 
 def test_ultimo_ganho_e_o_dia_mais_recente_com_ganho():
@@ -68,23 +68,23 @@ def test_ultimo_ganho_e_o_dia_mais_recente_com_ganho():
             ("2026-12-16", 2, {"concelho": {"Lisboa": 2}}),
             ("2026-12-17", -4, None),   # re-scan: líquido negativo não é ganho
             ("2026-12-18", 0, None)]
-    assert _frase(dias) == "Último ganho há 2 dias em Lisboa"
+    assert _frase(dias) == "há 2 dias · Lisboa"
 
 
 def test_estrangeiro_usa_nome_do_pais_e_conta_como_outro_sitio():
-    assert _frase([("2026-12-17", 64, {"pais": {"ES": 64}})]) == "Último ganho ontem em Espanha"
+    assert _frase([("2026-12-17", 64, {"pais": {"ES": 64}})]) == "ontem · Espanha"
     # concelho PT + país: ganha o que teve mais squadratinhos
     reg = {"concelho": {"Lisboa": 1}, "pais": {"ES": 64}}
-    assert _frase([("2026-12-17", 65, reg)]) == "Último ganho ontem em Espanha +1"
+    assert _frase([("2026-12-17", 65, reg)]) == "ontem · Espanha +1"
 
 
 def test_sem_regioes_ou_sem_ganhos():
-    assert _frase([("2026-12-17", 4, None)]) == "Último ganho ontem"
-    assert _frase([]) == "Sem ganhos registados"
+    assert _frase([("2026-12-17", 4, None)]) == "ontem"
+    assert _frase([]) == "sem ganhos"
 
 
 def test_data_no_futuro_conta_como_hoje():
-    assert _frase([("2026-12-19", 1, {"concelho": {"Tomar": 1}})]) == "Último ganho hoje em Tomar"
+    assert _frase([("2026-12-19", 1, {"concelho": {"Tomar": 1}})]) == "hoje · Tomar"
 
 
 # --- janela de 7 dias ---
