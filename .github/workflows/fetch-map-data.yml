@@ -27,6 +27,9 @@ env:
   REGIOES_DIR: "data/regioes"
   # um JSON por dia com ganhos (append_ganhos_tiles.py)
   GANHOS_DIR: "data/ganhos_tiles"
+  # os ganhos todos num só ficheiro (build_timelapse.py). Fora de FILES: pode
+  # ainda não existir na branch
+  TIMELAPSE: "data/timelapse.json"
 
 jobs:
   fetch:
@@ -58,6 +61,9 @@ jobs:
           if git cat-file -e "origin/data:$GANHOS_DIR" 2>/dev/null; then
             git checkout origin/data -- "$GANHOS_DIR"
           fi
+          if git cat-file -e "origin/data:$TIMELAPSE" 2>/dev/null; then
+            git checkout origin/data -- "$TIMELAPSE"
+          fi
 
       # um passo só: os consumidores partilham o varrimento de cada atleta
       - name: Varrer e gerar tudo (mapa detalhado + totais do clube + club)
@@ -73,7 +79,8 @@ jobs:
           # estão no índice: sem isto o git diff não os via. `-f`: a pasta está
           # no .gitignore do main, e sem `-f` o `add` falha e o passo aborta.
           if [ -d "$GANHOS_DIR" ]; then git add -f -N -- "$GANHOS_DIR"; fi
-          if git diff --quiet -- $FILES "$PROFILES_DIR" "$REGIOES_DIR" "$GANHOS_DIR"; then
+          if [ -f "$TIMELAPSE" ]; then git add -f -N -- "$TIMELAPSE"; fi
+          if git diff --quiet -- $FILES "$PROFILES_DIR" "$REGIOES_DIR" "$GANHOS_DIR" "$TIMELAPSE"; then
             echo "sem alterações reais, nada a publicar."
             exit 0
           fi
@@ -94,8 +101,11 @@ jobs:
             fi
           done
 
+          if [ -f "$TIMELAPSE" ]; then cp "$TIMELAPSE" "/tmp/data-branch/$TIMELAPSE"; fi
+
           cd /tmp/data-branch
           git add $FILES
+          if [ -f "$TIMELAPSE" ]; then git add -- "$TIMELAPSE"; fi
           # `git add` falha num caminho que não existe nem está seguido (a pasta
           # dos ganhos antes de haver o 1.º dia com ganhos)
           for D in "$PROFILES_DIR" "$REGIOES_DIR" "$GANHOS_DIR"; do

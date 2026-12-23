@@ -25,6 +25,7 @@
 
   #topbar { position:absolute; top:calc(46px + var(--aviso-h, 0px)); left:0; right:0; z-index:1000; padding:9px 12px; display:flex; flex-direction:column; gap:7px; pointer-events:none; }
   #topbar h1 { font-size:15px; margin:0; font-weight:700; font-family:var(--f-tit); text-shadow:0 1px 4px rgba(0,0,0,.85); }
+  #ir-timelapse { pointer-events:auto; margin-left:8px; font-family:var(--f-mono); font-weight:400; font-size:11.5px; }
   .seg { display:flex; gap:5px; pointer-events:auto; flex-wrap:wrap; }
   .seg button { background:rgba(27,25,38,.92); color:var(--tinta-2); border:1px solid var(--rule); border-radius:3px; padding:6px 10px; font-size:11.5px; font-family:var(--f-mono); cursor:pointer; backdrop-filter: blur(4px); display:flex; align-items:center; gap:6px; }
   .seg button.off { opacity:.4; }
@@ -86,7 +87,7 @@
 <div id="map"></div>
 
 <div id="topbar">
-  <h1>Mapa do clube</h1>
+  <h1>Mapa do clube <a id="ir-timelapse" href="timelapse.html">Timelapse</a></h1>
   <div class="seg" id="seg-atletas"></div>
   <div id="ganhos-barra" hidden role="status"><span id="ganhos-texto"></span><button type="button" id="ganhos-limpar">Limpar</button></div>
 </div>

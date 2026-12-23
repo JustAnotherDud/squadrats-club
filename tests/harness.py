@@ -192,9 +192,10 @@ def git(copia, *args, env=None):
 
 
 def ficheiros_dados():
-    """FILES/PROFILES_DIR/REGIOES_DIR tal como o workflow os define."""
+    """FILES (+ TIMELAPSE) e as pastas, tal como o workflow os define."""
     wf = (RAIZ / ".github/workflows/fetch-map-data.yml").read_text(encoding="utf-8")
     files = re.search(r'^\s*FILES:\s*"([^"]+)"', wf, re.M).group(1).split()
+    files.append(re.search(r'^\s*TIMELAPSE:\s*"([^"]+)"', wf, re.M).group(1))
     dirs = [re.search(rf'^\s*{k}:\s*"([^"]+)"', wf, re.M).group(1) for k in ("PROFILES_DIR", "REGIOES_DIR", "GANHOS_DIR")]
     return files, dirs
 
@@ -262,7 +263,7 @@ def casos_site(copia):
     amostra += ["c-almada.html"]
     # idem para o distrito: d-lisboa com actividade, d-acores o 1.º sem actividade
     amostra += ["d-lisboa.html"]
-    paginas =["index.html", "club.html", "analise.html", "historico.html", "diario.html", "ganhos.html",
+    paginas =["index.html", "club.html", "analise.html", "historico.html", "diario.html", "ganhos.html", "timelapse.html",
                "lugares/index.html", "lugares/index.html#zona", "club.html#lugar=c-abrantes", "lugares/index.html#regiao", "club.html#lugar=d-beja", "atletas/index.html", "atletas/ana.html", "atletas/celia.html"]
     paginas += [f"lugares/{n}" for n in amostra]
     # deep-link #ganhos=: o dia todo, só um atleta, um dia sem ganhos, um atleta sem ganhos nesse dia
@@ -313,7 +314,9 @@ def casos_site(copia):
         browser = pw.chromium.launch(channel=os.environ.get("HARNESS_BROWSER", "msedge") or None)
         for pag in paginas:
             ctx = browser.new_context(viewport={"width": 390, "height": 844}, locale="pt-PT",
-                                      timezone_id="Europe/Lisbon", service_workers="block")
+                                      timezone_id="Europe/Lisbon", service_workers="block",
+                                      # o timelapse arranca sozinho: parado, para o texto não depender do relógio
+                                      reduced_motion="reduce" if pag == "timelapse.html" else "no-preference")
             page = ctx.new_page()
             page.clock.set_fixed_time(AGORA_SITE)
             erros = []

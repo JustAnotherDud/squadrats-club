@@ -4,7 +4,7 @@
 // sério: só serve a casca da cache quando a rede falha.
 //
 // Registado pelo nav.js. Versão na cache: subir CACHE ao mudar a casca.
-const CACHE = 'squadrats-club-v4';
+const CACHE = 'squadrats-club-v5';
 
 // Âmbito do SW (…/squadrats-club/ no GitHub Pages, / em local).
 const BASE = new URL('./', self.registration.scope).pathname;

@@ -26,7 +26,7 @@
   var atual =
     /\/atletas\//.test(location.pathname) ? 'perfis' :
     /\/lugares\//.test(location.pathname) ? 'lugares' :
-    file === 'club.html' ? 'mapa' :
+    file === 'club.html' || file === 'timelapse.html' ? 'mapa' :
     file === 'historico.html' ? 'historico' :
     file === 'diario.html' ? 'diario' :
     (file === '' || file === 'index.html') ? 'hub' :

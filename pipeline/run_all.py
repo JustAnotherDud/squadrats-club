@@ -15,6 +15,7 @@ import append_ganhos_tiles
 import append_regioes
 import build_analise
 import build_profiles
+import build_timelapse
 import classify_club
 import fetch_club_squares
 import fetch_club_totais
@@ -46,6 +47,9 @@ def main(out_dir):
         # squadratinhos ganhos por atleta e dia, do histórico do club.json
         # (data/ganhos_tiles/<dia>.json), para o deep-link club.html#ganhos=
         ("ganhos (tiles)", lambda: append_ganhos_tiles.main(out_dir)),
+        # ganhos_tiles/*.json num só ficheiro (data/timelapse.json), para o
+        # timelapse.html. Sem rede; se falhar avisa e o resto segue
+        ("timelapse", lambda: build_timelapse.main(out_dir)),
         # junta squadrats.json + club.json + club_regioes.json + daily_gains.json
         # + gains_regioes.json + stats.json num perfil por atleta, sem rede
         ("perfis por atleta", lambda: build_profiles.main(out_dir)),

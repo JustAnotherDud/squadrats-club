@@ -2777,6 +2777,13 @@
      "n": 10,
      "sha": "439cd4435fb8c295"
     },
+    "data/timelapse.json": {
+     "dias": {
+      "n": 1,
+      "sha": "a63ab1b8da793fc5"
+     },
+     "zoom": 17
+    },
     "data/trophies.json": {
      "squadratinhos": {
       "n": 2,
@@ -4913,6 +4920,13 @@
      "n": 10,
      "sha": "439cd4435fb8c295"
     },
+    "data/timelapse.json": {
+     "dias": {
+      "n": 2,
+      "sha": "32c82642fe13d4b8"
+     },
+     "zoom": 17
+    },
     "data/trophies.json": {
      "squadratinhos": {
       "n": 2,
@@ -6258,7 +6272,7 @@
    }
   }
  },
- "pytest": "112 passed",
+ "pytest": "116 passed",
  "site": {
   "analise.html": {
    "erros": [],
@@ -6346,16 +6360,16 @@
    "inicial": {
     "canvas": 12,
     "links": {
-     "n": 15,
-     "sha": "bf229884998a3432"
+     "n": 16,
+     "sha": "325b39e4643c6c41"
     },
     "svg": 0,
-    "texto": "Squadrats Club Mapa Perfis Lugares Histórico Diário + − Mapa do clube Ana Bruno Célia 391 squadratinhos visíveis ▲",
+    "texto": "Squadrats Club Mapa Perfis Lugares Histórico Diário + − Mapa do clube Timelapse Ana Bruno Célia 391 squadratinhos visíveis ▲",
     "titulo": "Mapa do clube · Squadrats Club"
    },
    "painel aberto": {
     "n": 1,
-    "sha": "80aec065f6608817"
+    "sha": "22bde90f1184fa25"
    }
   },
   "club.html#ganhos=2026-09-01": {
@@ -6379,11 +6393,14 @@
    "inicial": {
     "canvas": 12,
     "links": {
-     "n": 15,
-     "sha": "bf229884998a3432"
+     "n": 16,
+     "sha": "325b39e4643c6c41"
     },
     "svg": 0,
-    "texto": "Squadrats Club Mapa Perfis Lugares Histórico Diário + − Mapa do clube Ana Bruno Célia Sem ganhos registados em 1 set 2026. Limpar 391 squadratinhos visíveis ▲",
+    "texto": {
+     "n": 1,
+     "sha": "555e5620eb6cb8d2"
+    },
     "titulo": "Mapa do clube · Squadrats Club"
    }
   },
@@ -6456,13 +6473,13 @@
    "inicial": {
     "canvas": 8,
     "links": {
-     "n": 15,
-     "sha": "bf229884998a3432"
+     "n": 16,
+     "sha": "325b39e4643c6c41"
     },
     "svg": 0,
     "texto": {
      "n": 1,
-     "sha": "3d76efda6bc02105"
+     "sha": "5965c135c3347409"
     },
     "titulo": "Mapa do clube · Squadrats Club"
    }
@@ -6486,13 +6503,13 @@
    "inicial": {
     "canvas": 12,
     "links": {
-     "n": 15,
-     "sha": "bf229884998a3432"
+     "n": 16,
+     "sha": "325b39e4643c6c41"
     },
     "svg": 0,
     "texto": {
      "n": 1,
-     "sha": "39c3e4cb11ae2660"
+     "sha": "f02fe06707d9a2a9"
     },
     "titulo": "Mapa do clube · Squadrats Club"
    }
@@ -6566,13 +6583,13 @@
    "inicial": {
     "canvas": 8,
     "links": {
-     "n": 15,
-     "sha": "bf229884998a3432"
+     "n": 16,
+     "sha": "325b39e4643c6c41"
     },
     "svg": 0,
     "texto": {
      "n": 1,
-     "sha": "c2727d99c55829e2"
+     "sha": "863cd513b59b4629"
     },
     "titulo": "Mapa do clube · Squadrats Club"
    }
@@ -6609,13 +6626,13 @@
    "inicial": {
     "canvas": 15,
     "links": {
-     "n": 15,
-     "sha": "bf229884998a3432"
+     "n": 16,
+     "sha": "325b39e4643c6c41"
     },
     "svg": 0,
     "texto": {
      "n": 1,
-     "sha": "78ccde4bcad5a1de"
+     "sha": "a27eec2e55c76be6"
     },
     "titulo": "Mapa do clube · Squadrats Club"
    }
@@ -6627,11 +6644,11 @@
    "inicial": {
     "canvas": 8,
     "links": {
-     "n": 15,
-     "sha": "bf229884998a3432"
+     "n": 16,
+     "sha": "325b39e4643c6c41"
     },
     "svg": 0,
-    "texto": "Squadrats Club Mapa Perfis Lugares Histórico Diário + − Mapa do clube Ana Bruno Célia 391 squadratinhos visíveis ▲",
+    "texto": "Squadrats Club Mapa Perfis Lugares Histórico Diário + − Mapa do clube Timelapse Ana Bruno Célia 391 squadratinhos visíveis ▲",
     "titulo": "Mapa do clube · Squadrats Club"
    },
    "limite": {
@@ -6646,11 +6663,11 @@
    "inicial": {
     "canvas": 12,
     "links": {
-     "n": 15,
-     "sha": "bf229884998a3432"
+     "n": 16,
+     "sha": "325b39e4643c6c41"
     },
     "svg": 0,
-    "texto": "Squadrats Club Mapa Perfis Lugares Histórico Diário + − Mapa do clube Ana Bruno Célia 391 squadratinhos visíveis ▲",
+    "texto": "Squadrats Club Mapa Perfis Lugares Histórico Diário + − Mapa do clube Timelapse Ana Bruno Célia 391 squadratinhos visíveis ▲",
     "titulo": "Mapa do clube · Squadrats Club"
    },
    "limite": {
@@ -6674,13 +6691,13 @@
    "inicial": {
     "canvas": 0,
     "links": {
-     "n": 17,
-     "sha": "aba3515334fe9f23"
+     "n": 18,
+     "sha": "5815f65ee70a0b26"
     },
     "svg": 0,
     "texto": {
      "n": 1,
-     "sha": "69f2df3f19f14944"
+     "sha": "3c4370bf649d2c5e"
     },
     "titulo": "Diário · Squadrats Club"
    },
@@ -6747,13 +6764,13 @@
    "inicial": {
     "canvas": 0,
     "links": {
-     "n": 17,
-     "sha": "aba3515334fe9f23"
+     "n": 18,
+     "sha": "5815f65ee70a0b26"
     },
     "svg": 0,
     "texto": {
      "n": 1,
-     "sha": "69f2df3f19f14944"
+     "sha": "3c4370bf649d2c5e"
     },
     "titulo": "Diário · Squadrats Club"
    }
@@ -7005,6 +7022,25 @@
      "sha": "888cae728f9731ad"
     },
     "titulo": "Portugal · Squadrats Club"
+   }
+  },
+  "timelapse.html": {
+   "erros": [],
+   "inicial": {
+    "canvas": 12,
+    "links": [
+     "index.html",
+     "club.html",
+     "atletas/",
+     "lugares/",
+     "historico.html",
+     "diario.html",
+     "#",
+     "#"
+    ],
+    "svg": 0,
+    "texto": "Squadrats Club Mapa Perfis Lugares Histórico Diário + − Timelapse Ana Bruno Célia Antes de 2 set 2026 O que o clube já tinha. ▶ Play 1× 2× 4× Seguir",
+    "titulo": "Timelapse · Squadrats Club"
    }
   }
  }
